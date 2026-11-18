@@ -1,781 +1,86 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   width="480"
-   height="360"
-   viewBox="0 0 127 95.250003"
-   version="1.1"
-   id="svg5"
-   sodipodi:docname="grid.svg"
-   inkscape:version="1.1 (c4e8f9ed74, 2021-05-24)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview7"
-     pagecolor="#505050"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:pageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:document-units="px"
-     showgrid="false"
-     width="480px"
-     units="px"
-     inkscape:zoom="2.3344784"
-     inkscape:cx="246.73606"
-     inkscape:cy="170.70194"
-     inkscape:window-width="2560"
-     inkscape:window-height="1367"
-     inkscape:window-x="1920"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="layer1"
-     showguides="true"
-     inkscape:guide-bbox="true"
-     inkscape:snap-page="true">
-    <sodipodi:guide
-       position="-1.4886475,47.625001"
-       orientation="0,1"
-       id="guide8690"
-       inkscape:label=""
-       inkscape:locked="false"
-       inkscape:color="rgb(0,0,255)" />
-    <sodipodi:guide
-       position="63.500001,72.525002"
-       orientation="-1,0"
-       id="guide8692"
-       inkscape:label=""
-       inkscape:locked="false"
-       inkscape:color="rgb(0,0,255)" />
-  </sodipodi:namedview>
-  <defs
-     id="defs2">
-    <radialGradient
-       id="SVGID_4_"
-       gradientUnits="userSpaceOnUse"
-       cy="158.12"
-       cx="158.12"
-       r="18"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#7D7D7D"
-         offset="0"
-         id="stop111" />
-      <stop
-         style="stop-color:#000000"
-         offset="1"
-         id="stop113" />
-    </radialGradient>
-    <radialGradient
-       id="SVGID_3_"
-       gradientUnits="userSpaceOnUse"
-       cy="158.12"
-       cx="158.12"
-       r="32.400002"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#000000"
-         offset=".1963"
-         id="stop104" />
-      <stop
-         style="stop-color:#BABABA"
-         offset="1"
-         id="stop106" />
-    </radialGradient>
-    <linearGradient
-       id="dark-south_1_"
-       y2="245.25"
-       gradientUnits="userSpaceOnUse"
-       x2="183.19"
-       y1="227"
-       x1="133.06"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#545454"
-         offset="0"
-         id="stop95" />
-      <stop
-         style="stop-color:#D6D6D6"
-         offset="1"
-         id="stop97" />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="light-northeast_3" gradientUnits="userSpaceOnUse" x1="430.0788" y1="97.9551" x2="414.0915" y2="97.9551">
+      <stop offset="0" stop-color="#CCCCCC"/>
+      <stop offset="1" stop-color="#F2F2F2"/>
     </linearGradient>
-    <linearGradient
-       id="dark-east_1_"
-       y2="178.25"
-       gradientUnits="userSpaceOnUse"
-       x2="78.718002"
-       y1="152.7"
-       x1="80.503998"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#545454"
-         offset="0"
-         id="stop89" />
-      <stop
-         style="stop-color:#D6D6D6"
-         offset="1"
-         id="stop91" />
+    <linearGradient id="light-southeast_3" gradientUnits="userSpaceOnUse" x1="430.0788" y1="113.9437" x2="414.0915" y2="113.9437">
+      <stop offset="0" stop-color="#CCCCCC"/>
+      <stop offset="1" stop-color="#F2F2F2"/>
     </linearGradient>
-    <linearGradient
-       id="dark-north_1_"
-       y2="77.285004"
-       gradientUnits="userSpaceOnUse"
-       x2="143.52"
-       y1="82.964996"
-       x1="172.74001"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#545454"
-         offset="0"
-         id="stop83" />
-      <stop
-         style="stop-color:#D6D6D6"
-         offset="1"
-         id="stop85" />
+    <linearGradient id="light-southwest_3" gradientUnits="userSpaceOnUse" x1="414.0915" y1="113.9437" x2="398.1029" y2="113.9437">
+      <stop offset="0" stop-color="#CCCCCC"/>
+      <stop offset="1" stop-color="#F2F2F2"/>
     </linearGradient>
-    <linearGradient
-       id="light-west_1_"
-       y2="179.24001"
-       gradientUnits="userSpaceOnUse"
-       x2="237.23"
-       y1="154.05"
-       x1="235.91"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#545454"
-         offset="0"
-         id="stop77" />
-      <stop
-         style="stop-color:#D6D6D6"
-         offset="1"
-         id="stop79" />
-    </linearGradient>
-    <linearGradient
-       id="light-northeast_3_"
-       y2="128.12"
-       gradientUnits="userSpaceOnUse"
-       x2="158.12"
-       gradientTransform="matrix(-0.07050533,0,0,0.07050533,122.70007,5.2013389)"
-       y1="128.12"
-       x1="98.125">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop44" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop46" />
-    </linearGradient>
-    <linearGradient
-       id="light-southeast_3_"
-       y2="188.12"
-       gradientUnits="userSpaceOnUse"
-       x2="158.12"
-       gradientTransform="matrix(-0.07050533,0,0,0.07050533,122.70007,5.2013389)"
-       y1="188.12"
-       x1="98.125">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop50" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop52" />
-    </linearGradient>
-    <linearGradient
-       id="light-southwest_3_"
-       y2="188.12"
-       gradientUnits="userSpaceOnUse"
-       x2="218.12"
-       gradientTransform="matrix(-0.07050533,0,0,0.07050533,122.70007,5.2013389)"
-       y1="188.12"
-       x1="158.12">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop56" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop58" />
-    </linearGradient>
-    <linearGradient
-       id="light-northwest_3_"
-       y2="128.12"
-       gradientUnits="userSpaceOnUse"
-       x2="218.12"
-       gradientTransform="matrix(-0.07050533,0,0,0.07050533,122.70007,5.2013389)"
-       y1="128.12"
-       x1="158.12">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop62" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop64" />
-    </linearGradient>
-    <linearGradient
-       id="SVGID_2_"
-       y2="158.12"
-       gradientUnits="userSpaceOnUse"
-       x2="93.324997"
-       y1="158.12"
-       x1="222.92"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#ADADAD"
-         offset="0"
-         id="stop15" />
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="1"
-         id="stop17" />
-    </linearGradient>
-    <linearGradient
-       id="SVGID_1_"
-       y2="158.12"
-       gradientUnits="userSpaceOnUse"
-       x2="244.48"
-       y1="158.12"
-       x1="71.764999"
-       gradientTransform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-      <stop
-         style="stop-color:#9E9E9E"
-         offset="0"
-         id="stop8" />
-      <stop
-         style="stop-color:#DBDBDB"
-         offset="1"
-         id="stop10" />
-    </linearGradient>
-    <linearGradient
-       id="linearGradient194"
-       y2="128.12"
-       gradientUnits="userSpaceOnUse"
-       x2="158.12"
-       gradientTransform="matrix(-1,0,0,1,316.25,0)"
-       y1="128.12"
-       x1="98.125">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop190" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop192" />
-    </linearGradient>
-    <linearGradient
-       id="linearGradient201"
-       y2="188.12"
-       gradientUnits="userSpaceOnUse"
-       x2="158.12"
-       gradientTransform="matrix(-1,0,0,1,316.25,0)"
-       y1="188.12"
-       x1="98.125">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop197" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop199" />
-    </linearGradient>
-    <linearGradient
-       id="linearGradient208"
-       y2="188.12"
-       gradientUnits="userSpaceOnUse"
-       x2="218.12"
-       gradientTransform="matrix(-1,0,0,1,316.25,0)"
-       y1="188.12"
-       x1="158.12">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop204" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop206" />
-    </linearGradient>
-    <linearGradient
-       id="linearGradient215"
-       y2="128.12"
-       gradientUnits="userSpaceOnUse"
-       x2="218.12"
-       gradientTransform="matrix(-1,0,0,1,316.25,0)"
-       y1="128.12"
-       x1="158.12">
-      <stop
-         style="stop-color:#CCCCCC"
-         offset="0"
-         id="stop211" />
-      <stop
-         style="stop-color:#F2F2F2"
-         offset="1"
-         id="stop213" />
+    <linearGradient id="light-northwest_3" gradientUnits="userSpaceOnUse" x1="414.0915" y1="97.9551" x2="398.1029" y2="97.9551">
+      <stop offset="0" stop-color="#CCCCCC"/>
+      <stop offset="1" stop-color="#F2F2F2"/>
     </linearGradient>
   </defs>
-  <g
-     inkscape:label="Ebene 1"
-     inkscape:groupmode="layer"
-     id="layer1">
-    <rect
-       style="fill:#fff6d5;stroke:#000000;stroke-width:0.255215;stroke-opacity:1;stop-color:#000000"
-       id="rect8826"
-       width="127"
-       height="95.25"
-       x="1.6431301e-14"
-       y="-9.7144515e-15" />
-    <g
-       inkscape:label="GridCartesian:X10:Y8"
-       transform="translate(-2.6594809,-5.2916995)"
-       id="g8742"
-       style="stroke:#808080">
-      <g
-         inkscape:label="MajorXGridlines"
-         id="g8722"
-         style="stroke:#808080">
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 13.2292,0 V 105.833"
-           inkscape:label="MajorXDiv1"
-           id="path8704" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 26.4583,0 V 105.833"
-           inkscape:label="MajorXDiv2"
-           id="path8706" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 39.6875,0 V 105.833"
-           inkscape:label="MajorXDiv3"
-           id="path8708" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 52.9167,0 V 105.833"
-           inkscape:label="MajorXDiv4"
-           id="path8710" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 66.1458,0 V 105.833"
-           inkscape:label="MajorXDiv5"
-           id="path8712" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 79.375,0 V 105.833"
-           inkscape:label="MajorXDiv6"
-           id="path8714" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 92.6042,0 V 105.833"
-           inkscape:label="MajorXDiv7"
-           id="path8716" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 105.833,0 V 105.833"
-           inkscape:label="MajorXDiv8"
-           id="path8718" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 119.062,0 V 105.833"
-           inkscape:label="MajorXDiv9"
-           id="path8720" />
-      </g>
-      <g
-         inkscape:label="MajorYGridlines"
-         id="g8738"
-         style="stroke:#808080">
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,13.2292 H 132.292"
-           inkscape:label="MajorYDiv1"
-           id="path8724" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,26.4583 H 132.292"
-           inkscape:label="MajorYDiv2"
-           id="path8726" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,39.6875 H 132.292"
-           inkscape:label="MajorYDiv3"
-           id="path8728" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,52.9167 H 132.292"
-           inkscape:label="MajorYDiv4"
-           id="path8730" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,66.1458 H 132.292"
-           inkscape:label="MajorYDiv5"
-           id="path8732" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,79.375 H 132.292"
-           inkscape:label="MajorYDiv6"
-           id="path8734" />
-        <path
-           style="fill:none;stroke:#808080;stroke-width:0.264583"
-           d="M 0,92.6042 H 132.292"
-           inkscape:label="MajorYDiv7"
-           id="path8736" />
-      </g>
-      <rect
-         x="0"
-         y="0"
-         width="132.29167"
-         height="105.83334"
-         style="fill:none;stroke:#808080;stroke-width:0.264583"
-         inkscape:label="Border"
-         id="rect8740" />
-    </g>
-    <path
-       style="fill:#800000;stroke:#800000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 63.500002,-1.4805039 V 105.08798"
-       id="path18948" />
-    <path
-       style="fill:#800000;stroke:#800000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M -8.4143625,47.625 H 135.62445"
-       id="path19129" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;stroke-width:0.264583"
-       x="56.36512"
-       y="46.273319"
-       id="text22345"><tspan
-         sodipodi:role="line"
-         id="tspan22343"
-         style="stroke-width:0.264583"
-         x="56.36512"
-         y="46.273319" /></text>
-    <g
-       id="g19117"
-       transform="translate(-0.18744938,0.63756383)">
-      <text
-         xml:space="preserve"
-         style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="3.556731"
-         y="50.475964"
-         id="text22345-3"><tspan
-           sodipodi:role="line"
-           id="tspan22343-6"
-           style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-           x="3.556731"
-           y="50.475964">-240</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="119.36221"
-         y="50.475964"
-         id="text22345-3-7"><tspan
-           sodipodi:role="line"
-           id="tspan22343-6-5"
-           style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-           x="119.36221"
-           y="50.475964">240</tspan></text>
-    </g>
-    <g
-       id="g19181"
-       transform="translate(0,-0.48310827)">
-      <text
-         xml:space="preserve"
-         style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="65.149002"
-         y="5.2862291"
-         id="text22345-3-3"><tspan
-           sodipodi:role="line"
-           id="tspan22343-6-56"
-           style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-           x="65.149002"
-           y="5.2862291">180</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="65.232979"
-         y="92.751579"
-         id="text22345-3-2"><tspan
-           sodipodi:role="line"
-           id="tspan22343-6-9"
-           style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-           x="65.232979"
-           y="92.751579">-180</tspan></text>
-    </g>
-    <circle
-       style="opacity:1;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#800000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       id="path43783"
-       cx="63.5"
-       cy="47.625"
-       r="1.820824" />
-    <g
-       id="g45304"
-       transform="translate(-1.9900527,11.682797)">
-      <circle
-         r="4.5687456"
-         cy="16.34964"
-         stroke="#9c9c9c"
-         cx="111.55106"
-         stroke-width="0.0352528"
-         fill="url(#SVGID_2_)"
-         id="circle20"
-         style="fill:#b3b3b3" />
-      <g
-         stroke-linejoin="round"
-         stroke="#000000"
-         stroke-linecap="round"
-         stroke-width="0.3328"
-         fill="#4a4a4a"
-         id="g30"
-         transform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-        <path
-           id="light-northeast_2_"
-           d="m 158.12,158.12 58.5,27.279 -36.162,-35.41"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-southeast_2_"
-           d="m 158.12,158.12 -27.279,58.5 35.41,-36.162"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-southwest_2_"
-           d="m 158.12,158.12 -58.5,-27.279 36.162,35.41"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-northwest_2_"
-           d="m 158.12,158.12 27.279,-58.5 -35.41,36.162"
-           inkscape:connector-curvature="0" />
-        <path
-           id="dark-northeast_2_"
-           d="m 158.12,158.12 58.5,27.279 -50.369,-4.941"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-southeast_2_"
-           d="m 158.12,158.12 -27.279,58.5 4.941,-50.369"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-southwest_2_"
-           d="m 158.12,158.12 -58.5,-27.279 50.37,4.941"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-northwest_2_"
-           d="m 158.12,158.12 27.279,-58.5 -4.941,50.37"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-      </g>
-      <g
-         stroke-linejoin="round"
-         stroke="#000000"
-         stroke-linecap="round"
-         stroke-width="0.3328"
-         fill="#4a4a4a"
-         id="g40"
-         transform="matrix(0.07050533,0,0,0.07050533,100.40276,5.2013389)">
-        <path
-           id="light-northeast_1_"
-           d="m 158.12,158.12 -27.279,-58.5 4.941,50.37"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-southeast_1_"
-           d="m 158.12,158.12 58.5,-27.279 -50.37,4.941"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-southwest_1_"
-           d="m 158.12,158.12 27.279,58.5 -4.94,-50.37"
-           inkscape:connector-curvature="0" />
-        <path
-           id="light-northwest_1_"
-           d="m 158.12,158.12 -58.5,27.279 50.37,-4.94"
-           inkscape:connector-curvature="0" />
-        <path
-           id="dark-northeast_1_"
-           d="m 158.12,158.12 -27.279,-58.5 35.409,36.162"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-southeast_1_"
-           d="m 158.12,158.12 58.5,-27.279 -36.161,35.409"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-southwest_1_"
-           d="m 158.12,158.12 27.279,58.5 -35.41,-36.161"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-        <path
-           id="dark-northwest_1_"
-           d="m 158.12,158.12 -58.5,27.279 36.162,-35.41"
-           inkscape:connector-curvature="0"
-           stroke-miterlimit="10" />
-      </g>
-      <path
-         id="light-northeast"
-         d="m 111.55106,16.349642 4.23032,-4.23032 -4.23032,2.027028"
-         inkscape:connector-curvature="0"
-         fill="url(#light-northeast_3_)"
-         style="fill:url(#light-northeast_3_);stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="light-southeast"
-         d="m 111.55106,16.349642 4.23032,4.230319 -2.02703,-4.230319"
-         inkscape:connector-curvature="0"
-         fill="url(#light-southeast_3_)"
-         style="fill:url(#light-southeast_3_);stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="light-southwest"
-         d="m 111.55106,16.349642 -4.23032,4.230319 4.23032,-2.027028"
-         inkscape:connector-curvature="0"
-         fill="url(#light-southwest_3_)"
-         style="fill:url(#light-southwest_3_);stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="light-northwest"
-         d="m 111.55106,16.349642 -4.23032,-4.23032 2.02703,4.23032"
-         inkscape:connector-curvature="0"
-         fill="url(#light-northwest_3_)"
-         style="fill:url(#light-northwest_3_);stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="dark-northeast"
-         d="m 111.55106,16.349642 4.23032,-4.23032 -2.02703,4.23032"
-         inkscape:connector-curvature="0"
-         stroke-miterlimit="10"
-         style="stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="dark-southeast"
-         d="m 111.55106,16.349642 4.23032,4.230319 -4.23032,-2.027028"
-         inkscape:connector-curvature="0"
-         stroke-miterlimit="10"
-         style="stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="dark-southwest"
-         d="m 111.55106,16.349642 -4.23032,4.230319 2.02703,-4.230319"
-         inkscape:connector-curvature="0"
-         stroke-miterlimit="10"
-         style="stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="dark-northwest"
-         d="m 111.55106,16.349642 -4.23032,-4.23032 4.23032,2.027028"
-         inkscape:connector-curvature="0"
-         stroke-miterlimit="10"
-         style="stroke:#000000;stroke-width:0.0308461;stroke-linecap:round;stroke-linejoin:round" />
-      <path
-         id="light-north"
-         d="m 111.55107,16.349642 1.28386,-1.283868 -1.28386,-7.0612705"
-         inkscape:connector-curvature="0"
-         style="stroke-width:0.0534944" />
-      <path
-         id="light-east"
-         d="m 111.55107,16.349642 -1.28387,-1.283868 -7.06128,1.283868"
-         inkscape:connector-curvature="0"
-         style="stroke-width:0.0534944" />
-      <path
-         id="light-south"
-         d="m 111.55107,16.349642 -1.28387,1.283867 1.28387,7.061271"
-         inkscape:connector-curvature="0"
-         style="stroke-width:0.0534944" />
-      <path
-         id="light-west"
-         d="m 111.55107,16.349642 1.28386,1.283867 7.06128,-1.283867"
-         fill="url(#light-west_1_)"
-         inkscape:connector-curvature="0"
-         style="fill:#cccccc;stroke-width:0.0534944" />
-      <path
-         id="dark-north"
-         d="m 111.55107,16.349642 -1.28387,-1.283868 1.28387,-7.0612705"
-         fill="url(#dark-north_1_)"
-         inkscape:connector-curvature="0"
-         style="fill:#cccccc;stroke-width:0.0534944" />
-      <path
-         id="dark-east"
-         d="m 111.55107,16.349642 -1.28387,1.283867 -7.06128,-1.283867"
-         fill="url(#dark-east_1_)"
-         inkscape:connector-curvature="0"
-         style="fill:#cccccc;stroke-width:0.0534944" />
-      <path
-         id="dark-south"
-         d="m 111.55107,16.349642 1.28386,1.283867 -1.28386,7.061271"
-         fill="url(#dark-south_1_)"
-         inkscape:connector-curvature="0"
-         style="fill:#cccccc;stroke-width:0.0534944" />
-      <path
-         id="dark-west"
-         d="m 111.55107,16.349642 1.28386,-1.283868 7.06128,1.283868"
-         inkscape:connector-curvature="0"
-         style="stroke-width:0.0534944" />
-      <circle
-         cy="16.34964"
-         cx="111.55106"
-         r="2.538192"
-         fill="#ffffff"
-         id="circle102"
-         style="stroke-width:0.0705052" />
-      <circle
-         cy="16.34964"
-         cx="111.55106"
-         r="2.2843728"
-         fill="url(#SVGID_3_)"
-         id="circle109"
-         style="fill:#b3b3b3;stroke-width:0.0705052" />
-      <circle
-         cy="16.34964"
-         cx="111.55106"
-         r="1.269096"
-         fill="url(#SVGID_4_)"
-         id="circle116"
-         style="fill:#808080;stroke-width:0.0705052" />
-    </g>
-    <text
-       xml:space="preserve"
-       style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-       x="118.58176"
-       y="28.943235"
-       id="text45308"><tspan
-         sodipodi:role="line"
-         id="tspan45306"
-         style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="118.58176"
-         y="28.943235">90</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-       x="96.844635"
-       y="28.943235"
-       id="text45538"><tspan
-         sodipodi:role="line"
-         id="tspan45536"
-         style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="96.844635"
-         y="28.943235">-90</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-       x="108.82527"
-       y="18.820774"
-       id="text47452"><tspan
-         sodipodi:role="line"
-         id="tspan47450"
-         style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="108.82527"
-         y="18.820774">0</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.64583px;line-height:1.25;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';letter-spacing:0px;word-spacing:0px;fill:#333333;stroke:none;stroke-width:0.264583"
-       x="107.3047"
-       y="39.006424"
-       id="text48284"><tspan
-         sodipodi:role="line"
-         id="tspan48282"
-         style="font-size:2.64583px;fill:#333333;stroke:none;stroke-width:0.264583"
-         x="107.3047"
-         y="39.006424">180</tspan></text>
-  </g>
+  <rect x="0" y="0" width="480" height="360" fill="#fff6d5" stroke="#000000" stroke-width="0.9646"/>
+  <path d="M39.9485 -20.0001 L39.9485 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M89.9483 -20.0001 L89.9483 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M139.9484 -20.0001 L139.9484 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M189.9485 -20.0001 L189.9485 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M239.9483 -20.0001 L239.9483 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M289.9484 -20.0001 L289.9484 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M339.9485 -20.0001 L339.9485 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M389.9472 -20.0001 L389.9472 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M439.9465 -20.0001 L439.9465 379.9986" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 30 L489.9497 30" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 79.9997 L489.9497 79.9997" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 129.9999 L489.9497 129.9999" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 180 L489.9497 180" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 229.9997 L489.9497 229.9997" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 279.9999 L489.9497 279.9999" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M-10.0516 330 L489.9497 330" fill="none" stroke="#808080" stroke-width="1"/>
+  <rect x="-10.0516" y="-20.0001" width="500" height="400" fill="none" stroke="#808080" stroke-width="1"/>
+  <path d="M240 -5.5956 L240 397.1829" fill="#800000" stroke="#800000" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+  <path d="M-31.8023 180 L512.5963 180" fill="#800000" stroke="#800000" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+  <text x="12.7343" y="193.185" font-family="Sans Serif" font-size="10" fill="#333333">-240</text>
+  <text x="450.4243" y="193.185" font-family="Sans Serif" font-size="10" fill="#333333">240</text>
+  <text x="246.2324" y="18.1535" font-family="Sans Serif" font-size="10" fill="#333333">180</text>
+  <text x="246.5498" y="348.7312" font-family="Sans Serif" font-size="10" fill="#333333">-180</text>
+  <circle cx="240" cy="180" r="6.8819" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4"/>
+  <circle cx="414.0888" cy="105.9494" r="17.2677" fill="#b3b3b3" stroke="#9c9c9c" stroke-width="0.1332"/>
+  <path d="M414.0889 105.9494 L429.6778 113.2186 L420.0414 103.7827" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L406.8196 121.5383 L416.2556 111.9019" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L398.5 98.6802 L408.1363 108.1161" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L421.3581 90.3605 L411.9221 99.9968" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L429.6778 113.2186 L416.2556 111.9019" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L406.8196 121.5383 L408.1363 108.1161" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L398.5 98.6802 L411.9224 99.9968" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L421.3581 90.3605 L420.0414 103.7829" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L406.8196 90.3605 L408.1363 103.7829" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L429.6778 98.6802 L416.2553 99.9968" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L421.3581 121.5383 L420.0417 108.1158" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L398.5 113.2186 L411.9224 111.9022" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0889 105.9494 L406.8196 90.3605 L416.2553 99.9968" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L429.6778 98.6802 L420.0417 108.1158" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L421.3581 121.5383 L411.9221 111.9022" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L398.5 113.2186 L408.1363 103.7827" fill="#4a4a4a" stroke="#000000" stroke-width="0.0887" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0888 105.9494 L430.0775 89.9608 L414.0888 97.622" fill="url(#light-northeast_3)" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0888 105.9494 L430.0775 121.938 L422.4162 105.9494" fill="url(#light-southeast_3)" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0888 105.9494 L398.1002 121.938 L414.0888 114.2768" fill="url(#light-southwest_3)" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0888 105.9494 L398.1002 89.9608 L405.7615 105.9494" fill="url(#light-northwest_3)" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.0888 105.9494 L430.0775 89.9608 L422.4162 105.9494" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0888 105.9494 L430.0775 121.938 L414.0888 114.2768" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0888 105.9494 L398.1002 121.938 L405.7615 105.9494" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0888 105.9494 L398.1002 89.9608 L414.0888 97.622" stroke="#000000" stroke-width="0.1166" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/>
+  <path d="M414.0889 105.9494 L418.9413 101.097 L414.0889 74.4087" />
+  <path d="M414.0889 105.9494 L409.2365 101.097 L382.5482 105.9494" />
+  <path d="M414.0889 105.9494 L409.2365 110.8018 L414.0889 137.4901" />
+  <path d="M414.0889 105.9494 L418.9413 110.8018 L445.6296 105.9494" fill="#cccccc"/>
+  <path d="M414.0889 105.9494 L409.2365 101.097 L414.0889 74.4087" fill="#cccccc"/>
+  <path d="M414.0889 105.9494 L409.2365 110.8018 L382.5482 105.9494" fill="#cccccc"/>
+  <path d="M414.0889 105.9494 L418.9413 110.8018 L414.0889 137.4901" fill="#cccccc"/>
+  <path d="M414.0889 105.9494 L418.9413 101.097 L445.6296 105.9494" />
+  <circle cx="414.0888" cy="105.9494" r="9.5932" fill="#ffffff"/>
+  <circle cx="414.0888" cy="105.9494" r="8.6338" fill="#b3b3b3"/>
+  <circle cx="414.0888" cy="105.9494" r="4.7966" fill="#808080"/>
+  <text x="448.183" y="109.3918" font-family="Sans Serif" font-size="10" fill="#333333">90</text>
+  <text x="366.027" y="109.3918" font-family="Sans Serif" font-size="10" fill="#333333">-90</text>
+  <text x="411.3081" y="71.1336" font-family="Sans Serif" font-size="10" fill="#333333">0</text>
+  <text x="405.5611" y="147.4259" font-family="Sans Serif" font-size="10" fill="#333333">180</text>
 </svg>
