@@ -4,10 +4,32 @@ import pytest
 
 from pystage.core import i18n
 from pystage.core.constants import KEY_MAPPINGS
-from pystage.lt import Scena
+from pystage.l10n.api import _get_core_names
+from pystage.lt import Scena, sprite_class, stage_class
 from pystage.en import Stage
 
 FRAME = 1 / 60
+
+# The tests call the methods of the Lithuanian facade through their core method, so that a rename of a
+# method (a reviewer's change that is applied to the code, see TRANSLATING.md) does not break them. The
+# names are read from the facade code (not from methods.xlf), so the tests also pass in a pull request that
+# has changed methods.xlf but has not been applied yet.
+SPRITE_NAMES = {core: name for name, core in _get_core_names(sprite_class).items()}
+STAGE_NAMES = {core: name for name, core in _get_core_names(stage_class).items()}
+
+
+def sp(sprite, core):
+    """The method of a Lithuanian sprite for a core method."""
+    return getattr(sprite, SPRITE_NAMES[core])
+
+
+def st(stage, core):
+    """The method of a Lithuanian stage for a core method."""
+    return getattr(stage, STAGE_NAMES[core])
+
+
+def new_sprite(stage):
+    return st(stage, "pystage_createsprite")()
 
 
 @pytest.fixture
@@ -37,20 +59,20 @@ def noop(self):
     ("space", pygame.K_SPACE), ("A", pygame.K_a),
 ])
 def test_lithuanian_key_names(lt, name, key):
-    sprite = lt.pridėk_veikėją()
-    sprite.kai_paspaudi_klavišą(name, noop)
+    sprite = new_sprite(lt)
+    sp(sprite, "event_whenkeypressed")(name, noop)
     assert key in sprite._core.code_manager.key_pressed_blocks
 
 
 @pytest.mark.parametrize("name", ["bet kurį", "bet kuris", "bet kuris klavišas", "any"])
 def test_any_key(lt, name):
-    sprite = lt.pridėk_veikėją()
-    sprite.kai_paspaudi_klavišą(name, noop)
+    sprite = new_sprite(lt)
+    sp(sprite, "event_whenkeypressed")(name, noop)
     assert len(sprite._core.code_manager.any_key_blocks) == 1
 
 
 def test_key_pressed_with_lithuanian_name(lt, monkeypatch):
-    sprite = lt.pridėk_veikėją()
+    sprite = new_sprite(lt)
     pressed = {pygame.K_SPACE: True}
 
     class Keys:
@@ -60,15 +82,15 @@ def test_key_pressed_with_lithuanian_name(lt, monkeypatch):
         def __iter__(self):
             return iter(pressed.values())
     monkeypatch.setattr(pygame.key, "get_pressed", lambda: Keys())
-    assert sprite.klavišas_paspaustas("tarpą") is True
-    assert sprite.klavišas_paspaustas("⬆️") is False
-    assert sprite.klavišas_paspaustas("bet kurį") is True
+    assert sp(sprite, "sensing_keypressed")("tarpą") is True
+    assert sp(sprite, "sensing_keypressed")("⬆️") is False
+    assert sp(sprite, "sensing_keypressed")("bet kurį") is True
 
 
 def test_bad_key_message_follows_language(lt):
-    sprite = lt.pridėk_veikėją()
+    sprite = new_sprite(lt)
     with pytest.raises(ValueError, match="Netinkamas klavišas: foo"):
-        sprite.kai_paspaudi_klavišą("foo", noop)
+        sp(sprite, "event_whenkeypressed")("foo", noop)
     stage = Stage()
     with pytest.raises(ValueError, match="Bad key: foo"):
         stage.add_a_sprite().when_key_pressed("foo", noop)
@@ -115,8 +137,8 @@ def test_backdrop_specials(core):
 
 
 def test_special_sprites(lt, core):
-    sprite = lt.pridėk_veikėją()._core
-    other = lt.pridėk_veikėją()._core
+    sprite = new_sprite(lt)._core
+    other = new_sprite(lt)._core
     other.pystage_setname("Ona")
     sprite.motion_goto_sprite("pelės žymeklis")
     assert (sprite.motion_xposition(), sprite.motion_yposition()) == (core.sensing_mousex(), core.sensing_mousey())
@@ -236,10 +258,9 @@ def test_lithuanian_monitor_texts(core):
 # The facade
 
 def test_facade_names_and_delegation():
-    from pystage.l10n.api import _get_core_names
-    from pystage.lt import Veikėjas, sprite_class, stage_class
+    from pystage.lt import Veikėjas
     assert sprite_class is Veikėjas and stage_class is Scena
-    assert Veikėjas.eik_į_x_y and Veikėjas.kai_spusteli_žalią_vėliavėlę and Scena.paleisk
+    assert SPRITE_NAMES["motion_gotoxy"] and SPRITE_NAMES["event_whenflagclicked"] and STAGE_NAMES["pystage_play"]
     for cls in (Veikėjas, Scena):
         names = _get_core_names(cls)
         assert names
@@ -249,19 +270,27 @@ def test_facade_names_and_delegation():
         assert not hasattr(cls, "pystage_createsprite") and not hasattr(cls, "pystage_play")
 
 
-def test_program_in_lithuanian_runs(lt):
-    sprite = lt.pridėk_veikėją()
-    lt.sukurk_kintamąjį("taškai", 0)
+PROGRAM = """
+def pagrindinis(self):
+    self.{goto}(10, 20)
+    self.{wait}(0.05)
+    self.{setx}(50)
+    self.{setvar}("taškai", 7)
+"""
 
-    def pagrindinis(self):
-        self.eik_į_x_y(10, 20)
-        self.palauk_sek(0.05)
-        self.nustatyk_x_į(50)
-        self.nustatyk_kintamąjį_į("taškai", 7)
 
-    sprite.kai_spusteli_žalią_vėliavėlę(pagrindinis)
+def test_program_in_lithuanian_runs(lt, tmp_path, monkeypatch):
+    # the program is written into a module, because the runtime needs the source of the script
+    sprite = new_sprite(lt)
+    st(lt, "pystage_makevariable")("taškai", 0)
+    (tmp_path / "lt_program.py").write_text(PROGRAM.format(
+        goto=SPRITE_NAMES["motion_gotoxy"], wait=SPRITE_NAMES["control_wait"],
+        setx=SPRITE_NAMES["motion_setx"], setvar=SPRITE_NAMES["data_setvariableto"]), encoding="utf-8")
+    monkeypatch.syspath_prepend(str(tmp_path))
+    import lt_program
+    sp(sprite, "event_whenflagclicked")(lt_program.pagrindinis)
     for _ in range(int(0.5 / FRAME)):
         lt._core._frame(FRAME)
-    assert sprite.x_vieta() == 50
-    assert sprite.y_vieta() == 20
-    assert lt.kintamasis("taškai") == 7
+    assert sp(sprite, "motion_xposition")() == 50
+    assert sp(sprite, "motion_yposition")() == 20
+    assert st(lt, "data_variable")("taškai") == 7
