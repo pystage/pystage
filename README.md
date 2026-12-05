@@ -1,6 +1,7 @@
 # PyStage
 
 [![Documentation Status](https://readthedocs.org/projects/pystage/badge/?version=latest)](https://pystage.readthedocs.io/en/latest/?badge=latest)
+[![Translation status](https://hosted.weblate.org/widget/pystage/svg-badge.svg)](https://hosted.weblate.org/engage/pystage/)
 
 Scratch-like Python programming.
 
