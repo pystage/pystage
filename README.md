@@ -1,6 +1,7 @@
 # PyStage
 
 [![Documentation Status](https://readthedocs.org/projects/pystage/badge/?version=latest)](https://pystage.readthedocs.io/en/latest/?badge=latest)
+[![Translation status](https://hosted.weblate.org/widget/pystage/svg-badge.svg)](https://hosted.weblate.org/engage/pystage/)
 
 Scratch-like Python programming.
 
@@ -87,7 +88,7 @@ PyStage is available in these languages:
 - [Deutsch](https://www.pystage.org/de/)
 - [Lietuvių](https://www.pystage.org/lt/)
 
-Get in touch if you want to help maintain a translation or add another language. How to review and correct a translation is described in [TRANSLATING.md](TRANSLATING.md).
+Translations are reviewed on [Weblate](https://hosted.weblate.org/engage/pystage/), where you can help in your browser or on your phone. Get in touch if you want to help maintain a translation or add another language; how translations work is described in [TRANSLATING.md](TRANSLATING.md).
 
 For the English API, you can start with the following example code:
 
