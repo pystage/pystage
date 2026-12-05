@@ -72,28 +72,34 @@ aufrunden: taken from Scratch's translation, reviewed.</note>
         <note from="developer">One alias per line. All of them are accepted in programs.
 Wurzel: taken from Scratch's translation, reviewed.</note>
       </trans-unit>
-      <trans-unit id="math/tan" resname="math/tan" xml:space="preserve">
+      <trans-unit id="math/tan" resname="math/tan" xml:space="preserve" approved="yes">
         <source>tan</source>
+        <target state="final">tan</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
-      <trans-unit id="math/asin" resname="math/asin" xml:space="preserve">
+      <trans-unit id="math/asin" resname="math/asin" xml:space="preserve" approved="yes">
         <source>asin</source>
+        <target state="final">asin</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
-      <trans-unit id="math/acos" resname="math/acos" xml:space="preserve">
+      <trans-unit id="math/acos" resname="math/acos" xml:space="preserve" approved="yes">
         <source>acos</source>
+        <target state="final">acos</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
-      <trans-unit id="math/atan" resname="math/atan" xml:space="preserve">
+      <trans-unit id="math/atan" resname="math/atan" xml:space="preserve" approved="yes">
         <source>atan</source>
+        <target state="final">atan</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
-      <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve">
+      <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve" approved="yes">
         <source>e ^</source>
+        <target state="final">e ^</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
-      <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve">
+      <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve" approved="yes">
         <source>10 ^</source>
+        <target state="final">10 ^</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
       <trans-unit id="list_positions/all" resname="list_positions/all" approved="yes" xml:space="preserve">
