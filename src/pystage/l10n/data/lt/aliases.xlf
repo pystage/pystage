@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="aliases" source-language="en" target-language="lt" datatype="plaintext">
+    <body>
+      <trans-unit id="keys/space" resname="keys/space" xml:space="preserve">
+        <source>space</source>
+        <target state="translated">tarpą
+tarpas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+tarpą: taken from Scratch's translation, reviewed.
+tarpas: adapted from Scratch's translation, not yet reviewed. Scratch has only the accusative "tarpą".</note>
+      </trans-unit>
+      <trans-unit id="keys/left arrow" resname="keys/left arrow" xml:space="preserve">
+        <source>left arrow</source>
+        <target state="translated">&lt;--
+rodyklė kairėn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+&lt;--: taken from Scratch's translation, reviewed.
+rodyklė kairėn: adapted from Scratch's translation, not yet reviewed. Scratch uses the symbol "&lt;--".</note>
+      </trans-unit>
+      <trans-unit id="keys/right arrow" resname="keys/right arrow" xml:space="preserve">
+        <source>right arrow</source>
+        <target state="translated">--&gt;
+rodyklė dešinėn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+--&gt;: taken from Scratch's translation, reviewed.
+rodyklė dešinėn: adapted from Scratch's translation, not yet reviewed. Scratch uses "--&gt;".</note>
+      </trans-unit>
+      <trans-unit id="keys/up arrow" resname="keys/up arrow" xml:space="preserve">
+        <source>up arrow</source>
+        <target state="translated">⬆️
+rodyklė aukštyn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+⬆️: taken from Scratch's translation, reviewed.
+rodyklė aukštyn: adapted from Scratch's translation, not yet reviewed. Scratch uses the emoji arrow.</note>
+      </trans-unit>
+      <trans-unit id="keys/down arrow" resname="keys/down arrow" xml:space="preserve">
+        <source>down arrow</source>
+        <target state="translated">⬇️
+rodyklė žemyn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+⬇️: taken from Scratch's translation, reviewed.
+rodyklė žemyn: adapted from Scratch's translation, not yet reviewed. Scratch uses the emoji arrow.</note>
+      </trans-unit>
+      <trans-unit id="keys/any" resname="keys/any" xml:space="preserve">
+        <source>any</source>
+        <target state="translated">bet kurį
+bet kuris
+bet kuris klavišas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+bet kurį: taken from Scratch's translation, reviewed.
+bet kuris: adapted from Scratch's translation, not yet reviewed. Scratch has only "bet kurį" (accusative).
+bet kuris klavišas: adapted from Scratch's translation, not yet reviewed. Scratch has only "bet kurį" (accusative).</note>
+      </trans-unit>
+      <trans-unit id="keys/enter" resname="keys/enter" xml:space="preserve">
+        <source>enter</source>
+        <target state="translated">įvesties klavišas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+įvesties klavišas: no Scratch text exists, newly translated, not yet reviewed. Scratch editor has no entry for it.</note>
+      </trans-unit>
+      <trans-unit id="math/abs" resname="math/abs" approved="yes" xml:space="preserve">
+        <source>abs</source>
+        <target state="final">teigiama reikšmė</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+teigiama reikšmė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/floor" resname="math/floor" approved="yes" xml:space="preserve">
+        <source>floor</source>
+        <target state="final">apvalinimas žemyn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+apvalinimas žemyn: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/ceiling" resname="math/ceiling" approved="yes" xml:space="preserve">
+        <source>ceiling</source>
+        <target state="final">apvalinimas aukštyn</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+apvalinimas aukštyn: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/sqrt" resname="math/sqrt" approved="yes" xml:space="preserve">
+        <source>sqrt</source>
+        <target state="final">kvadratinė šaknis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kvadratinė šaknis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/tan" resname="math/tan" approved="yes" xml:space="preserve">
+        <source>tan</source>
+        <target state="final">tg</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+tg: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/asin" resname="math/asin" approved="yes" xml:space="preserve">
+        <source>asin</source>
+        <target state="final">arcsin</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arcsin: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/acos" resname="math/acos" approved="yes" xml:space="preserve">
+        <source>acos</source>
+        <target state="final">arccos</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arccos: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/atan" resname="math/atan" approved="yes" xml:space="preserve">
+        <source>atan</source>
+        <target state="final">arctg</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arctg: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve">
+        <source>e ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve">
+        <source>10 ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/all" resname="list_positions/all" approved="yes" xml:space="preserve">
+        <source>all</source>
+        <target state="final">viskas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+viskas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/last" resname="list_positions/last" approved="yes" xml:space="preserve">
+        <source>last</source>
+        <target state="final">paskutinis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+paskutinis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/random" resname="list_positions/random" approved="yes" xml:space="preserve">
+        <source>random</source>
+        <target state="final">atsitiktinis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/next backdrop" resname="backdrops/next backdrop" xml:space="preserve">
+        <source>next backdrop</source>
+        <target state="translated">kitas fonas
+kitas  fonas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kitas fonas: adapted from Scratch's translation, not yet reviewed. Scratch text has two blanks ("kitas  fonas"); both spellings are accepted.
+kitas  fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/previous backdrop" resname="backdrops/previous backdrop" approved="yes" xml:space="preserve">
+        <source>previous backdrop</source>
+        <target state="final">ankstesnis fonas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+ankstesnis fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/random backdrop" resname="backdrops/random backdrop" approved="yes" xml:space="preserve">
+        <source>random backdrop</source>
+        <target state="final">atsitiktinis fonas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinis fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_mouse_" resname="sprites/_mouse_" approved="yes" xml:space="preserve">
+        <source>mouse-pointer</source>
+        <target state="final">pelės žymeklis
+pelės žymeklį
+pelės žymeklio</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+pelės žymeklis: taken from Scratch's translation, reviewed.
+pelės žymeklį: taken from Scratch's translation, reviewed.
+pelės žymeklio: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_random_" resname="sprites/_random_" approved="yes" xml:space="preserve">
+        <source>random position / random direction</source>
+        <target state="final">atsitiktinė pozicija
+atsitiktinę kryptį</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinė pozicija: taken from Scratch's translation, reviewed.
+atsitiktinę kryptį: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_edge_" resname="sprites/_edge_" xml:space="preserve">
+        <source>edge</source>
+        <target state="translated">kraštą
+kraštas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kraštą: taken from Scratch's translation, reviewed.
+kraštas: adapted from Scratch's translation, not yet reviewed. Scratch has only "kraštą" (accusative).</note>
+      </trans-unit>
+      <trans-unit id="sprites/_myself_" resname="sprites/_myself_" approved="yes" xml:space="preserve">
+        <source>myself</source>
+        <target state="final">savęs</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+savęs: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_stage_" resname="sprites/_stage_" approved="yes" xml:space="preserve">
+        <source>Stage</source>
+        <target state="final">Scena</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Scena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_xposition" resname="reporters/motion_xposition" xml:space="preserve">
+        <source>x position</source>
+        <target state="translated">x vieta
+x koordinatė</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+x vieta: taken from Scratch's translation, reviewed.
+x koordinatė: adapted from Scratch's translation, not yet reviewed. Scratch words of the "of" block (SENSING_OF_*), used here as extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_yposition" resname="reporters/motion_yposition" xml:space="preserve">
+        <source>y position</source>
+        <target state="translated">y vieta
+y koordinatė</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+y vieta: taken from Scratch's translation, reviewed.
+y koordinatė: adapted from Scratch's translation, not yet reviewed. Scratch words of the "of" block (SENSING_OF_*), used here as extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_direction" resname="reporters/motion_direction" approved="yes" xml:space="preserve">
+        <source>direction</source>
+        <target state="final">kryptis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kryptis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:number" resname="reporters/looks_costumenumbername:number" xml:space="preserve">
+        <source>costume number</source>
+        <target state="translated">kaukė numeris
+kaukės nr.</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kaukė numeris: no Scratch text exists, newly translated, not yet reviewed. composed of the block "kaukė %1" and the dropdown words (LOOKS_NUMBERNAME_*), no single Scratch string.
+kaukės nr.: adapted from Scratch's translation, not yet reviewed. SENSING_OF_COSTUMENUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:name" resname="reporters/looks_costumenumbername:name" xml:space="preserve">
+        <source>costume name</source>
+        <target state="translated">kaukė vardas
+kaukės pavadinimas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kaukė vardas: no Scratch text exists, newly translated, not yet reviewed. composed of the block "kaukė %1" and the dropdown words (LOOKS_NUMBERNAME_*), no single Scratch string.
+kaukės pavadinimas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_COSTUMENUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:number" resname="reporters/looks_backdropnumbername:number" xml:space="preserve">
+        <source>backdrop number</source>
+        <target state="translated">fonas numeris
+fono nr.</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+fonas numeris: no Scratch text exists, newly translated, not yet reviewed. composed like the costume entries.
+fono nr.: adapted from Scratch's translation, not yet reviewed. SENSING_OF_BACKDROPNUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:name" resname="reporters/looks_backdropnumbername:name" xml:space="preserve">
+        <source>backdrop name</source>
+        <target state="translated">fonas vardas
+fono pavadinimas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+fonas vardas: no Scratch text exists, newly translated, not yet reviewed. composed like the costume entries.
+fono pavadinimas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_BACKDROPNUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_size" resname="reporters/looks_size" approved="yes" xml:space="preserve">
+        <source>size</source>
+        <target state="final">dydis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+dydis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sound_volume" resname="reporters/sound_volume" xml:space="preserve">
+        <source>volume</source>
+        <target state="translated">garsumas
+garsas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+garsumas: taken from Scratch's translation, reviewed.
+garsas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_VOLUME, extra alias (the block itself says "garsumas").</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_answer" resname="reporters/sensing_answer" approved="yes" xml:space="preserve">
+        <source>answer</source>
+        <target state="final">atsakas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsakas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_loudness" resname="reporters/sensing_loudness" xml:space="preserve">
+        <source>loudness</source>
+        <target state="translated">mikrofono garsumas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mikrofono garsumas: adapted from Scratch's translation, not yet reviewed. Scratch LT uses "garsumas" for both volume and loudness, so loudness needs another name.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_timer" resname="reporters/sensing_timer" approved="yes" xml:space="preserve">
+        <source>timer</source>
+        <target state="final">laikmatis</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+laikmatis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:YEAR" resname="reporters/sensing_current:YEAR" approved="yes" xml:space="preserve">
+        <source>year</source>
+        <target state="final">metai</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+metai: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MONTH" resname="reporters/sensing_current:MONTH" approved="yes" xml:space="preserve">
+        <source>month</source>
+        <target state="final">mėnuo</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mėnuo: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DATE" resname="reporters/sensing_current:DATE" approved="yes" xml:space="preserve">
+        <source>date</source>
+        <target state="final">mėn. diena</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mėn. diena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DAYOFWEEK" resname="reporters/sensing_current:DAYOFWEEK" approved="yes" xml:space="preserve">
+        <source>day of week</source>
+        <target state="final">savaitės diena</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+savaitės diena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:HOUR" resname="reporters/sensing_current:HOUR" approved="yes" xml:space="preserve">
+        <source>hour</source>
+        <target state="final">valanda</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+valanda: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MINUTE" resname="reporters/sensing_current:MINUTE" approved="yes" xml:space="preserve">
+        <source>minute</source>
+        <target state="final">minutė</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+minutė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:SECOND" resname="reporters/sensing_current:SECOND" approved="yes" xml:space="preserve">
+        <source>second</source>
+        <target state="final">sekundė</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+sekundė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_username" resname="reporters/sensing_username" approved="yes" xml:space="preserve">
+        <source>username</source>
+        <target state="final">vartotojo vardas</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+vartotojo vardas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

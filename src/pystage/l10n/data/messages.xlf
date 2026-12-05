@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="messages" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="variable_missing" resname="variable_missing" xml:space="preserve">
+        <source>The variable {name} does not exist.</source>
+      </trans-unit>
+      <trans-unit id="list_missing" resname="list_missing" xml:space="preserve">
+        <source>The list {name} does not exist.</source>
+      </trans-unit>
+      <trans-unit id="variable_exists" resname="variable_exists" xml:space="preserve">
+        <source>The variable {name} already exists!</source>
+      </trans-unit>
+      <trans-unit id="list_exists" resname="list_exists" xml:space="preserve">
+        <source>The list {name} already exists!</source>
+      </trans-unit>
+      <trans-unit id="bad_key" resname="bad_key" xml:space="preserve">
+        <source>Bad key: {key}. Allowed are a-z, 0-9, space, enter, the arrow keys (e.g. 'left arrow') and any.</source>
+      </trans-unit>
+      <trans-unit id="operator_unsupported" resname="operator_unsupported" xml:space="preserve">
+        <source>Operator {operator} not supported.</source>
+      </trans-unit>
+      <trans-unit id="sprite_unknown" resname="sprite_unknown" xml:space="preserve">
+        <source>Sprite {sprite} unknown.</source>
+      </trans-unit>
+      <trans-unit id="effect_range" resname="effect_range" xml:space="preserve">
+        <source>Invalid value. Must be between 0 and 200.</source>
+      </trans-unit>
+      <trans-unit id="block_parameters" resname="block_parameters" xml:space="preserve">
+        <source>Your code block '{name}' needs zero or one parameter. The parameter is usually called self.</source>
+      </trans-unit>
+      <trans-unit id="block_no_refresh" resname="block_no_refresh" xml:space="preserve">
+        <source>Your code block '{name}' is set to no refresh. In this case, yield must not be used.</source>
+      </trans-unit>
+      <trans-unit id="block_not_def" resname="block_not_def" xml:space="preserve">
+        <source>'{name}' must be a normal function defined with def.</source>
+      </trans-unit>
+      <trans-unit id="sound_unavailable" resname="sound_unavailable" xml:space="preserve">
+        <source>WARNING: No sound available. ({error})</source>
+      </trans-unit>
+      <trans-unit id="sound_no_channel" resname="sound_no_channel" xml:space="preserve">
+        <source>WARNING: No more free sound channels. Can't play '{name}'.</source>
+      </trans-unit>
+      <trans-unit id="sound_not_found" resname="sound_not_found" xml:space="preserve">
+        <source>WARNING: Sound '{name}' not found.</source>
+      </trans-unit>
+      <trans-unit id="sound_not_loaded" resname="sound_not_loaded" xml:space="preserve">
+        <source>WARNING: Sound '{name}' can't be loaded, try to convert it to wav or ogg format. ({error})</source>
+      </trans-unit>
+      <trans-unit id="svg_notice" resname="svg_notice" xml:space="preserve">
+        <source>
+WARNING: SVG conversion is for convenience only
+and might not work as expected. It is recommended
+to manually convert to bitmap graphics (png or jpg).
+</source>
+      </trans-unit>
+      <trans-unit id="pygame_version" resname="pygame_version" xml:space="preserve">
+        <source>pygame-ce version 2 or higher is required for PyStage.
+Remove classic pygame and install pygame-ce:
+pip uninstall pygame &amp;&amp; pip install --upgrade pygame-ce</source>
+      </trans-unit>
+      <trans-unit id="error_in" resname="error_in" xml:space="preserve">
+        <source>Error in {file}, line {line}</source>
+      </trans-unit>
+      <trans-unit id="monitor_length" resname="monitor_length" xml:space="preserve">
+        <source>length {length}</source>
+      </trans-unit>
+      <trans-unit id="monitor_empty" resname="monitor_empty" xml:space="preserve">
+        <source>(empty)</source>
+      </trans-unit>
+      <trans-unit id="reporter_unknown" resname="reporter_unknown" xml:space="preserve">
+        <source>Unknown reporter: {reporter}.</source>
+      </trans-unit>
+      <trans-unit id="reporter_unavailable" resname="reporter_unavailable" xml:space="preserve">
+        <source>The reporter {reporter} does not exist for this sprite or stage.</source>
+      </trans-unit>
+      <trans-unit id="stage_name" resname="stage_name" xml:space="preserve">
+        <source>Stage</source>
+      </trans-unit>
+      <trans-unit id="reporter:motion_xposition" resname="reporter:motion_xposition" xml:space="preserve">
+        <source>x position</source>
+      </trans-unit>
+      <trans-unit id="reporter:motion_yposition" resname="reporter:motion_yposition" xml:space="preserve">
+        <source>y position</source>
+      </trans-unit>
+      <trans-unit id="reporter:motion_direction" resname="reporter:motion_direction" xml:space="preserve">
+        <source>direction</source>
+      </trans-unit>
+      <trans-unit id="reporter:looks_costumenumbername:number" resname="reporter:looks_costumenumbername:number" xml:space="preserve">
+        <source>costume number</source>
+      </trans-unit>
+      <trans-unit id="reporter:looks_costumenumbername:name" resname="reporter:looks_costumenumbername:name" xml:space="preserve">
+        <source>costume name</source>
+      </trans-unit>
+      <trans-unit id="reporter:looks_backdropnumbername:number" resname="reporter:looks_backdropnumbername:number" xml:space="preserve">
+        <source>backdrop number</source>
+      </trans-unit>
+      <trans-unit id="reporter:looks_backdropnumbername:name" resname="reporter:looks_backdropnumbername:name" xml:space="preserve">
+        <source>backdrop name</source>
+      </trans-unit>
+      <trans-unit id="reporter:looks_size" resname="reporter:looks_size" xml:space="preserve">
+        <source>size</source>
+      </trans-unit>
+      <trans-unit id="reporter:sound_volume" resname="reporter:sound_volume" xml:space="preserve">
+        <source>volume</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_answer" resname="reporter:sensing_answer" xml:space="preserve">
+        <source>answer</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_loudness" resname="reporter:sensing_loudness" xml:space="preserve">
+        <source>loudness</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_timer" resname="reporter:sensing_timer" xml:space="preserve">
+        <source>timer</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:YEAR" resname="reporter:sensing_current:YEAR" xml:space="preserve">
+        <source>year</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:MONTH" resname="reporter:sensing_current:MONTH" xml:space="preserve">
+        <source>month</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:DATE" resname="reporter:sensing_current:DATE" xml:space="preserve">
+        <source>date</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:DAYOFWEEK" resname="reporter:sensing_current:DAYOFWEEK" xml:space="preserve">
+        <source>day of week</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:HOUR" resname="reporter:sensing_current:HOUR" xml:space="preserve">
+        <source>hour</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:MINUTE" resname="reporter:sensing_current:MINUTE" xml:space="preserve">
+        <source>minute</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:SECOND" resname="reporter:sensing_current:SECOND" xml:space="preserve">
+        <source>second</source>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_username" resname="reporter:sensing_username" xml:space="preserve">
+        <source>username</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

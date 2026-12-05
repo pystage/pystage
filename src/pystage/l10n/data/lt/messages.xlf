@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="messages" source-language="en" target-language="lt" datatype="plaintext">
+    <body>
+      <trans-unit id="variable_missing" resname="variable_missing" approved="yes" xml:space="preserve">
+        <source>The variable {name} does not exist.</source>
+        <target state="final">Kintamojo {name} nėra.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="list_missing" resname="list_missing" approved="yes" xml:space="preserve">
+        <source>The list {name} does not exist.</source>
+        <target state="final">Sąrašo {name} nėra.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="variable_exists" resname="variable_exists" approved="yes" xml:space="preserve">
+        <source>The variable {name} already exists!</source>
+        <target state="final">Kintamasis vardu "{name}" jau yra.</target>
+        <note from="developer">Origin: taken from Scratch's translation. Scratch text with %1 replaced by {name}.</note>
+      </trans-unit>
+      <trans-unit id="list_exists" resname="list_exists" approved="yes" xml:space="preserve">
+        <source>The list {name} already exists!</source>
+        <target state="final">Jau egzistuoja sąrašas pavadintas "{name}".</target>
+        <note from="developer">Origin: taken from Scratch's translation. Scratch text with %1 replaced by {name}.</note>
+      </trans-unit>
+      <trans-unit id="bad_key" resname="bad_key" approved="yes" xml:space="preserve">
+        <source>Bad key: {key}. Allowed are a-z, 0-9, space, enter, the arrow keys (e.g. 'left arrow') and any.</source>
+        <target state="final">Netinkamas klavišas: {key}. Leidžiami a-z, 0-9, tarpas, įvesties klavišas, rodyklių klavišai (pvz., 'rodyklė kairėn') ir bet kuris klavišas.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="operator_unsupported" resname="operator_unsupported" approved="yes" xml:space="preserve">
+        <source>Operator {operator} not supported.</source>
+        <target state="final">Funkcija {operator} nepalaikoma.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="sprite_unknown" resname="sprite_unknown" approved="yes" xml:space="preserve">
+        <source>Sprite {sprite} unknown.</source>
+        <target state="final">Nežinomas veikėjas {sprite}.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated. Is "veikėjas" the right word for sprite? Yeah, pretty much.</note>
+      </trans-unit>
+      <trans-unit id="effect_range" resname="effect_range" approved="yes" xml:space="preserve">
+        <source>Invalid value. Must be between 0 and 200.</source>
+        <target state="final">Netinkama reikšmė. Ji turi būti nuo 0 iki 200.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="block_parameters" resname="block_parameters" approved="yes" xml:space="preserve">
+        <source>Your code block '{name}' needs zero or one parameter. The parameter is usually called self.</source>
+        <target state="final">Tavo kodo blokui '{name}' reikia nulio arba vieno parametro. Parametras paprastai vadinasi self.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="block_no_refresh" resname="block_no_refresh" approved="yes" xml:space="preserve">
+        <source>Your code block '{name}' is set to no refresh. In this case, yield must not be used.</source>
+        <target state="final">Tavo kodo blokas '{name}' nustatytas be ekrano atnaujinimo. Tuomet negalima naudoti yield.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="block_not_def" resname="block_not_def" approved="yes" xml:space="preserve">
+        <source>'{name}' must be a normal function defined with def.</source>
+        <target state="final">'{name}' turi būti paprasta funkcija, apibrėžta su def.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="sound_unavailable" resname="sound_unavailable" approved="yes" xml:space="preserve">
+        <source>WARNING: No sound available. ({error})</source>
+        <target state="final">ĮSPĖJIMAS: Garso nėra. ({error})</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="sound_no_channel" resname="sound_no_channel" approved="yes" xml:space="preserve">
+        <source>WARNING: No more free sound channels. Can't play '{name}'.</source>
+        <target state="final">ĮSPĖJIMAS: Nebėra laisvų garso kanalų. '{name}' negalima paleisti.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="sound_not_found" resname="sound_not_found" approved="yes" xml:space="preserve">
+        <source>WARNING: Sound '{name}' not found.</source>
+        <target state="final">ĮSPĖJIMAS: Garso '{name}' nerasta.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="sound_not_loaded" resname="sound_not_loaded" approved="yes" xml:space="preserve">
+        <source>WARNING: Sound '{name}' can't be loaded, try to convert it to wav or ogg format. ({error})</source>
+        <target state="final">ĮSPĖJIMAS: Garso '{name}' nepavyksta įkelti, pabandyk jį konvertuoti į wav arba ogg formatą. ({error})</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="svg_notice" resname="svg_notice" xml:space="preserve">
+        <source>
+WARNING: SVG conversion is for convenience only
+and might not work as expected. It is recommended
+to manually convert to bitmap graphics (png or jpg).
+</source>
+        <target state="translated">
+ĮSPĖJIMAS: SVG konvertavimas skirtas tik patogumui
+ir gali veikti ne taip, kaip tikimasi. Geriausia
+pačiam konvertuoti į rastrinę grafiką (png arba jpg).
+</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated. Is "rastrinė grafika" right for bitmap graphics?</note>
+      </trans-unit>
+      <trans-unit id="pygame_version" resname="pygame_version" approved="yes" xml:space="preserve">
+        <source>pygame-ce version 2 or higher is required for PyStage.
+Remove classic pygame and install pygame-ce:
+pip uninstall pygame &amp;&amp; pip install --upgrade pygame-ce</source>
+        <target state="final">PyStage reikalauja pygame-ce 2 ar naujesnės versijos.
+Pašalink paprastają pygame ir įdiek pygame-ce:
+pip uninstall pygame &amp;&amp; pip install --upgrade pygame-ce</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="error_in" resname="error_in" approved="yes" xml:space="preserve">
+        <source>Error in {file}, line {line}</source>
+        <target state="final">Klaida faile {file}, eilutėje {line}</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="monitor_length" resname="monitor_length" approved="yes" xml:space="preserve">
+        <source>length {length}</source>
+        <target state="final">ilgis {length}</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="monitor_empty" resname="monitor_empty" approved="yes" xml:space="preserve">
+        <source>(empty)</source>
+        <target state="final">(tuščia)</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter_unknown" resname="reporter_unknown" approved="yes" xml:space="preserve">
+        <source>Unknown reporter: {reporter}.</source>
+        <target state="final">Nežinoma reikšmė: {reporter}.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="reporter_unavailable" resname="reporter_unavailable" approved="yes" xml:space="preserve">
+        <source>The reporter {reporter} does not exist for this sprite or stage.</source>
+        <target state="final">Reikšmės {reporter} šiam veikėjui ar scenai nėra.</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.</note>
+      </trans-unit>
+      <trans-unit id="stage_name" resname="stage_name" approved="yes" xml:space="preserve">
+        <source>Stage</source>
+        <target state="final">Scena</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:motion_xposition" resname="reporter:motion_xposition" approved="yes" xml:space="preserve">
+        <source>x position</source>
+        <target state="final">x vieta</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:motion_yposition" resname="reporter:motion_yposition" approved="yes" xml:space="preserve">
+        <source>y position</source>
+        <target state="final">y vieta</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:motion_direction" resname="reporter:motion_direction" approved="yes" xml:space="preserve">
+        <source>direction</source>
+        <target state="final">kryptis</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:looks_costumenumbername:number" resname="reporter:looks_costumenumbername:number" approved="yes" xml:space="preserve">
+        <source>costume number</source>
+        <target state="final">kaukė numeris</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:looks_costumenumbername:name" resname="reporter:looks_costumenumbername:name" approved="yes" xml:space="preserve">
+        <source>costume name</source>
+        <target state="final">kaukė vardas</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:looks_backdropnumbername:number" resname="reporter:looks_backdropnumbername:number" approved="yes" xml:space="preserve">
+        <source>backdrop number</source>
+        <target state="final">fonas numeris</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:looks_backdropnumbername:name" resname="reporter:looks_backdropnumbername:name" approved="yes" xml:space="preserve">
+        <source>backdrop name</source>
+        <target state="final">fonas vardas</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:looks_size" resname="reporter:looks_size" approved="yes" xml:space="preserve">
+        <source>size</source>
+        <target state="final">dydis</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sound_volume" resname="reporter:sound_volume" approved="yes" xml:space="preserve">
+        <source>volume</source>
+        <target state="final">garsumas</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_answer" resname="reporter:sensing_answer" approved="yes" xml:space="preserve">
+        <source>answer</source>
+        <target state="final">atsakas</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_loudness" resname="reporter:sensing_loudness" approved="yes" xml:space="preserve">
+        <source>loudness</source>
+        <target state="final">garsumas</target>
+        <note from="developer">Origin: taken from Scratch's translation. Same word as volume, as in Scratch.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_timer" resname="reporter:sensing_timer" approved="yes" xml:space="preserve">
+        <source>timer</source>
+        <target state="final">laikmatis</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:YEAR" resname="reporter:sensing_current:YEAR" approved="yes" xml:space="preserve">
+        <source>year</source>
+        <target state="final">metai</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:MONTH" resname="reporter:sensing_current:MONTH" approved="yes" xml:space="preserve">
+        <source>month</source>
+        <target state="final">mėnuo</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:DATE" resname="reporter:sensing_current:DATE" approved="yes" xml:space="preserve">
+        <source>date</source>
+        <target state="final">mėn. diena</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:DAYOFWEEK" resname="reporter:sensing_current:DAYOFWEEK" approved="yes" xml:space="preserve">
+        <source>day of week</source>
+        <target state="final">savaitės diena</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:HOUR" resname="reporter:sensing_current:HOUR" approved="yes" xml:space="preserve">
+        <source>hour</source>
+        <target state="final">valanda</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:MINUTE" resname="reporter:sensing_current:MINUTE" approved="yes" xml:space="preserve">
+        <source>minute</source>
+        <target state="final">minutė</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_current:SECOND" resname="reporter:sensing_current:SECOND" approved="yes" xml:space="preserve">
+        <source>second</source>
+        <target state="final">sekundė</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+      <trans-unit id="reporter:sensing_username" resname="reporter:sensing_username" approved="yes" xml:space="preserve">
+        <source>username</source>
+        <target state="final">vartotojo vardas</target>
+        <note from="developer">Origin: taken from Scratch's translation.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="aliases" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="keys/space" resname="keys/space" xml:space="preserve">
+        <source>space</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/left arrow" resname="keys/left arrow" xml:space="preserve">
+        <source>left arrow</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/right arrow" resname="keys/right arrow" xml:space="preserve">
+        <source>right arrow</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/up arrow" resname="keys/up arrow" xml:space="preserve">
+        <source>up arrow</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/down arrow" resname="keys/down arrow" xml:space="preserve">
+        <source>down arrow</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/any" resname="keys/any" xml:space="preserve">
+        <source>any</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="keys/enter" resname="keys/enter" xml:space="preserve">
+        <source>enter</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/abs" resname="math/abs" xml:space="preserve">
+        <source>abs</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/floor" resname="math/floor" xml:space="preserve">
+        <source>floor</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/ceiling" resname="math/ceiling" xml:space="preserve">
+        <source>ceiling</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/sqrt" resname="math/sqrt" xml:space="preserve">
+        <source>sqrt</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/tan" resname="math/tan" xml:space="preserve">
+        <source>tan</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/asin" resname="math/asin" xml:space="preserve">
+        <source>asin</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/acos" resname="math/acos" xml:space="preserve">
+        <source>acos</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/atan" resname="math/atan" xml:space="preserve">
+        <source>atan</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve">
+        <source>e ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve">
+        <source>10 ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/all" resname="list_positions/all" xml:space="preserve">
+        <source>all</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/last" resname="list_positions/last" xml:space="preserve">
+        <source>last</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/random" resname="list_positions/random" xml:space="preserve">
+        <source>random</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/next backdrop" resname="backdrops/next backdrop" xml:space="preserve">
+        <source>next backdrop</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/previous backdrop" resname="backdrops/previous backdrop" xml:space="preserve">
+        <source>previous backdrop</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/random backdrop" resname="backdrops/random backdrop" xml:space="preserve">
+        <source>random backdrop</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_mouse_" resname="sprites/_mouse_" xml:space="preserve">
+        <source>mouse-pointer</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_random_" resname="sprites/_random_" xml:space="preserve">
+        <source>random position / random direction</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_edge_" resname="sprites/_edge_" xml:space="preserve">
+        <source>edge</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_myself_" resname="sprites/_myself_" xml:space="preserve">
+        <source>myself</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_stage_" resname="sprites/_stage_" xml:space="preserve">
+        <source>Stage</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_xposition" resname="reporters/motion_xposition" xml:space="preserve">
+        <source>x position</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_yposition" resname="reporters/motion_yposition" xml:space="preserve">
+        <source>y position</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_direction" resname="reporters/motion_direction" xml:space="preserve">
+        <source>direction</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:number" resname="reporters/looks_costumenumbername:number" xml:space="preserve">
+        <source>costume number</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:name" resname="reporters/looks_costumenumbername:name" xml:space="preserve">
+        <source>costume name</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:number" resname="reporters/looks_backdropnumbername:number" xml:space="preserve">
+        <source>backdrop number</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:name" resname="reporters/looks_backdropnumbername:name" xml:space="preserve">
+        <source>backdrop name</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_size" resname="reporters/looks_size" xml:space="preserve">
+        <source>size</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sound_volume" resname="reporters/sound_volume" xml:space="preserve">
+        <source>volume</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_answer" resname="reporters/sensing_answer" xml:space="preserve">
+        <source>answer</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_loudness" resname="reporters/sensing_loudness" xml:space="preserve">
+        <source>loudness</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_timer" resname="reporters/sensing_timer" xml:space="preserve">
+        <source>timer</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:YEAR" resname="reporters/sensing_current:YEAR" xml:space="preserve">
+        <source>year</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MONTH" resname="reporters/sensing_current:MONTH" xml:space="preserve">
+        <source>month</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DATE" resname="reporters/sensing_current:DATE" xml:space="preserve">
+        <source>date</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DAYOFWEEK" resname="reporters/sensing_current:DAYOFWEEK" xml:space="preserve">
+        <source>day of week</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:HOUR" resname="reporters/sensing_current:HOUR" xml:space="preserve">
+        <source>hour</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MINUTE" resname="reporters/sensing_current:MINUTE" xml:space="preserve">
+        <source>minute</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:SECOND" resname="reporters/sensing_current:SECOND" xml:space="preserve">
+        <source>second</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_username" resname="reporters/sensing_username" xml:space="preserve">
+        <source>username</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

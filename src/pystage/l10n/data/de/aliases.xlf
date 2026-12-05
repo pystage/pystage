@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="aliases" source-language="en" target-language="de" datatype="plaintext">
+    <body>
+      <trans-unit id="keys/space" resname="keys/space" approved="yes" xml:space="preserve">
+        <source>space</source>
+        <target state="final">Leertaste</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Leertaste: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/left arrow" resname="keys/left arrow" approved="yes" xml:space="preserve">
+        <source>left arrow</source>
+        <target state="final">Pfeil nach links</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Pfeil nach links: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/right arrow" resname="keys/right arrow" approved="yes" xml:space="preserve">
+        <source>right arrow</source>
+        <target state="final">Pfeil nach rechts</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Pfeil nach rechts: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/up arrow" resname="keys/up arrow" approved="yes" xml:space="preserve">
+        <source>up arrow</source>
+        <target state="final">Pfeil nach oben</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Pfeil nach oben: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/down arrow" resname="keys/down arrow" approved="yes" xml:space="preserve">
+        <source>down arrow</source>
+        <target state="final">Pfeil nach unten</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Pfeil nach unten: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/any" resname="keys/any" approved="yes" xml:space="preserve">
+        <source>any</source>
+        <target state="final">beliebiges
+beliebige
+beliebige Taste</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+beliebiges: taken from Scratch's translation, reviewed.
+beliebige: adapted from Scratch's translation, reviewed.
+beliebige Taste: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="keys/enter" resname="keys/enter" approved="yes" xml:space="preserve">
+        <source>enter</source>
+        <target state="final">Eingabetaste</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Eingabetaste: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/abs" resname="math/abs" approved="yes" xml:space="preserve">
+        <source>abs</source>
+        <target state="final">Betrag</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Betrag: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/floor" resname="math/floor" approved="yes" xml:space="preserve">
+        <source>floor</source>
+        <target state="final">abrunden</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+abrunden: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/ceiling" resname="math/ceiling" approved="yes" xml:space="preserve">
+        <source>ceiling</source>
+        <target state="final">aufrunden</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+aufrunden: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/sqrt" resname="math/sqrt" approved="yes" xml:space="preserve">
+        <source>sqrt</source>
+        <target state="final">Wurzel</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Wurzel: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/tan" resname="math/tan" xml:space="preserve">
+        <source>tan</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/asin" resname="math/asin" xml:space="preserve">
+        <source>asin</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/acos" resname="math/acos" xml:space="preserve">
+        <source>acos</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/atan" resname="math/atan" xml:space="preserve">
+        <source>atan</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve">
+        <source>e ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve">
+        <source>10 ^</source>
+        <note from="developer">One alias per line. All of them are accepted in programs.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/all" resname="list_positions/all" approved="yes" xml:space="preserve">
+        <source>all</source>
+        <target state="final">alles</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+alles: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/last" resname="list_positions/last" approved="yes" xml:space="preserve">
+        <source>last</source>
+        <target state="final">letztes</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+letztes: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/random" resname="list_positions/random" approved="yes" xml:space="preserve">
+        <source>random</source>
+        <target state="final">zufälliges
+zufällig</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+zufälliges: taken from Scratch's translation, reviewed.
+zufällig: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/next backdrop" resname="backdrops/next backdrop" approved="yes" xml:space="preserve">
+        <source>next backdrop</source>
+        <target state="final">nächstes Bühnenbild</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+nächstes Bühnenbild: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/previous backdrop" resname="backdrops/previous backdrop" approved="yes" xml:space="preserve">
+        <source>previous backdrop</source>
+        <target state="final">vorheriges Bühnenbild</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+vorheriges Bühnenbild: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/random backdrop" resname="backdrops/random backdrop" approved="yes" xml:space="preserve">
+        <source>random backdrop</source>
+        <target state="final">zufälliges Bühnenbild</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+zufälliges Bühnenbild: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_mouse_" resname="sprites/_mouse_" approved="yes" xml:space="preserve">
+        <source>mouse-pointer</source>
+        <target state="final">Mauszeiger</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Mauszeiger: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_random_" resname="sprites/_random_" approved="yes" xml:space="preserve">
+        <source>random position / random direction</source>
+        <target state="final">Zufallsposition
+Zufallsrichtung</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Zufallsposition: taken from Scratch's translation, reviewed.
+Zufallsrichtung: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_edge_" resname="sprites/_edge_" approved="yes" xml:space="preserve">
+        <source>edge</source>
+        <target state="final">Rand</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Rand: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_myself_" resname="sprites/_myself_" approved="yes" xml:space="preserve">
+        <source>myself</source>
+        <target state="final">mir selbst</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mir selbst: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_stage_" resname="sprites/_stage_" approved="yes" xml:space="preserve">
+        <source>Stage</source>
+        <target state="final">Bühne</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Bühne: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_xposition" resname="reporters/motion_xposition" approved="yes" xml:space="preserve">
+        <source>x position</source>
+        <target state="final">x-Position</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+x-Position: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_yposition" resname="reporters/motion_yposition" approved="yes" xml:space="preserve">
+        <source>y position</source>
+        <target state="final">y-Position</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+y-Position: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_direction" resname="reporters/motion_direction" approved="yes" xml:space="preserve">
+        <source>direction</source>
+        <target state="final">Richtung</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Richtung: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:number" resname="reporters/looks_costumenumbername:number" approved="yes" xml:space="preserve">
+        <source>costume number</source>
+        <target state="final">Kostümnummer
+Kostüm Nummer</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Kostümnummer: taken from Scratch's translation, reviewed.
+Kostüm Nummer: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:name" resname="reporters/looks_costumenumbername:name" approved="yes" xml:space="preserve">
+        <source>costume name</source>
+        <target state="final">Kostümname
+Kostüm Name</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Kostümname: taken from Scratch's translation, reviewed.
+Kostüm Name: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:number" resname="reporters/looks_backdropnumbername:number" approved="yes" xml:space="preserve">
+        <source>backdrop number</source>
+        <target state="final">Bühnenbildnummer
+Bühnenbild Nummer</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Bühnenbildnummer: taken from Scratch's translation, reviewed.
+Bühnenbild Nummer: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:name" resname="reporters/looks_backdropnumbername:name" approved="yes" xml:space="preserve">
+        <source>backdrop name</source>
+        <target state="final">Bühnenbildname
+Bühnenbild Name</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Bühnenbildname: taken from Scratch's translation, reviewed.
+Bühnenbild Name: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_size" resname="reporters/looks_size" approved="yes" xml:space="preserve">
+        <source>size</source>
+        <target state="final">Größe</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Größe: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sound_volume" resname="reporters/sound_volume" approved="yes" xml:space="preserve">
+        <source>volume</source>
+        <target state="final">Lautstärke</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Lautstärke: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_answer" resname="reporters/sensing_answer" approved="yes" xml:space="preserve">
+        <source>answer</source>
+        <target state="final">Antwort</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Antwort: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_loudness" resname="reporters/sensing_loudness" approved="yes" xml:space="preserve">
+        <source>loudness</source>
+        <target state="final">Mikrofon-Lautstärke</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Mikrofon-Lautstärke: adapted from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_timer" resname="reporters/sensing_timer" approved="yes" xml:space="preserve">
+        <source>timer</source>
+        <target state="final">Stoppuhr</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Stoppuhr: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:YEAR" resname="reporters/sensing_current:YEAR" approved="yes" xml:space="preserve">
+        <source>year</source>
+        <target state="final">Jahr</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Jahr: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MONTH" resname="reporters/sensing_current:MONTH" approved="yes" xml:space="preserve">
+        <source>month</source>
+        <target state="final">Monat</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Monat: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DATE" resname="reporters/sensing_current:DATE" approved="yes" xml:space="preserve">
+        <source>date</source>
+        <target state="final">Datum</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Datum: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DAYOFWEEK" resname="reporters/sensing_current:DAYOFWEEK" approved="yes" xml:space="preserve">
+        <source>day of week</source>
+        <target state="final">Wochentag</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Wochentag: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:HOUR" resname="reporters/sensing_current:HOUR" approved="yes" xml:space="preserve">
+        <source>hour</source>
+        <target state="final">Stunde</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Stunde: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MINUTE" resname="reporters/sensing_current:MINUTE" approved="yes" xml:space="preserve">
+        <source>minute</source>
+        <target state="final">Minute</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Minute: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:SECOND" resname="reporters/sensing_current:SECOND" approved="yes" xml:space="preserve">
+        <source>second</source>
+        <target state="final">Sekunde</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Sekunde: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_username" resname="reporters/sensing_username" approved="yes" xml:space="preserve">
+        <source>username</source>
+        <target state="final">Benutzername</target>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Benutzername: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

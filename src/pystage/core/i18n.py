@@ -17,21 +17,29 @@ This module is the only place that knows about other languages. It contains
    :func:`set_language`, the English API is the default.
 
 Only the English alias tables and messages are defined in this file. Every
-other language is a directory ``l10n/data/<lang>/`` with the tables
-``messages.tsv`` and ``aliases.tsv`` that are loaded when this module is
-imported; their ``origin`` column tells which strings are taken from Scratch's
-own translation (scratch-l10n) and which are not. Messages and aliases that
-are missing for a language fall back to English, so a translation can be
-added step by step.
+other language is a directory ``l10n/data/<lang>/`` with the bilingual XLIFF 1.2
+files ``messages.xlf`` and ``aliases.xlf`` that are loaded when this module is
+imported (they are reviewed on Hosted Weblate). In ``messages.xlf`` a
+``trans-unit`` has the message key as id, the English text as source and the
+translation as target. In ``aliases.xlf`` the id is ``<table>/<canonical value>``,
+the source is a readable English name of that value and the target lists the
+accepted aliases, one per line. The notes of a unit tell the origin of a text
+(taken from Scratch's own translation (scratch-l10n) or not) and comments of the
+reviewers. Every non-empty target is used, whatever its state. Messages and
+aliases that are missing for a language fall back to English, so a translation
+can be added step by step. Language independent templates with all units and
+without targets are ``l10n/data/messages.xlf`` and ``aliases.xlf``.
 
 Adding a language
 -----------------
-Add the directory ``l10n/data/<lang>/`` with ``messages.tsv`` and
-``aliases.tsv``. Nothing else needs to change (see TRANSLATING.md).
+Add the directory ``l10n/data/<lang>/`` with ``messages.xlf`` and
+``aliases.xlf`` (copies of the templates with ``target-language`` set).
+Nothing else needs to change (see TRANSLATING.md).
 """
 
 import csv
 import os
+import xml.etree.ElementTree as ET
 
 # The language of the messages, see set_language().
 _language = "en"
@@ -55,7 +63,7 @@ def get_language():
 #
 
 # Only the English aliases are defined here; the aliases of every other
-# language are loaded from l10n/data/<lang>/aliases.tsv below.
+# language are loaded from l10n/data/<lang>/aliases.xlf below.
 ALIASES = {
     # Keys for when_key_pressed and key_pressed.
     "keys": {
@@ -123,8 +131,9 @@ ALIASES = {
 ##
 # Translation tables
 #
-# Every language other than English lives in tab-separated tables in
-# pystage/l10n/data/<lang>/ (see TRANSLATING.md). They are loaded here.
+# Every language other than English lives in XLIFF files (messages, aliases) and
+# a tab-separated table (api) in pystage/l10n/data/<lang>/ (see TRANSLATING.md).
+# The XLIFF files are loaded here.
 
 _DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "l10n", "data")
 
@@ -183,21 +192,122 @@ def _load_table(path, columns):
     return [dict(zip(header, fields)) for number, fields in rows if len(fields) == len(header)]
 
 
+_XLIFF = "{urn:oasis:names:tc:xliff:document:1.2}"
+_XML_SPACE = "{http://www.w3.org/XML/1998/namespace}space"
+
+
+class Unit:
+    """A ``trans-unit`` of an XLIFF file.
+
+    The attributes are kept as lists of ``(name, value)`` so that a file that is
+    read and written again keeps its form (see ``pystage.l10n.review``).
+    ``target`` is None if the unit has no ``<target>``.
+    """
+
+    def __init__(self, attrs, source, target=None, target_attrs=(), notes=(), contexts=()):
+        self.attrs = list(attrs)
+        self.source = source
+        self.target = target
+        self.target_attrs = list(target_attrs)
+        self.notes = list(notes)  # (from, text)
+        self.contexts = list(contexts)  # (purpose, [(context-type, text)])
+
+    def attr(self, name, default=None):
+        return next((v for k, v in self.attrs if k == name), default)
+
+    @property
+    def id(self):
+        return self.attr("id", "")
+
+    @property
+    def state(self):
+        return next((v for k, v in self.target_attrs if k == "state"), None)
+
+    @property
+    def approved(self):
+        return self.attr("approved") == "yes"
+
+
+class XliffFile:
+    """The content of an XLIFF 1.2 file with one ``<file>`` and a flat ``<body>``."""
+
+    def __init__(self, file_attrs, units):
+        self.file_attrs = list(file_attrs)
+        self.units = list(units)
+
+    def attr(self, name, default=None):
+        return next((v for k, v in self.file_attrs if k == name), default)
+
+
+def _name(clark):
+    return "xml:space" if clark == _XML_SPACE else clark
+
+
+def _text(element):
+    return "".join(element.itertext()) if element is not None else None
+
+
+def read_xliff(path):
+    """Read an XLIFF 1.2 file with the standard library.
+
+    Raises ``OSError``, ``xml.etree.ElementTree.ParseError`` or ``ValueError``
+    if the file cannot be read; the callers decide how to react.
+    """
+    root = ET.parse(path).getroot()
+    if root.tag != _XLIFF + "xliff":
+        raise ValueError("this is not an XLIFF 1.2 file")
+    file = root.find(_XLIFF + "file")
+    if file is None:
+        raise ValueError("the file has no <file> element")
+    units = []
+    for element in file.iter(_XLIFF + "trans-unit"):
+        source = element.find(_XLIFF + "source")
+        target = element.find(_XLIFF + "target")
+        units.append(Unit(
+            [(_name(k), v) for k, v in element.attrib.items()],
+            _text(source) or "",
+            _text(target),
+            [(_name(k), v) for k, v in target.attrib.items()] if target is not None else [],
+            [(n.get("from", ""), _text(n) or "") for n in element.findall(_XLIFF + "note")],
+            [(g.get("purpose", ""), [(c.get("context-type", ""), _text(c) or "") for c in g.findall(_XLIFF + "context")])
+             for g in element.findall(_XLIFF + "context-group")]))
+    return XliffFile([(_name(k), v) for k, v in file.attrib.items()], units)
+
+
+def alias_lines(target):
+    """The aliases in the target of an alias unit: one per line, blank lines ignored."""
+    return [line.strip() for line in (target or "").split("\n") if line.strip()]
+
+
 def _load_languages():
     if not os.path.isdir(_DATA_DIR):
         return
     for lang in sorted(os.listdir(_DATA_DIR)):
         folder = os.path.join(_DATA_DIR, lang)
-        messages = os.path.join(folder, "messages.tsv")
+        # A damaged file never makes pystage unimportable, the check in
+        # pystage.l10n.review reports it. Its texts are missing (English is used).
+        messages = os.path.join(folder, "messages.xlf")
         if os.path.isfile(messages):
-            MESSAGES[lang] = {row["key"]: row["text"].replace("\\n", "\n") for row in _load_table(messages, ("key", "text"))}
-        aliases = os.path.join(folder, "aliases.tsv")
+            MESSAGES[lang] = {}
+            try:
+                for unit in read_xliff(messages).units:
+                    if unit.target and unit.target.strip():
+                        MESSAGES[lang][unit.id] = unit.target
+            except (OSError, ET.ParseError, ValueError):
+                pass
+        aliases = os.path.join(folder, "aliases.xlf")
         if os.path.isfile(aliases):
-            for row in _load_table(aliases, ("table", "canonical", "alias")):
-                if row["table"] not in ALIASES:
+            try:
+                units = read_xliff(aliases).units
+            except (OSError, ET.ParseError, ValueError):
+                continue
+            for unit in units:
+                table, _, canonical = unit.id.partition("/")
+                if table not in ALIASES or not canonical:
                     continue
-                table = ALIASES[row["table"]].setdefault(lang, {})
-                table.setdefault(row["canonical"], []).append(row["alias"])
+                names = alias_lines(unit.target)
+                if names:
+                    ALIASES[table].setdefault(lang, {}).setdefault(canonical, []).extend(names)
 
 
 def _build_lookup():
