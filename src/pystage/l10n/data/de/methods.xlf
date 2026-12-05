@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="methods" source-language="en" target-language="de" datatype="plaintext">
+    <body>
+      <trans-unit id="control_create_clone_of_myself" resname="control_create_clone_of_myself" approved="yes" xml:space="preserve">
+        <source>create_clone_of_myself</source>
+        <target state="final">erzeuge_klon_von_mir</target>
+        <note from="developer">Scratch block: erzeuge Klon von %1 + mir selbst
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_create_clone_of_sprite" resname="control_create_clone_of_sprite" approved="yes" xml:space="preserve">
+        <source>create_clone_of_sprite</source>
+        <target state="final">erzeuge_klon_von_sprite</target>
+        <note from="developer">Scratch block: erzeuge Klon von %1
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_delete_this_clone" resname="control_delete_this_clone" approved="yes" xml:space="preserve">
+        <source>delete_this_clone</source>
+        <target state="final">lösche_diesen_klon</target>
+        <note from="developer">Scratch block: lösche diesen Klon
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_start_as_clone" resname="control_start_as_clone" approved="yes" xml:space="preserve">
+        <source>when_i_start_as_a_clone</source>
+        <target state="final">wenn_ich_als_klon_entstehe</target>
+        <note from="developer">Scratch block: Wenn ich als Klon entstehe
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_stop_all" resname="control_stop_all" approved="yes" xml:space="preserve">
+        <source>stop_all</source>
+        <target state="final">stoppe_alles</target>
+        <note from="developer">Scratch block: stoppe + alles
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sprite/control_stop_other" resname="sprite/control_stop_other" approved="yes" xml:space="preserve">
+        <source>stop_other_scripts_in_sprite</source>
+        <target state="final">stoppe_andere_skripte_der_figur</target>
+        <note from="developer">Scratch block: stoppe + andere Skripte der Figur
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="stage/control_stop_other" resname="stage/control_stop_other" approved="yes" xml:space="preserve">
+        <source>stop_other_scripts_in_stage</source>
+        <target state="final">stoppe_andere_skripte_der_bühne</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="control_stop_this" resname="control_stop_this" approved="yes" xml:space="preserve">
+        <source>stop_this_script</source>
+        <target state="final">stoppe_dieses_skript</target>
+        <note from="developer">Scratch block: stoppe + dieses Skript
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_wait" resname="control_wait" approved="yes" xml:space="preserve">
+        <source>wait</source>
+        <target state="final">warte_sekunden</target>
+        <note from="developer">Scratch block: warte %1 Sekunden
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_addtolist" resname="data_addtolist" approved="yes" xml:space="preserve">
+        <source>add_to_list</source>
+        <target state="final">füge_zu_liste_hinzu</target>
+        <note from="developer">Scratch block: füge %1 zu %2 hinzu
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_changevariableby" resname="data_changevariableby" approved="yes" xml:space="preserve">
+        <source>change_variable_by</source>
+        <target state="final">ändere_variable_um</target>
+        <note from="developer">Scratch block: ändere %1 um %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deletealloflist" resname="data_deletealloflist" approved="yes" xml:space="preserve">
+        <source>delete_all_of_list</source>
+        <target state="final">lösche_alles_aus_liste</target>
+        <note from="developer">Scratch block: lösche alles aus %1
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deleteoflist" resname="data_deleteoflist" approved="yes" xml:space="preserve">
+        <source>delete_item_of_list</source>
+        <target state="final">lösche_element_aus_liste</target>
+        <note from="developer">Scratch block: lösche %1 aus %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidelist" resname="data_hidelist" approved="yes" xml:space="preserve">
+        <source>hide_list</source>
+        <target state="final">verstecke_liste</target>
+        <note from="developer">Scratch block: verstecke Liste %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidevariable" resname="data_hidevariable" approved="yes" xml:space="preserve">
+        <source>hide_variable</source>
+        <target state="final">verstecke_variable</target>
+        <note from="developer">Scratch block: verstecke Variable %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_insertatlist" resname="data_insertatlist" approved="yes" xml:space="preserve">
+        <source>insert_at_list</source>
+        <target state="final">füge_in_liste_ein</target>
+        <note from="developer">Scratch block: füge %1 bei %2 in %3 ein
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemnumoflist" resname="data_itemnumoflist" approved="yes" xml:space="preserve">
+        <source>item_number_in_list</source>
+        <target state="final">nummer_in_liste</target>
+        <note from="developer">Scratch block: Nummer von %1 in %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemoflist" resname="data_itemoflist" approved="yes" xml:space="preserve">
+        <source>item_of_list</source>
+        <target state="final">element_von_liste</target>
+        <note from="developer">Scratch block: Element %1 von %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_lengthoflist" resname="data_lengthoflist" approved="yes" xml:space="preserve">
+        <source>length_of_list</source>
+        <target state="final">länge_von_liste</target>
+        <note from="developer">Scratch block: Länge von %1
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listcontainsitem" resname="data_listcontainsitem" approved="yes" xml:space="preserve">
+        <source>list_contains</source>
+        <target state="final">liste_enthält</target>
+        <note from="developer">Scratch block: %1 enthält %2?
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listvariable" resname="data_listvariable" approved="yes" xml:space="preserve">
+        <source>get_list</source>
+        <target state="final">gib_liste</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_replaceitemoflist" resname="data_replaceitemoflist" approved="yes" xml:space="preserve">
+        <source>replace_item_of_list</source>
+        <target state="final">ersetze_element_von_liste</target>
+        <note from="developer">Scratch block: ersetze Element %1 von %2 durch %3
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_setvariableto" resname="data_setvariableto" approved="yes" xml:space="preserve">
+        <source>set_variable</source>
+        <target state="final">setze_variable</target>
+        <note from="developer">Scratch block: setze %1 auf %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showlist" resname="data_showlist" approved="yes" xml:space="preserve">
+        <source>show_list</source>
+        <target state="final">zeige_liste</target>
+        <note from="developer">Scratch block: zeige Liste %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showvariable" resname="data_showvariable" approved="yes" xml:space="preserve">
+        <source>show_variable</source>
+        <target state="final">zeige_variable</target>
+        <note from="developer">Scratch block: zeige Variable %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_variable" resname="data_variable" approved="yes" xml:space="preserve">
+        <source>get_variable</source>
+        <target state="final">gib_variable</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcast" resname="event_broadcast" approved="yes" xml:space="preserve">
+        <source>broadcast</source>
+        <target state="final">sende_an_alle</target>
+        <note from="developer">Scratch block: sende %1 an alle
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcastandwait" resname="event_broadcastandwait" approved="yes" xml:space="preserve">
+        <source>broadcast_and_wait</source>
+        <target state="final">sende_an_alle_und_warte</target>
+        <note from="developer">Scratch block: sende %1 an alle und warte
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto" resname="event_whenbackdropswitchesto" approved="yes" xml:space="preserve">
+        <source>when_backdrop_switches_to</source>
+        <target state="final">wenn_das_bühnenbild_wechselt_zu</target>
+        <note from="developer">Scratch block: Wenn das Bühnenbild zu %1 wechselt
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived" resname="event_whenbroadcastreceived" approved="yes" xml:space="preserve">
+        <source>when_i_receive_message</source>
+        <target state="final">wenn_ich_empfange</target>
+        <note from="developer">Scratch block: Wenn ich %1 empfange
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenflagclicked" resname="event_whenflagclicked" approved="yes" xml:space="preserve">
+        <source>when_program_starts</source>
+        <target state="final">wenn_programm_startet</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness" resname="event_whengreaterthan_loudness" approved="yes" xml:space="preserve">
+        <source>when_loudness_greater_than</source>
+        <target state="final">wenn_lautstärke_größer_als</target>
+        <note from="developer">Scratch block: Wenn %1 &gt; %2 + Lautstärke
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer" resname="event_whengreaterthan_timer" approved="yes" xml:space="preserve">
+        <source>when_timer_greater_than</source>
+        <target state="final">wenn_stoppuhr_größer_als</target>
+        <note from="developer">Scratch block: Wenn %1 &gt; %2 + Stoppuhr
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed" resname="event_whenkeypressed" approved="yes" xml:space="preserve">
+        <source>when_key_pressed</source>
+        <target state="final">wenn_taste_gedrückt_wird</target>
+        <note from="developer">Scratch block: Wenn Taste %1 gedrückt wird
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenstageclicked" resname="event_whenstageclicked" approved="yes" xml:space="preserve">
+        <source>when_stage_clicked</source>
+        <target state="final">wenn_bühne_angeklickt_wird</target>
+        <note from="developer">Scratch block: Wenn die Bühne angeklickt wird
+Origin: adapted from Scratch's translation.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenthisspriteclicked" resname="event_whenthisspriteclicked" approved="yes" xml:space="preserve">
+        <source>when_this_sprite_clicked</source>
+        <target state="final">wenn_diese_figur_angeklickt_wird</target>
+        <note from="developer">Scratch block: Wenn diese Figur angeklickt wird
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_name" resname="looks_backdropnumbername_name" approved="yes" xml:space="preserve">
+        <source>backdrop_name</source>
+        <target state="final">bühnenbild_name</target>
+        <note from="developer">Scratch block: Bühnenbild %1 + Name
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_number" resname="looks_backdropnumbername_number" approved="yes" xml:space="preserve">
+        <source>backdrop_number</source>
+        <target state="final">bühnenbild_nummer</target>
+        <note from="developer">Scratch block: Bühnenbild %1 + Nummer
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_brightness" resname="looks_changeeffectby_brightness" approved="yes" xml:space="preserve">
+        <source>change_brightness_effect_by</source>
+        <target state="final">ändere_effekt_helligkeit_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Helligkeit
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_color" resname="looks_changeeffectby_color" approved="yes" xml:space="preserve">
+        <source>change_color_effect_by</source>
+        <target state="final">ändere_effekt_farbe_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Farbe
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_fisheye" resname="looks_changeeffectby_fisheye" approved="yes" xml:space="preserve">
+        <source>change_fisheye_effect_by</source>
+        <target state="final">ändere_effekt_fischauge_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Fischauge
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_ghost" resname="looks_changeeffectby_ghost" approved="yes" xml:space="preserve">
+        <source>change_ghost_effect_by</source>
+        <target state="final">ändere_effekt_durchsichtigkeit_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Durchsichtigkeit
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_mosaic" resname="looks_changeeffectby_mosaic" approved="yes" xml:space="preserve">
+        <source>change_mosaic_effect_by</source>
+        <target state="final">ändere_effekt_mosaik_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Mosaik
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_pixelate" resname="looks_changeeffectby_pixelate" approved="yes" xml:space="preserve">
+        <source>change_pixelate_effect_by</source>
+        <target state="final">ändere_effekt_pixel_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Pixel
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_whirl" resname="looks_changeeffectby_whirl" approved="yes" xml:space="preserve">
+        <source>change_whirl_effect_by</source>
+        <target state="final">ändere_effekt_wirbel_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Wirbel
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changesizeby" resname="looks_changesizeby" approved="yes" xml:space="preserve">
+        <source>change_size_by</source>
+        <target state="final">ändere_größe_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_cleargraphiceffects" resname="looks_cleargraphiceffects" approved="yes" xml:space="preserve">
+        <source>clear_graphic_effects</source>
+        <target state="final">schalte_grafikeffekte_aus</target>
+        <note from="developer">Scratch block: schalte Grafikeffekte aus
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_name" resname="looks_costumenumbername_name" approved="yes" xml:space="preserve">
+        <source>costume_name</source>
+        <target state="final">kostüm_name</target>
+        <note from="developer">Scratch block: Kostüm %1 + Name
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_number" resname="looks_costumenumbername_number" approved="yes" xml:space="preserve">
+        <source>costume_number</source>
+        <target state="final">kostüm_nummer</target>
+        <note from="developer">Scratch block: Kostüm %1 + Nummer
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_backward" resname="looks_goforwardbackwardlayers_backward" approved="yes" xml:space="preserve">
+        <source>go_backward</source>
+        <target state="final">gehe_ebenen_nach_hinten</target>
+        <note from="developer">Scratch block: gehe %2 Ebenen %1 + nach hinten
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_forward" resname="looks_goforwardbackwardlayers_forward" approved="yes" xml:space="preserve">
+        <source>go_forward</source>
+        <target state="final">gehe_ebenen_nach_vorne</target>
+        <note from="developer">Scratch block: gehe %2 Ebenen %1 + nach vorne
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_gotofrontback_back" resname="looks_gotofrontback_back" approved="yes" xml:space="preserve">
+        <source>go_to_back_layer</source>
+        <target state="final">gehe_zu_hinterster_ebene</target>
+        <note from="developer">Scratch block: gehe zu %1 Ebene + hinterster
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_gotofrontback_front" resname="looks_gotofrontback_front" approved="yes" xml:space="preserve">
+        <source>go_to_front_layer</source>
+        <target state="final">gehe_zu_vorderster_ebene</target>
+        <note from="developer">Scratch block: gehe zu %1 Ebene + vorderster
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_hide" resname="looks_hide" approved="yes" xml:space="preserve">
+        <source>hide</source>
+        <target state="final">verstecke_dich</target>
+        <note from="developer">Scratch block: verstecke dich
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_nextbackdrop" resname="looks_nextbackdrop" approved="yes" xml:space="preserve">
+        <source>next_backdrop</source>
+        <target state="final">nächstes_bühnenbild</target>
+        <note from="developer">Scratch block: wechsle zum nächsten Bühnenbild
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_nextcostume" resname="looks_nextcostume" approved="yes" xml:space="preserve">
+        <source>next_costume</source>
+        <target state="final">wechsle_zum_nächsten_kostüm</target>
+        <note from="developer">Scratch block: wechsle zum nächsten Kostüm
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_say" resname="looks_say" approved="yes" xml:space="preserve">
+        <source>say</source>
+        <target state="final">sage</target>
+        <note from="developer">Scratch block: sage %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_sayforsecs" resname="looks_sayforsecs" approved="yes" xml:space="preserve">
+        <source>say_for_seconds</source>
+        <target state="final">sage_für_sekunden</target>
+        <note from="developer">Scratch block: sage %1 für %2 Sekunden
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_brightness" resname="looks_seteffectto_brightness" approved="yes" xml:space="preserve">
+        <source>set_brightness_effect_to</source>
+        <target state="final">setze_effekt_helligkeit_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Helligkeit
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_color" resname="looks_seteffectto_color" approved="yes" xml:space="preserve">
+        <source>set_color_effect_to</source>
+        <target state="final">setze_effekt_farbe_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Farbe
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_fisheye" resname="looks_seteffectto_fisheye" approved="yes" xml:space="preserve">
+        <source>set_fisheye_effect_to</source>
+        <target state="final">setze_effekt_fischauge_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Fischauge
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_ghost" resname="looks_seteffectto_ghost" approved="yes" xml:space="preserve">
+        <source>set_ghost_effect_to</source>
+        <target state="final">setze_effekt_durchsichtigkeit_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Durchsichtigkeit
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_mosaic" resname="looks_seteffectto_mosaic" approved="yes" xml:space="preserve">
+        <source>set_mosaic_effect_to</source>
+        <target state="final">setze_effekt_mosaik_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Mosaik
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_pixelate" resname="looks_seteffectto_pixelate" approved="yes" xml:space="preserve">
+        <source>set_pixelate_effect_to</source>
+        <target state="final">setze_effekt_pixel_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Pixel
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_whirl" resname="looks_seteffectto_whirl" approved="yes" xml:space="preserve">
+        <source>set_whirl_effect_to</source>
+        <target state="final">setze_effekt_wirbel_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Wirbel
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_setsizeto" resname="looks_setsizeto" approved="yes" xml:space="preserve">
+        <source>set_size_to</source>
+        <target state="final">setze_größe_auf</target>
+        <note from="developer">Scratch block: setze Größe auf %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_show" resname="looks_show" approved="yes" xml:space="preserve">
+        <source>show</source>
+        <target state="final">zeige_dich</target>
+        <note from="developer">Scratch block: zeige dich
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_size" resname="looks_size" approved="yes" xml:space="preserve">
+        <source>size</source>
+        <target state="final">größe</target>
+        <note from="developer">Scratch block: Größe
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_backdrop" resname="looks_switchbackdropto_backdrop" approved="yes" xml:space="preserve">
+        <source>switch_backdrop_to</source>
+        <target state="final">wechsle_zu_bühnenbild</target>
+        <note from="developer">Scratch block: wechsle zu Bühnenbild %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_next" resname="looks_switchbackdropto_next" approved="yes" xml:space="preserve">
+        <source>switch_to_next_backdrop</source>
+        <target state="final">wechsle_zum_nächsten_bühnenbild</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_previous" resname="looks_switchbackdropto_previous" approved="yes" xml:space="preserve">
+        <source>switch_to_previous_backdrop</source>
+        <target state="final">wechsle_zum_vorherigen_bühnenbild</target>
+        <note from="developer">Scratch block: wechsle zu Bühnenbild %1 + vorheriges Bühnenbild
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_random" resname="looks_switchbackdropto_random" approved="yes" xml:space="preserve">
+        <source>switch_to_random_backdrop</source>
+        <target state="final">wechsle_zu_zufälligem_bühnenbild</target>
+        <note from="developer">Scratch block: wechsle zu Bühnenbild %1 + zufälliges Bühnenbild
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdroptoandwait" resname="looks_switchbackdroptoandwait" approved="yes" xml:space="preserve">
+        <source>switch_backdrop_to_and_wait</source>
+        <target state="final">wechsle_zu_bühnenbild_und_warte</target>
+        <note from="developer">Scratch block: wechsle zu Bühnenbild %1 und warte
+Origin: taken from Scratch's translation.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchcostumeto" resname="looks_switchcostumeto" approved="yes" xml:space="preserve">
+        <source>switch_costume_to</source>
+        <target state="final">wechsle_zu_kostüm</target>
+        <note from="developer">Scratch block: wechsle zu Kostüm %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_think" resname="looks_think" approved="yes" xml:space="preserve">
+        <source>think</source>
+        <target state="final">denke</target>
+        <note from="developer">Scratch block: denke %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_thinkforsecs" resname="looks_thinkforsecs" approved="yes" xml:space="preserve">
+        <source>think_for_seconds</source>
+        <target state="final">denke_für_sekunden</target>
+        <note from="developer">Scratch block: denke %1 für %2 Sekunden
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changexby" resname="motion_changexby" approved="yes" xml:space="preserve">
+        <source>change_x_by</source>
+        <target state="final">ändere_x_um</target>
+        <note from="developer">Scratch block: ändere x um %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changeyby" resname="motion_changeyby" approved="yes" xml:space="preserve">
+        <source>change_y_by</source>
+        <target state="final">ändere_y_um</target>
+        <note from="developer">Scratch block: ändere y um %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_direction" resname="motion_direction" approved="yes" xml:space="preserve">
+        <source>direction</source>
+        <target state="final">richtung</target>
+        <note from="developer">Scratch block: Richtung
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glidesecstoxy" resname="motion_glidesecstoxy" approved="yes" xml:space="preserve">
+        <source>glide_to_x_y</source>
+        <target state="final">gleite_in_sek_zu_x_y</target>
+        <note from="developer">Scratch block: gleite in %1 Sek. zu x:%2  y:%3
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_pointer" resname="motion_glideto_pointer" approved="yes" xml:space="preserve">
+        <source>glide_to_mouse_pointer</source>
+        <target state="final">gleite_in_sek_zu_mauszeiger</target>
+        <note from="developer">Scratch block: gleite in %1 Sek. zu %2 + Mauszeiger
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_random" resname="motion_glideto_random" approved="yes" xml:space="preserve">
+        <source>glide_to_random_position</source>
+        <target state="final">gleite_in_sek_zu_zufallsposition</target>
+        <note from="developer">Scratch block: gleite in %1 Sek. zu %2 + Zufallsposition
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_sprite" resname="motion_glideto_sprite" approved="yes" xml:space="preserve">
+        <source>glide_to_sprite</source>
+        <target state="final">gleite_in_sek_zu</target>
+        <note from="developer">Scratch block: gleite in %1 Sek. zu %2
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_pointer" resname="motion_goto_pointer" approved="yes" xml:space="preserve">
+        <source>go_to_mouse_pointer</source>
+        <target state="final">gehe_zu_mauszeiger</target>
+        <note from="developer">Scratch block: gehe zu %1 + Mauszeiger
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_random" resname="motion_goto_random" approved="yes" xml:space="preserve">
+        <source>go_to_random_position</source>
+        <target state="final">gehe_zu_zufallsposition</target>
+        <note from="developer">Scratch block: gehe zu %1 + Zufallsposition
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_sprite" resname="motion_goto_sprite" approved="yes" xml:space="preserve">
+        <source>go_to_sprite</source>
+        <target state="final">gehe_zu</target>
+        <note from="developer">Scratch block: gehe zu %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_gotoxy" resname="motion_gotoxy" approved="yes" xml:space="preserve">
+        <source>go_to_x_y</source>
+        <target state="final">gehe_zu_x_y</target>
+        <note from="developer">Scratch block: gehe zu x: %1 y: %2
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_ifonedgebounce" resname="motion_ifonedgebounce" approved="yes" xml:space="preserve">
+        <source>if_on_edge_bounce</source>
+        <target state="final">pralle_vom_rand_ab</target>
+        <note from="developer">Scratch block: pralle vom Rand ab
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_movesteps" resname="motion_movesteps" approved="yes" xml:space="preserve">
+        <source>move</source>
+        <target state="final">gehe_schritte</target>
+        <note from="developer">Scratch block: gehe %1 er Schritt
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointindirection" resname="motion_pointindirection" approved="yes" xml:space="preserve">
+        <source>point_in_direction</source>
+        <target state="final">setze_richtung_auf_grad</target>
+        <note from="developer">Scratch block: setze Richtung auf %1 Grad
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_pointer" resname="motion_pointtowards_pointer" approved="yes" xml:space="preserve">
+        <source>point_towards_mouse_pointer</source>
+        <target state="final">drehe_dich_zu_mauszeiger</target>
+        <note from="developer">Scratch block: drehe dich zu %1 + Mauszeiger
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_random" resname="motion_pointtowards_random" approved="yes" xml:space="preserve">
+        <source>point_towards_random_direction</source>
+        <target state="final">drehe_dich_zu_zufallsrichtung</target>
+        <note from="developer">Scratch block: drehe dich zu %1 + Zufallsrichtung
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_sprite" resname="motion_pointtowards_sprite" approved="yes" xml:space="preserve">
+        <source>point_towards_sprite</source>
+        <target state="final">drehe_dich_zu</target>
+        <note from="developer">Scratch block: drehe dich zu %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_allaround" resname="motion_setrotationstyle_allaround" approved="yes" xml:space="preserve">
+        <source>set_rotation_style_around</source>
+        <target state="final">setze_drehtyp_auf_rundherum</target>
+        <note from="developer">Scratch block: setze Drehtyp auf %1 + rundherum
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_dontrotate" resname="motion_setrotationstyle_dontrotate" approved="yes" xml:space="preserve">
+        <source>set_rotation_style_none</source>
+        <target state="final">setze_drehtyp_auf_nicht_drehen</target>
+        <note from="developer">Scratch block: setze Drehtyp auf %1 + nicht drehen
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_leftright" resname="motion_setrotationstyle_leftright" approved="yes" xml:space="preserve">
+        <source>set_rotation_style_left_right</source>
+        <target state="final">setze_drehtyp_auf_links_rechts</target>
+        <note from="developer">Scratch block: setze Drehtyp auf %1 + links-rechts
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setx" resname="motion_setx" approved="yes" xml:space="preserve">
+        <source>set_x</source>
+        <target state="final">setze_x_auf</target>
+        <note from="developer">Scratch block: setze x auf %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_sety" resname="motion_sety" approved="yes" xml:space="preserve">
+        <source>set_y</source>
+        <target state="final">setze_y_auf</target>
+        <note from="developer">Scratch block: setze y auf %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnleft" resname="motion_turnleft" approved="yes" xml:space="preserve">
+        <source>turn_left</source>
+        <target state="final">drehe_dich_nach_links_um_grad</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnright" resname="motion_turnright" approved="yes" xml:space="preserve">
+        <source>turn_right</source>
+        <target state="final">drehe_dich_nach_rechts_um_grad</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_xposition" resname="motion_xposition" approved="yes" xml:space="preserve">
+        <source>x_position</source>
+        <target state="final">x_position</target>
+        <note from="developer">Scratch block: x-Position
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_yposition" resname="motion_yposition" approved="yes" xml:space="preserve">
+        <source>y_position</source>
+        <target state="final">y_position</target>
+        <note from="developer">Scratch block: y-Position
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="operator_contains" resname="operator_contains" approved="yes" xml:space="preserve">
+        <source>contains</source>
+        <target state="final">enthält</target>
+        <note from="developer">Scratch block: %1 enthält %2?
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_divide" resname="operator_divide" approved="yes" xml:space="preserve">
+        <source>divide</source>
+        <target state="final">geteilt_durch</target>
+        <note from="developer">Scratch block: %1 / %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_equals" resname="operator_equals" approved="yes" xml:space="preserve">
+        <source>equals</source>
+        <target state="final">gleich</target>
+        <note from="developer">Scratch block: setze %1 auf %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_gt" resname="operator_gt" approved="yes" xml:space="preserve">
+        <source>greater_than</source>
+        <target state="final">größer_als</target>
+        <note from="developer">Scratch block: %1 &gt; %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_join" resname="operator_join" approved="yes" xml:space="preserve">
+        <source>join</source>
+        <target state="final">verbinde</target>
+        <note from="developer">Scratch block: verbinde %1 und %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_length" resname="operator_length" approved="yes" xml:space="preserve">
+        <source>length_of</source>
+        <target state="final">länge_von</target>
+        <note from="developer">Scratch block: Länge von %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_letter_of" resname="operator_letter_of" approved="yes" xml:space="preserve">
+        <source>letter_of</source>
+        <target state="final">zeichen_von</target>
+        <note from="developer">Scratch block: Zeichen %1 von %2
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_lt" resname="operator_lt" approved="yes" xml:space="preserve">
+        <source>less_than</source>
+        <target state="final">kleiner_als</target>
+        <note from="developer">Scratch block: %1 &lt; %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mathop" resname="operator_mathop" approved="yes" xml:space="preserve">
+        <source>math_function</source>
+        <target state="final">mathematische_funktion</target>
+        <note from="developer">Scratch block: %1 von %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mod" resname="operator_mod" approved="yes" xml:space="preserve">
+        <source>modulo</source>
+        <target state="final">modulo</target>
+        <note from="developer">Scratch block: %1 mod %2
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_random" resname="operator_random" approved="yes" xml:space="preserve">
+        <source>pick_random</source>
+        <target state="final">zufallszahl_von_bis</target>
+        <note from="developer">Scratch block: Zufallszahl von %1 bis %2
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_round" resname="operator_round" approved="yes" xml:space="preserve">
+        <source>round</source>
+        <target state="final">runde</target>
+        <note from="developer">Scratch block: %1 gerundet
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_brightness" resname="pen_changePenColorParamBy_brightness" approved="yes" xml:space="preserve">
+        <source>change_pen_brightness_by</source>
+        <target state="final">ändere_stift_helligkeit_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_color" resname="pen_changePenColorParamBy_color" approved="yes" xml:space="preserve">
+        <source>change_pen_hue_by</source>
+        <target state="final">ändere_stift_farbe_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_saturation" resname="pen_changePenColorParamBy_saturation" approved="yes" xml:space="preserve">
+        <source>change_pen_saturation_by</source>
+        <target state="final">ändere_stift_sättigung_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_transparency" resname="pen_changePenColorParamBy_transparency" approved="yes" xml:space="preserve">
+        <source>change_pen_transparency_by</source>
+        <target state="final">ändere_stift_transparenz_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenSizeBy" resname="pen_changePenSizeBy" approved="yes" xml:space="preserve">
+        <source>change_pen_size_by</source>
+        <target state="final">ändere_stiftdicke_um</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_clear" resname="pen_clear" approved="yes" xml:space="preserve">
+        <source>erase_all</source>
+        <target state="final">lösche_alles</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pen_penDown" resname="pen_penDown" approved="yes" xml:space="preserve">
+        <source>pen_down</source>
+        <target state="final">schalte_stift_ein</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_penUp" resname="pen_penUp" approved="yes" xml:space="preserve">
+        <source>pen_up</source>
+        <target state="final">schalte_stift_aus</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_brightness" resname="pen_setPenColorParamTo_brightness" approved="yes" xml:space="preserve">
+        <source>set_pen_brightness_to</source>
+        <target state="final">setze_stift_helligkeit_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_color" resname="pen_setPenColorParamTo_color" approved="yes" xml:space="preserve">
+        <source>set_pen_hue_to</source>
+        <target state="final">setze_stift_farbe_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_saturation" resname="pen_setPenColorParamTo_saturation" approved="yes" xml:space="preserve">
+        <source>set_pen_saturation_to</source>
+        <target state="final">setze_stift_sättigung_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_transparency" resname="pen_setPenColorParamTo_transparency" approved="yes" xml:space="preserve">
+        <source>set_pen_transparency_to</source>
+        <target state="final">setze_stift_transparenz_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorToColor" resname="pen_setPenColorToColor" approved="yes" xml:space="preserve">
+        <source>set_pen_color</source>
+        <target state="final">setze_stiftfarbe_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenSizeTo" resname="pen_setPenSizeTo" approved="yes" xml:space="preserve">
+        <source>set_pen_size_to</source>
+        <target state="final">setze_stiftdicke_auf</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_stamp" resname="pen_stamp" approved="yes" xml:space="preserve">
+        <source>stamp</source>
+        <target state="final">hinterlasse_abdruck</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop" resname="pystage_addbackdrop" approved="yes" xml:space="preserve">
+        <source>add_backdrop</source>
+        <target state="final">füge_bühnenbild_hinzu</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume" resname="pystage_addcostume" approved="yes" xml:space="preserve">
+        <source>add_costume</source>
+        <target state="final">füge_kostüm_hinzu</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addsound" resname="pystage_addsound" approved="yes" xml:space="preserve">
+        <source>add_sound</source>
+        <target state="final">füge_klang_hinzu</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_createsprite" resname="pystage_createsprite" approved="yes" xml:space="preserve">
+        <source>add_a_sprite</source>
+        <target state="final">füge_eine_figur_hinzu</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_hidemonitor" resname="pystage_hidemonitor" approved="yes" xml:space="preserve">
+        <source>hide_monitor</source>
+        <target state="final">verstecke_monitor</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop" resname="pystage_insertbackdrop" approved="yes" xml:space="preserve">
+        <source>insert_backdrop</source>
+        <target state="final">füge_bühnenbild_ein</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume" resname="pystage_insertcostume" approved="yes" xml:space="preserve">
+        <source>insert_costume</source>
+        <target state="final">füge_kostüm_ein</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makelistvariable" resname="pystage_makelistvariable" approved="yes" xml:space="preserve">
+        <source>create_list</source>
+        <target state="final">erzeuge_liste</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makevariable" resname="pystage_makevariable" approved="yes" xml:space="preserve">
+        <source>create_variable</source>
+        <target state="final">erzeuge_variable</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_play" resname="pystage_play" approved="yes" xml:space="preserve">
+        <source>play</source>
+        <target state="final">abspielen</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop" resname="pystage_replacebackdrop" approved="yes" xml:space="preserve">
+        <source>replace_backdrop</source>
+        <target state="final">ersetze_bühnenbild</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume" resname="pystage_replacecostume" approved="yes" xml:space="preserve">
+        <source>replace_costume</source>
+        <target state="final">ersetze_kostüm</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition" resname="pystage_setlistmonitorposition" approved="yes" xml:space="preserve">
+        <source>set_list_monitor_position</source>
+        <target state="final">setze_listenmonitor_position</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorposition" resname="pystage_setmonitorposition" approved="yes" xml:space="preserve">
+        <source>set_monitor_position</source>
+        <target state="final">setze_monitor_position</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_large" resname="pystage_setmonitorstyle_large" approved="yes" xml:space="preserve">
+        <source>set_monitor_style_large</source>
+        <target state="final">setze_monitor_stil_groß</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_normal" resname="pystage_setmonitorstyle_normal" approved="yes" xml:space="preserve">
+        <source>set_monitor_style_normal</source>
+        <target state="final">setze_monitor_stil_normal</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider" resname="pystage_setmonitorstyle_slider" approved="yes" xml:space="preserve">
+        <source>set_monitor_style_slider</source>
+        <target state="final">setze_monitor_stil_regler</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setname" resname="pystage_setname" approved="yes" xml:space="preserve">
+        <source>set_name</source>
+        <target state="final">setze_name</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorposition" resname="pystage_setreportermonitorposition" approved="yes" xml:space="preserve">
+        <source>set_value_monitor_position</source>
+        <target state="final">setze_wertemonitor_position</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorstyle" resname="pystage_setreportermonitorstyle" approved="yes" xml:space="preserve">
+        <source>set_value_monitor_style</source>
+        <target state="final">setze_wertemonitor_stil</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_showmonitor" resname="pystage_showmonitor" approved="yes" xml:space="preserve">
+        <source>show_monitor</source>
+        <target state="final">zeige_monitor</target>
+        <note from="developer">Origin: no Scratch text exists, newly translated.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_answer" resname="sensing_answer" approved="yes" xml:space="preserve">
+        <source>answer</source>
+        <target state="final">antwort</target>
+        <note from="developer">Scratch block: Antwort
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_askandwait" resname="sensing_askandwait" approved="yes" xml:space="preserve">
+        <source>ask_and_wait</source>
+        <target state="final">frage_und_warte</target>
+        <note from="developer">Scratch block: frage %1 und warte
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_coloristouchingcolor" resname="sensing_coloristouchingcolor" approved="yes" xml:space="preserve">
+        <source>color_is_touching</source>
+        <target state="final">farbe_berührt</target>
+        <note from="developer">Scratch block: Farbe %1 berührt %2?
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_date" resname="sensing_current_date" approved="yes" xml:space="preserve">
+        <source>current_date</source>
+        <target state="final">datum_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Datum
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_dayofweek" resname="sensing_current_dayofweek" approved="yes" xml:space="preserve">
+        <source>current_day_of_week</source>
+        <target state="final">wochentag_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Wochentag
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_hour" resname="sensing_current_hour" approved="yes" xml:space="preserve">
+        <source>current_hour</source>
+        <target state="final">stunde_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Stunde
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_minute" resname="sensing_current_minute" approved="yes" xml:space="preserve">
+        <source>current_minute</source>
+        <target state="final">minute_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Minute
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_month" resname="sensing_current_month" approved="yes" xml:space="preserve">
+        <source>current_month</source>
+        <target state="final">monat_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Monat
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_second" resname="sensing_current_second" approved="yes" xml:space="preserve">
+        <source>current_second</source>
+        <target state="final">sekunde_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Sekunde
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_year" resname="sensing_current_year" approved="yes" xml:space="preserve">
+        <source>current_year</source>
+        <target state="final">jahr_im_moment</target>
+        <note from="developer">Scratch block: %1 im Moment + Jahr
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_dayssince2000" resname="sensing_dayssince2000" approved="yes" xml:space="preserve">
+        <source>days_since</source>
+        <target state="final">tage_seit</target>
+        <note from="developer">Scratch block: Tage seit 2000
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_pointer" resname="sensing_distanceto_pointer" approved="yes" xml:space="preserve">
+        <source>distance_to_mouse_pointer</source>
+        <target state="final">entfernung_von_mauszeiger</target>
+        <note from="developer">Scratch block: Entfernung von %1 + Mauszeiger
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_sprite" resname="sensing_distanceto_sprite" approved="yes" xml:space="preserve">
+        <source>distance_to_sprite</source>
+        <target state="final">entfernung_von</target>
+        <note from="developer">Scratch block: Entfernung von %1
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_keypressed" resname="sensing_keypressed" approved="yes" xml:space="preserve">
+        <source>key_pressed</source>
+        <target state="final">taste_gedrückt</target>
+        <note from="developer">Scratch block: Taste %1 gedrückt?
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_loudness" resname="sensing_loudness" approved="yes" xml:space="preserve">
+        <source>loudness</source>
+        <target state="final">lautstärke_mikrofon</target>
+        <note from="developer">Scratch block: Lautstärke
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousedown" resname="sensing_mousedown" approved="yes" xml:space="preserve">
+        <source>mouse_down</source>
+        <target state="final">maustaste_gedrückt</target>
+        <note from="developer">Scratch block: Maustaste gedrückt?
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousex" resname="sensing_mousex" approved="yes" xml:space="preserve">
+        <source>mouse_x</source>
+        <target state="final">maus_x_position</target>
+        <note from="developer">Scratch block: Maus x-Position
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousey" resname="sensing_mousey" approved="yes" xml:space="preserve">
+        <source>mouse_y</source>
+        <target state="final">maus_y_position</target>
+        <note from="developer">Scratch block: Maus y-Position
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropname" resname="sensing_of_backdropname" approved="yes" xml:space="preserve">
+        <source>backdrop_name_of</source>
+        <target state="final">bühnenbildname_von</target>
+        <note from="developer">Scratch block: Bühnenbildname
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropnumber" resname="sensing_of_backdropnumber" approved="yes" xml:space="preserve">
+        <source>backdrop_of</source>
+        <target state="final">bühnenbildnummer_von</target>
+        <note from="developer">Scratch block: Bühnenbildnummer
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumename" resname="sensing_of_costumename" approved="yes" xml:space="preserve">
+        <source>costume_name_of</source>
+        <target state="final">kostümname_von</target>
+        <note from="developer">Scratch block: Kostümname
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumenumber" resname="sensing_of_costumenumber" approved="yes" xml:space="preserve">
+        <source>costume_of</source>
+        <target state="final">kostümnummer_von</target>
+        <note from="developer">Scratch block: Kostümnummer
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_direction" resname="sensing_of_direction" approved="yes" xml:space="preserve">
+        <source>direction_of</source>
+        <target state="final">richtung_von</target>
+        <note from="developer">Scratch block: Richtung
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_size" resname="sensing_of_size" approved="yes" xml:space="preserve">
+        <source>size_of</source>
+        <target state="final">größe_von</target>
+        <note from="developer">Scratch block: Größe
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_variable" resname="sensing_of_variable" approved="yes" xml:space="preserve">
+        <source>get_variable_of</source>
+        <target state="final">gib_variable_von</target>
+        <note from="developer">Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_volume" resname="sensing_of_volume" approved="yes" xml:space="preserve">
+        <source>volume_of</source>
+        <target state="final">lautstärke_von</target>
+        <note from="developer">Scratch block: Lautstärke
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_xposition" resname="sensing_of_xposition" approved="yes" xml:space="preserve">
+        <source>x_position_of</source>
+        <target state="final">x_position_von</target>
+        <note from="developer">Scratch block: x-Position
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_yposition" resname="sensing_of_yposition" approved="yes" xml:space="preserve">
+        <source>y_position_of</source>
+        <target state="final">y_position_von</target>
+        <note from="developer">Scratch block: y-Position
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_resettimer" resname="sensing_resettimer" approved="yes" xml:space="preserve">
+        <source>reset_timer</source>
+        <target state="final">setze_stoppuhr_zurück</target>
+        <note from="developer">Scratch block: setze Stoppuhr zurück
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_setdragmode_draggable" resname="sensing_setdragmode_draggable" approved="yes" xml:space="preserve">
+        <source>set_drag_mode_draggable</source>
+        <target state="final">setze_ziehbarkeit_auf_ziehbar</target>
+        <note from="developer">Scratch block: setze Ziehbarkeit auf %1 + ziehbar
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_setdragmode_notdraggable" resname="sensing_setdragmode_notdraggable" approved="yes" xml:space="preserve">
+        <source>set_drag_mode_not_draggable</source>
+        <target state="final">setze_ziehbarkeit_auf_nicht_ziehbar</target>
+        <note from="developer">Scratch block: setze Ziehbarkeit auf %1 + nicht ziehbar
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_timer" resname="sensing_timer" approved="yes" xml:space="preserve">
+        <source>timer</source>
+        <target state="final">stoppuhr</target>
+        <note from="developer">Scratch block: Stoppuhr
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingcolor" resname="sensing_touchingcolor" approved="yes" xml:space="preserve">
+        <source>touching_color</source>
+        <target state="final">wird_farbe_berührt</target>
+        <note from="developer">Scratch block: wird Farbe %1 berührt?
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_edge" resname="sensing_touchingobject_edge" approved="yes" xml:space="preserve">
+        <source>touching_edge</source>
+        <target state="final">wird_rand_berührt</target>
+        <note from="developer">Scratch block: wird %1 berührt? + Rand
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_pointer" resname="sensing_touchingobject_pointer" approved="yes" xml:space="preserve">
+        <source>touching_mouse_pointer</source>
+        <target state="final">wird_mauszeiger_berührt</target>
+        <note from="developer">Scratch block: wird %1 berührt? + Mauszeiger
+Origin: adapted from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_sprite" resname="sensing_touchingobject_sprite" approved="yes" xml:space="preserve">
+        <source>touching</source>
+        <target state="final">wird_berührt</target>
+        <note from="developer">Scratch block: wird %1 berührt?
+Origin: taken from Scratch's translation.
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_username" resname="sensing_username" approved="yes" xml:space="preserve">
+        <source>username</source>
+        <target state="final">benutzername</target>
+        <note from="developer">Scratch block: Benutzername
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pan" resname="sound_changeeffectby_pan" approved="yes" xml:space="preserve">
+        <source>change_pan_left_right_effect_by</source>
+        <target state="final">ändere_effekt_aussteuern_links_rechts_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Aussteuern links/rechts
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pitch" resname="sound_changeeffectby_pitch" approved="yes" xml:space="preserve">
+        <source>change_pitch_effect_by</source>
+        <target state="final">ändere_effekt_höhe_um</target>
+        <note from="developer">Scratch block: ändere Effekt %1 um %2 + Höhe
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changevolumeby" resname="sound_changevolumeby" approved="yes" xml:space="preserve">
+        <source>change_volume_by</source>
+        <target state="final">ändere_lautstärke_um</target>
+        <note from="developer">Scratch block: ändere Lautstärke um %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_cleareffects" resname="sound_cleareffects" approved="yes" xml:space="preserve">
+        <source>clear_sound_effects</source>
+        <target state="final">schalte_klangeffekte_aus</target>
+        <note from="developer">Scratch block: schalte Klangeffekte aus
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_play" resname="sound_play" approved="yes" xml:space="preserve">
+        <source>start_sound</source>
+        <target state="final">spiele_klang</target>
+        <note from="developer">Scratch block: spiele Klang %1
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_playuntildone" resname="sound_playuntildone" approved="yes" xml:space="preserve">
+        <source>play_sound_until_done</source>
+        <target state="final">spiele_klang_ganz</target>
+        <note from="developer">Scratch block: spiele Klang %1 ganz
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pan" resname="sound_seteffectto_pan" approved="yes" xml:space="preserve">
+        <source>set_pan_left_right_effect_to</source>
+        <target state="final">setze_effekt_aussteuern_links_rechts_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Aussteuern links/rechts
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pitch" resname="sound_seteffectto_pitch" approved="yes" xml:space="preserve">
+        <source>set_pitch_effect_to</source>
+        <target state="final">setze_effekt_höhe_auf</target>
+        <note from="developer">Scratch block: setze Effekt %1 auf %2 + Höhe
+Origin: adapted from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_setvolumeto" resname="sound_setvolumeto" approved="yes" xml:space="preserve">
+        <source>set_volume_to</source>
+        <target state="final">setze_lautstärke_auf</target>
+        <note from="developer">Scratch block: setze Lautstärke auf %1%
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_stopallsounds" resname="sound_stopallsounds" approved="yes" xml:space="preserve">
+        <source>stop_all_sounds</source>
+        <target state="final">stoppe_alle_klänge</target>
+        <note from="developer">Scratch block: stoppe alle Klänge
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_volume" resname="sound_volume" approved="yes" xml:space="preserve">
+        <source>volume</source>
+        <target state="final">lautstärke</target>
+        <note from="developer">Scratch block: Lautstärke
+Origin: taken from Scratch's translation.
+Used in: sprite and stage.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

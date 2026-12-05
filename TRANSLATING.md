@@ -46,7 +46,7 @@ Everything that is translated is in `src/pystage/l10n/data/<language>/` (e.g. `s
 |---|---|---|
 | `messages.xlf` | Messages that are shown while a program runs: error messages, warnings, labels of the monitors on the stage. | Weblate |
 | `aliases.xlf` | Words that can be used as values in your language: key names (`space`), dropdown entries (mouse-pointer, next backdrop), names of reporters. | Weblate |
-| `api.tsv` | The names of all blocks (methods) of the sprite and the stage in your language. | GitHub or a spreadsheet (see below) |
+| `methods.xlf` | The names of all blocks (methods) of the sprite and the stage in your language. | Weblate |
 
 ### Reviewing messages and aliases on Weblate
 
@@ -62,44 +62,23 @@ Log in, choose your language and open the component *messages* or *aliases*. You
 If the English text changes, Weblate marks the translation as *Needs editing*; please check it and approve it again.
 The translations are written back to the files in this repository by Weblate (or by the maintainer, see below), so you never have to edit the `.xlf` files yourself.
 
-### api.tsv
+### Reviewing method names on Weblate
 
-`api.tsv` is a tab-separated text file: one line is one record, the first line contains the column names.
+Method names are reviewed in the Weblate component **Methods**, like messages and aliases (<https://hosted.weblate.org/projects/pystage/>).
 
-The columns:
+- One entry is one method. The source is the English method name (e.g. `go_to_random_position`), the translation is **the name in your language**. The entry id is the internal name of the method (e.g. `motion_goto_random`); never change it.
+- Most methods exist for the sprite and the stage with the same English name and then form **one entry**: the translation is used for both. Where sprite and stage have different English names (`control_stop_other`), there are two entries, `sprite/control_stop_other` and `stage/control_stop_other`.
+- The **notes** of an entry show the block text in the official Scratch translation (for comparison; missing if Scratch has no such block), where the name comes from (taken from Scratch's translation, adapted from it, or newly translated), remarks of earlier reviewers (*Comment*) and whether the method belongs to the sprite, the stage or both (*Used in*).
+- A name can only contain letters (also with diacritics), digits and underscores, no blanks, and must not start with a digit or be a Python keyword. Use the underscore where a Scratch block has a blank. Every name must be unique within the sprite and within the stage. Weblate and the automatic check reject other names.
+- **Approve** an entry when you have checked it. Write questions and answers as Weblate comments.
 
-- **origin** tells where the text comes from:
-  - `scratch`: taken word by word from Scratch's official translation,
-  - `adapted`: based on Scratch, but changed (for example because the Scratch text would be the same for two blocks, or because it contains an icon or a gap),
-  - `new`: Scratch has no text for this.
-- **status**: `todo` means that the line still needs a review, `ok` means a language expert has checked it.
-  When you have reviewed a line, set it to `ok`.
-- **comment**: free text. Use it to explain a change, to ask a question or to answer the question of someone else.
-- `class` (sprite or stage), `core_method` (internal name, never change it), `english` (name in the English API, reference only), `name` (**the name in your language**), `scratch` (what the block says in the official Scratch translation, for comparison; empty if Scratch has no such block). Names can only contain letters, digits and underscores, no blanks, and every name must be unique within the sprite or the stage. Use the underscore where a Scratch block has a blank.
+Please do not add or remove entries (write a comment or open an issue if a method is missing).
 
-So you normally change **`name`, plus `status` and `comment`**. Please do not add or remove lines (ask in a comment or an issue if something is missing), and do not use tabs or line breaks inside a cell.
+### What happens to a changed name
 
-### Editing api.tsv on GitHub (no installation needed)
+A name you change on Weblate is first only a change of the file `methods.xlf`. The Python code of the language (`src/pystage/<lang>/sprite.py` and `stage.py`) still uses the old name until the change is merged: after the merge, a GitHub action renames the methods in the code (a commit by `github-actions[bot]` called *Apply translated method names*) and runs the tests. Docstrings are not touched.
 
-1. Open the file on GitHub, e.g. `src/pystage/l10n/data/lt/api.tsv`. GitHub shows it as a table.
-2. Click the pencil icon (*Edit this file*). In the editor, the cells are separated by tabs; change the text of the cell you want to change and take care that the tabs stay.
-3. Click *Commit changes...*, choose *Create a new branch for this commit and start a pull request*, and write a short description of what you changed.
-4. Open the pull request. The automatic check tells you if something is wrong (for example a lost tab or a duplicate name); the message names the file and the line. You can fix it by editing the file again on the same branch.
-
-### Editing api.tsv in a spreadsheet
-
-You can also download the file and edit it in LibreOffice Calc, Excel or Google Sheets (File - Import).
-Open it as **UTF-8** text with **tab** as the separator, and set all columns to *text* so that nothing is converted.
-When saving, choose tab-separated text (*Text CSV* with tab in LibreOffice, *Download - Tab-separated values (.tsv)* in Google Sheets), UTF-8.
-The usual quotes that a spreadsheet adds are fine, the maintainer cleans them up (with `normalize`, see below).
-Then upload the file via a pull request (*Add file - Upload files* on GitHub), or send it to the maintainer.
-Check that the file still has the same number of lines and columns and that Lithuanian, German, ... letters look right.
-
-### What to write in `comment` (api.tsv)
-
-- Why a text differs from Scratch's, so that the next reviewer understands it.
-- Open questions ("Is this the word you use at school?").
-- Answers to such questions. Please do not delete comments of others.
+**Released and pre-release languages.** Programs of users call the methods by name, so a released language cannot change its names without breaking these programs. German (released with pystage 0.2.0) is therefore *stable*: a changed name in `methods.xlf` makes the automatic check fail, and nobody renames the methods automatically. Pre-release languages (currently Lithuanian) can be changed freely until they are released. Which languages are stable is set in `STABLE_LANGUAGES` in `src/pystage/l10n/review.py`; a language becomes stable with its first release.
 
 ### Docstrings (the help texts)
 
@@ -107,11 +86,11 @@ Every method also has a help text (docstring) in your language, in `src/pystage/
 (for example `src/pystage/lt/sprite.py`). They are the text the users see in their editor and in the documentation.
 You can edit these files on GitHub in the same way (pencil icon). Only change the text between the `"""` marks and leave the code
 (everything with `def` and `return`) alone. If you prefer, write your remarks as comments in the review issue of your language, and the maintainer will include them.
-If you change a method *name* in `api.tsv`, you do not have to change the Python file; the maintainer does that with a tool (see below).
+If you change a method *name* on Weblate, you do not have to change the Python file; this is done automatically after the merge (see above).
 
 ## Naming rules for method names
 
-The method names in `api.tsv` follow these rules. The `comment` column of `api.tsv` refers to these rules as "naming rule N" (for example "naming rule 2").
+The method names in `methods.xlf` follow these rules. The comments in the notes refer to these rules as "naming rule N" (for example "naming rule 2").
 
 1. Start from the official Scratch block text in your language: remove the input slots, write in lower case, replace spaces, hyphens and slashes by `_`, drop punctuation. Keep letters with diacritics (they are valid Python names). Keep Scratch's word order and verb form.
 2. Blocks with a dropdown are split into one method per dropdown value; the official dropdown text is inserted where it appears in the block (e.g. `sukurk_savęs_kloną`).
@@ -125,36 +104,35 @@ The method names in `api.tsv` follow these rules. The `comment` column of `api.t
 
 ### Weblate
 
-The Weblate project <https://hosted.weblate.org/projects/pystage/> has two components, *messages* (file mask `src/pystage/l10n/data/*/messages.xlf`, template `src/pystage/l10n/data/messages.xlf`) and *aliases* (same with `aliases.xlf`), both XLIFF files with the source language English.
+The Weblate project <https://hosted.weblate.org/projects/pystage/> has three components, *messages* (file mask `src/pystage/l10n/data/*/messages.xlf`, template `src/pystage/l10n/data/messages.xlf`), *aliases* (same with `aliases.xlf`) and *methods* (same with `methods.xlf`), all XLIFF files with the source language English.
 Weblate commits the reviewed translations to a branch (or a pull request) of this repository; merge it like any other pull request.
+The *methods* component needs the component flag `regex:^[^\W\d]\w*\Z` (translation flags in the component settings; quote it if Weblate asks to), so that Weblate itself rejects translations that are not Python identifiers (it cannot exclude keywords, `check` does).
 Weblate writes the files in the same style as `python -m pystage.l10n.review normalize`, so a Weblate commit should not change anything but the translations, states and notes.
 
 ### The files
 
-- `messages.xlf`, `aliases.xlf` (bilingual XLIFF 1.2). A unit of `messages.xlf` has the message key as id, the English text as source and the translation as target. A unit of `aliases.xlf` has the id `<table>/<canonical value>` (e.g. `sprites/_mouse_`), a readable English name as source (`mouse-pointer`; for reporters the English monitor label) and the accepted words as target, one per line. A unit without target is not translated yet (English is used at run time). The state tells the review: `approved="yes"` with `state="final"` is approved by a native speaker, `state="translated"` is not reviewed yet, a `needs-*` state means that the English changed or that the entry has to be edited. At run time every non-empty target is used, whatever its state.
-- The notes (`<note from="developer">`) carry the origin of the text (`scratch`, `adapted`, `new` as described above) and comments.
-- The templates `src/pystage/l10n/data/messages.xlf` and `aliases.xlf` have all units and no targets. They must stay outside the language folders, because Weblate's file mask is `*/messages.xlf`. The canonical values of the alias table are those of the English alias tables in `core/i18n.py` plus the units that already exist in the template; to add a new canonical value, add a unit to `aliases.xlf` (and to the readable-name logic `alias_source` in `l10n/review.py` if it is not plain English) and run `update`.
+- `messages.xlf`, `aliases.xlf`, `methods.xlf` (bilingual XLIFF 1.2). A unit of `messages.xlf` has the message key as id, the English text as source and the translation as target. A unit of `aliases.xlf` has the id `<table>/<canonical value>` (e.g. `sprites/_mouse_`), a readable English name as source (`mouse-pointer`; for reporters the English monitor label) and the accepted words as target, one per line. A unit without target is not translated yet (English is used at run time). The state tells the review: `approved="yes"` with `state="final"` is approved by a native speaker, `state="translated"` is not reviewed yet, a `needs-*` state means that the English changed or that the entry has to be edited. At run time every non-empty target is used, whatever its state.
+- The notes (`<note from="developer">`) carry the origin of the text (taken from Scratch's translation, adapted from it, or newly translated) and comments. A unit of `methods.xlf` has the core method name as id (`motion_goto_random`) and the English method name as source; the id is `sprite/<core method>` or `stage/<core method>` only where sprite and stage have different English names for the same core method (`control_stop_other`), see `method_unit_id` in `l10n/review.py`. The translation of a shared unit is the name in both classes.
+- The templates `src/pystage/l10n/data/messages.xlf`, `aliases.xlf` and `methods.xlf` have all units and no targets. They must stay outside the language folders, because Weblate's file masks are `*/messages.xlf` etc.. The canonical values of the alias table are those of the English alias tables in `core/i18n.py` plus the units that already exist in the template; to add a new canonical value, add a unit to `aliases.xlf` (and to the readable-name logic `alias_source` in `l10n/review.py` if it is not plain English) and run `update`.
 
 ### Commands
 
 ```
 python -m pystage.l10n.review check <lang>      # or "all"
-python -m pystage.l10n.review todo <lang>       # units that are not approved, not translated or need editing; api.tsv rows that are todo
+python -m pystage.l10n.review todo <lang>       # units that are not approved, not translated or need editing
 python -m pystage.l10n.review update [<lang>]   # regenerate the templates from the English source, bring the language files in line
 python -m pystage.l10n.review normalize <lang>  # rewrite the files in the standard (Weblate) form
-python -m pystage.l10n.review apply <lang>      # renames the methods in src/pystage/<lang>/sprite.py and stage.py to the names in api.tsv
+python -m pystage.l10n.review apply <lang> [--force]  # renames the methods in src/pystage/<lang>/sprite.py and stage.py to the names in methods.xlf; a stable language only with --force
 python -m pytest
 ```
 
-`check` validates the files: valid XML, `source-language` and `target-language`, unknown or duplicate units (compared with the template), the English source of every unit against the current English texts (if English changed, you get "English changed, translation may be outdated"), known states, placeholders identical to English, aliases (no blanks at the ends of a line, no alias used twice, an alias must not mean different things in different languages), that the templates match the English source in the code, and, for `api.tsv`, the number of columns, valid `origin` and `status` values, method names that are valid and unique, and
-that `api.tsv` agrees with the methods in the facade code. It warns about units that are missing or not translated and about files that are not in the standard form.
-It prints the file and unit (or line) of every problem and exits with code 1 if there are any. The test suite runs the same check for every language (`tests/tests/test_translations.py`), so a broken edit fails the CI. The tests also read and write every XLIFF file and require the result to be byte-identical.
+`check` validates the files: valid XML, `source-language` and `target-language`, unknown or duplicate units (compared with the template), the English source of every unit against the current English texts (if English changed, you get "English changed, translation may be outdated"), known states, placeholders identical to English, aliases (no blanks at the ends of a line, no alias used twice, an alias must not mean different things in different languages), that the templates match the English source in the code, and, for `methods.xlf`, method names that are valid identifiers (no keywords) and unique per class, and the difference between the names in the file and the facade code: for a stable language a changed name is an **error**, for other languages a note ("will be applied after the merge"). It warns about units that are missing or not translated and about files that are not in the standard form.
+It prints the file and unit (or line) of every problem and exits with code 1 if there are any. The test suite runs the same check for every language (`tests/tests/test_translations.py`), so a broken edit fails the CI (the GitHub workflow `tests` runs `check all` and the test suite on every pull request). The tests also read and write every XLIFF file and require the result to be byte-identical.
 
 **When English changes** (a message or an alias value is added, removed or changed in the code): run `update`. It regenerates the templates, adds new units without target to the language files, removes units that no longer exist and marks translated units whose English source changed with `state="needs-review-translation"` (no longer approved). Commit the result and let Weblate pick it up (the Weblate repository is updated from GitHub; resolve conflicts with Weblate's pending changes first by committing/merging them).
-For method names the `english` column of `api.tsv` has to be updated in all languages (the check lists them), and the status of the affected lines set to `todo`.
+For method names, a renamed English method (same core method, new English name) is marked in the same way; a method that is added or removed in the English facade is added to or removed from all `methods.xlf` files, and a unit that changes between shared and class-specific keeps its translation (marked as needing a review).
 
-When a reviewer has changed a `name` in `api.tsv`, `check` reports that the code still uses the old name. Run `apply` to rename the methods
-(only the `def` name is changed, each rename is reported), then run `check` and the tests again. Remember that other code, examples and the documentation may use the old names.
+**Applying renamed methods.** When a reviewer has changed a name in `methods.xlf` of a pre-release language, `check` only notes that the code still uses the old name. The workflow `apply-translations` (`.github/workflows/apply-translations.yml`) runs `python -m pystage.l10n.review apply <lang>` for every non-stable language after each push of a changed `methods.xlf` to `development` or a `feature-*` branch, runs the tests and, if they pass, pushes the commit *Apply translated method names* (only the `def` names are changed). You can do the same by hand: `python -m pystage.l10n.review apply <lang>`, then `check` and the tests. Remember that other code, examples and the documentation may use the old names. A stable language is never renamed automatically; after a deliberate decision use `apply <lang> --force` and update the examples, the converter golden files and the documentation, and mention the break in the release notes.
 Messages and aliases need no `apply`: they are loaded from the XLIFF files when pystage is imported.
 
 Then merge. Commits in the language pull requests should only touch the files of the language. The data files are part of the package (`setup.cfg`, `package_data`).
@@ -164,10 +142,9 @@ Then merge. Commits in the language pull requests should only touch the files of
 1. Generate the facade from Scratch's translation: `python -m pystage.l10n -a -l xx` (needs network), and write the output into `src/pystage/xx/sprite.py` and `stage.py` with an `__init__.py`
    that exports `sprite_class` and `stage_class` (copy `src/pystage/lt/`). Translate the stage constructor and `__init__` signature, and the docstrings.
    Every method must remain a direct `self._core.<name>(...)` call.
-2. Create `src/pystage/l10n/data/xx/`. Copy the templates `src/pystage/l10n/data/messages.xlf` and `aliases.xlf` into it and set `target-language="xx"` in the `<file>` element of both
-   (or create the empty folder and run `python -m pystage.l10n.review update xx`, which does this), then put the translations into the targets (or let the reviewers do it on Weblate). For `api.tsv` copy the German or Lithuanian file as a template (same columns, same keys),
-   set `origin` according to Scratch's translation (`scratch`, `adapted`, `new`) and `status` to `todo` for everything that nobody has reviewed. Missing messages and aliases fall back to English.
-3. Run `python -m pystage.l10n.review check xx` until it is clean, and add tests like `tests/tests/test_lithuanian.py`. The language appears in the Weblate components of *messages* and *aliases* automatically, because of the file mask (add it there, if the component does not do so itself).
+2. Create `src/pystage/l10n/data/xx/`. Copy the templates `src/pystage/l10n/data/messages.xlf`, `aliases.xlf` and `methods.xlf` into it and set `target-language="xx"` in the `<file>` element of both
+   (or create the empty folder and run `python -m pystage.l10n.review update xx`, which does this), then put the translations into the targets (or let the reviewers do it on Weblate). `methods.xlf` is created in the same way by `update` (the names then come from the generated facade; run `apply` only after the translators have worked on it). Missing messages and aliases fall back to English.
+3. Run `python -m pystage.l10n.review check xx` until it is clean, and add tests like `tests/tests/test_lithuanian.py`. The language appears in the Weblate components of *messages*, *aliases* and *methods* automatically, because of the file mask (add it there, if the component does not do so itself).
 4. Add the language to the documentation (`docs/source/languages.rst` and a `pystage.xx.rst` page) and, if the converter should produce this language, to the converter.
 5. Add a language card on the website (`pystage.github.io`) and a line in the languages list of `README.md`.
 6. Open a review issue for the language, so that the maintainer can discuss docstrings and open questions, and point the maintainer to this page.

@@ -1,22 +1,30 @@
 """Tools for the review of translations.
 
 The translations of a language live in ``pystage/l10n/data/<lang>/`` (see
-TRANSLATING.md in the repository): ``messages.xlf`` and ``aliases.xlf`` are
-bilingual XLIFF 1.2 files that are reviewed on Hosted Weblate, ``api.tsv`` is a
-tab-separated table. The English templates with all units and no translations
-are ``pystage/l10n/data/messages.xlf`` and ``aliases.xlf``::
+TRANSLATING.md in the repository): ``messages.xlf``, ``aliases.xlf`` and
+``methods.xlf`` are bilingual XLIFF 1.2 files that are reviewed on Hosted
+Weblate. The English templates with all units and no translations are
+``pystage/l10n/data/messages.xlf``, ``aliases.xlf`` and ``methods.xlf``::
 
     python -m pystage.l10n.review check <lang>     # find mistakes in the files
     python -m pystage.l10n.review todo <lang>      # list what still needs a review
     python -m pystage.l10n.review update [<lang>]  # regenerate the templates, bring the language files in line
     python -m pystage.l10n.review normalize <lang> # rewrite the files in canonical form
-    python -m pystage.l10n.review apply <lang>     # rename facade methods to the names in api.tsv
+    python -m pystage.l10n.review apply <lang>     # rename facade methods to the names in methods.xlf
 
 ``<lang>`` is a language code like ``de`` or ``lt``; everything except ``apply``
 also accepts ``all``. English is the authoritative source: the English source
 of every unit is compared with the current English texts and method names.
 The XLIFF files are written in the style of Weblate, so that a file that is
 read and written again is byte-identical (see :func:`format_xliff`).
+
+Method names (``methods.xlf``): the unit id is the core method name (see
+:func:`method_unit_id`). Renaming a method in the facade code breaks the
+programs of its users, so for the released languages in ``STABLE_LANGUAGES``
+a name in ``methods.xlf`` that differs from the code is an error of ``check``,
+and ``apply`` renames only with ``--force``. For all other (pre-release)
+languages the difference is only a note; ``apply`` renames the methods in the
+code (the GitHub action ``apply-translations`` does this after a merge).
 """
 
 import argparse
@@ -32,14 +40,10 @@ from pystage.core import i18n
 from pystage.l10n.api import _get_core_names
 
 DATA_DIR = i18n._DATA_DIR
-ORIGINS = ("scratch", "adapted", "new")
-STATUSES = ("todo", "ok")
 CLASSES = ("sprite", "stage")
-
-TABLES = {
-    "api": ["class", "core_method", "english", "name", "scratch", "origin", "status", "comment"],
-}
-XLIFF_TABLES = ("messages", "aliases")
+# Released languages: their method names must not change (programs of users depend on them).
+STABLE_LANGUAGES = {"de"}
+XLIFF_TABLES = ("messages", "aliases", "methods")
 XLIFF_STATES = ("final", "needs-adaptation", "needs-l10n", "needs-review-adaptation", "needs-review-l10n",
                 "needs-review-translation", "needs-translation", "new", "signed-off", "translated")
 INTRO = "One alias per line. All of them are accepted in programs."
@@ -75,53 +79,6 @@ class Report:
 
     def warn(self, path, line, text):
         self.warnings.append(f"{_shown(path)}" + (f", line {line}" if line else "") + f": {text}")
-
-
-def _read(lang, table, report):
-    """Read a table; returns a list of (line number, dict) with well-formed rows only."""
-    path = os.path.join(DATA_DIR, lang, table + ".tsv")
-    if not os.path.isfile(path):
-        report.error(path, None, "this file is missing.")
-        return path, []
-    try:
-        header, rows = i18n.read_table(path)
-    except UnicodeDecodeError:
-        report.error(path, None, "the file is not saved as UTF-8. Please save it again as UTF-8 text.")
-        return path, []
-    _check_format(path, report)
-    expected = TABLES[table]
-    if header != expected:
-        report.error(path, 1, "the first line must be the column names: " + " <TAB> ".join(expected)
-                     + ". Do not rename, remove or reorder columns.")
-        return path, []
-    result = []
-    for number, fields in rows:
-        if len(fields) != len(expected):
-            report.error(path, number, f"this line has {len(fields)} columns, but there must be {len(expected)}. "
-                         "Check for a missing or an extra tab, and do not put line breaks or tabs inside a cell.")
-            continue
-        result.append((number, dict(zip(expected, fields))))
-    return path, result
-
-
-def _check_format(path, report):
-    """Warn if the file is not in canonical form (a spreadsheet may have saved it)."""
-    try:
-        with open(path, "rb") as f:
-            raw = f.read()
-        header, rows = i18n.read_table(path)
-    except (OSError, UnicodeDecodeError):
-        return
-    if raw != i18n.format_table(header, [fields for number, fields in rows]).encode("utf-8"):
-        report.warn(path, None, "the file is not in the canonical form (BOM, CRLF line endings, quotes or empty "
-                    "lines). Saved by a spreadsheet? Run 'python -m pystage.l10n.review normalize <lang>'.")
-
-
-def _check_common(path, number, row, report):
-    if row["origin"] not in ORIGINS:
-        report.error(path, number, f"origin is '{row['origin']}', but must be one of: {', '.join(ORIGINS)}.")
-    if row["status"] not in STATUSES:
-        report.error(path, number, f"status is '{row['status']}', but must be one of: {', '.join(STATUSES)}.")
 
 
 def _placeholders(text):
@@ -244,7 +201,8 @@ def generate_templates():
     """The templates as ``{table: XliffFile}``, from the English source.
 
     Messages: one unit per key of the English catalogue. Aliases: one unit per
-    ``<table>/<canonical value>``; the canonical values are those of the English
+    ``<table>/<canonical value>``; methods: one unit per core method (see
+    :func:`method_unit_id`), from the English facades; the canonical values are those of the English
     alias tables plus the units that the current template already has (for the
     other values the code has no list, they are added to the template by hand).
     """
@@ -262,7 +220,36 @@ def generate_templates():
     ids = sorted(dict.fromkeys(ids), key=lambda uid: tables.index(uid.partition("/")[0])
                  if uid.partition("/")[0] in tables else len(tables))
     aliases = [make_unit(uid, alias_source(*uid.split("/", 1)), notes=[INTRO]) for uid in ids]
-    return {"messages": make_file("messages", None, messages), "aliases": make_file("aliases", None, aliases)}
+    methods = [make_unit(uid, source, notes=[used_in(kinds)]) for uid, source, kinds in method_layout()]
+    return {"messages": make_file("messages", None, messages), "aliases": make_file("aliases", None, aliases),
+            "methods": make_file("methods", None, methods)}
+
+
+def _heir(template_unit, units):
+    """A methods unit whose id changed (shared <-> class-specific) takes over the translation of the old unit(s).
+
+    The translation is kept, but must be reviewed again.
+    """
+    core = template_unit.id.rpartition("/")[2]
+    old = [u for u in units if u.id.rpartition("/")[2] == core and u.target and u.target.strip()]
+    if not old:
+        return None
+    unit = make_unit(template_unit.id, old[0].source, old[0].target, False, [n for o, n in old[0].notes])
+    _set_state(unit, "needs-review-translation", False)
+    return unit
+
+
+def _refresh_used_in(unit, template_unit):
+    """Keep the "Used in" line of the note in line with the template."""
+    line = next((n for o, n in template_unit.notes if n.startswith("Used in: ")), None)
+    if line is None:
+        return
+    if not unit.notes:
+        unit.notes = [("developer", line)]
+        return
+    origin, text = unit.notes[0]
+    lines = [l for l in text.split("\n") if not l.startswith("Used in: ")] + [line]
+    unit.notes[0] = (origin, "\n".join(lines))
 
 
 def sync_language(template, current, lang, table):
@@ -279,12 +266,16 @@ def sync_language(template, current, lang, table):
     units = []
     for t in template.units:
         unit = have.get(t.id)
+        if unit is None and table == "methods":
+            unit = _heir(t, current.units)
         if unit is None:
             unit = make_unit(t.id, t.source, notes=[n for o, n in t.notes])
         elif unit.source != t.source:
             unit.source = t.source
             if unit.target is not None and unit.target.strip():
                 _set_state(unit, "needs-review-translation", False)
+        if table == "methods":
+            _refresh_used_in(unit, t)
         units.append(unit)
     return i18n.XliffFile(current.file_attrs, units)
 
@@ -328,18 +319,6 @@ def normalize(lang):
                 with open(path, "wb") as f:
                     f.write(new)
                 changed.append(path)
-    for table in TABLES:
-        path = os.path.join(DATA_DIR, lang, table + ".tsv")
-        if not os.path.isfile(path):
-            continue
-        with open(path, "rb") as f:
-            raw = f.read()
-        header, rows = i18n.read_table(path)
-        new = i18n.format_table(header, [fields for number, fields in rows]).encode("utf-8")
-        if new != raw:
-            with open(path, "wb") as f:
-                f.write(new)
-            changed.append(path)
     return changed
 
 
@@ -359,7 +338,7 @@ def check_templates(report):
                          "Run 'python -m pystage.l10n.review update'.")
 
 
-def _check_file(path, lang, table, xliff, template, report):
+def _check_file(path, lang, table, xliff, template, report, fallback="English is used instead"):
     """Checks common to messages and aliases. Returns {id: unit} (first unit of every id)."""
     if xliff.attr("source-language") != "en":
         report.error(path, None, f"source-language is '{xliff.attr('source-language')}', but must be 'en'.")
@@ -391,7 +370,7 @@ def _check_file(path, lang, table, xliff, template, report):
                     "update'): " + ", ".join(missing))
     open_units = [u.id for u in seen.values() if not (u.target and u.target.strip())]
     if open_units:
-        report.warn(path, None, "not translated yet (English is used instead): " + ", ".join(open_units))
+        report.warn(path, None, f"not translated yet ({fallback}): " + ", ".join(open_units))
     if open(path, "rb").read() != format_xliff(xliff).encode("utf-8"):
         report.warn(path, None, "the file is not in the canonical form. Run "
                     f"'python -m pystage.l10n.review normalize {lang}'.")
@@ -477,55 +456,123 @@ def facade_files(lang):
     return {kind: inspect.getsourcefile(cls) for kind, cls in _facade(lang).items()}
 
 
-def check_api(lang, report):
-    path, rows = _read(lang, "api", report)
+##
+# Method names (methods.xlf)
+#
+
+def _core_to_name(cls):
+    return {core: name for name, core in _get_core_names(cls).items()}
+
+
+def english_methods():
+    """The method names of the English facade: ``{kind: {core method: name}}``."""
+    return {kind: _core_to_name(cls) for kind, cls in _facade("en").items()}
+
+
+def method_unit_id(kind, core, shared):
+    """The id (and resname) of the unit of a method in ``methods.xlf``.
+
+    The id is the core method name (e.g. ``motion_goto_random``): one unit for
+    sprite and stage together if the method exists in both classes with the
+    same English name, and for a method of only one class. If sprite and stage
+    have the same core method with different English names (``control_stop_other``),
+    there are two units, ``sprite/<core>`` and ``stage/<core>``.
+    """
+    return core if shared else f"{kind}/{core}"
+
+
+def method_layout(english=None):
+    """The units of the methods template: ``[(unit id, English name, [classes])]``, sorted by core method."""
+    english = english or english_methods()
+    layout = []
+    for core in sorted(set().union(*(names for names in english.values()))):
+        kinds = [k for k in CLASSES if core in english[k]]
+        if len(kinds) == 2 and english["sprite"][core] != english["stage"][core]:
+            layout += [(method_unit_id(k, core, False), english[k][core], [k]) for k in kinds]
+        else:
+            layout.append((method_unit_id(kinds[0], core, True), english[kinds[0]][core], kinds))
+    return layout
+
+
+def used_in(kinds):
+    return "Used in: " + " and ".join(kinds) + "."
+
+
+def method_names(lang, english=None):
+    """The translated method names of a language: ``{kind: {core method: name}}``.
+
+    Read from ``methods.xlf``; units without target are left out (the code keeps its name).
+    """
+    path = language_path(lang, "methods")
+    names = {kind: {} for kind in CLASSES}
+    if not os.path.isfile(path):
+        return names
+    units = {u.id: u for u in i18n.read_xliff(path).units}
+    for uid, source, kinds in method_layout(english):
+        unit = units.get(uid)
+        if unit is not None and unit.target and unit.target.strip():
+            core = uid.rpartition("/")[2]
+            for kind in kinds:
+                names[kind][core] = unit.target.strip()
+    return names
+
+
+def _valid_name(name):
+    return name.isidentifier() and not keyword.iskeyword(name)
+
+
+def check_methods(lang, report):
+    path = language_path(lang, "methods")
+    xliff = _read_xliff(path, report)
     try:
         mine = _facade(lang)
     except ImportError:
         report.error(path, None, f"there is no Python package pystage.{lang} for this language.")
         return
-    english = _facade("en")
-    mapping = {kind: _get_core_names(cls) for kind, cls in mine.items()}  # name -> core
-    to_name = {kind: {core: name for name, core in names.items()} for kind, names in mapping.items()}
-    to_english = {kind: {core: name for name, core in _get_core_names(cls).items()}
-                  for kind, cls in english.items()}
-    seen = {}
-    names_used = {kind: {} for kind in CLASSES}
-    for number, row in rows:
-        _check_common(path, number, row, report)
-        kind, core, name = row["class"], row["core_method"], row["name"]
-        if kind not in CLASSES:
-            report.error(path, number, f"class is '{kind}', but must be sprite or stage.")
-            continue
-        if core not in to_english[kind]:
-            report.error(path, number, f"the core method '{core}' does not exist for {kind}. "
-                         "Do not change this column.")
-            continue
-        if (kind, core) in seen:
-            report.error(path, number, f"'{core}' appears twice (first in line {seen[(kind, core)]}).")
-            continue
-        seen[(kind, core)] = number
-        if row["english"] != to_english[kind][core]:
-            report.error(path, number, f"English changed, translation may be outdated. The table has "
-                         f"'{row['english']}', the English method is now '{to_english[kind][core]}'. "
-                         "Check the translation, then copy the new English name into the english column.")
-        if not name.isidentifier() or keyword.iskeyword(name):
-            report.error(path, number, f"'{name}' cannot be used as a method name. Use only letters, digits and "
-                         "underscores, no blanks, and do not start with a digit.")
-            continue
-        if name in names_used[kind]:
-            report.error(path, number, f"the name '{name}' is already used in line {names_used[kind][name]}. "
-                         "Every name must be unique.")
-            continue
-        names_used[kind][name] = number
-        actual = to_name[kind].get(core)
-        if actual != name:
-            report.error(path, number, f"the table says '{name}', but the code calls this method '{actual}'. "
-                         f"The maintainer must run 'python -m pystage.l10n.review apply {lang}' to change the code.")
+    if xliff is None:
+        return
+    english = english_methods()
+    layout = {uid: kinds for uid, source, kinds in method_layout(english)}
+    to_name = {kind: _core_to_name(cls) for kind, cls in mine.items()}
+    units = _check_file(path, lang, "methods", xliff, _template("methods", report), report,
+                        "the code keeps the current name")
     for kind in CLASSES:
-        for core in sorted(to_name[kind]):
-            if (kind, core) not in seen:
-                report.error(path, None, f"the {kind} method '{to_name[kind][core]}' ({core}) has no row in the table.")
+        for core in sorted(set(to_name[kind]) ^ set(english[kind])):
+            report.error(path, None, f"the core method '{core}' exists only in the {'English' if core in english[kind] else lang} "
+                         f"{kind} class. The facades must have the same methods.")
+    stable = lang in STABLE_LANGUAGES
+    used = {kind: {} for kind in CLASSES}
+    wanted = {kind: dict(to_name[kind]) for kind in CLASSES}
+    for uid, unit in units.items():
+        if uid not in layout or not (unit.target and unit.target.strip()):
+            continue
+        name, core = unit.target, uid.rpartition("/")[2]
+        if not _valid_name(name):
+            report.error(path, None, f"unit '{uid}': '{name}' cannot be used as a method name. Use only letters, "
+                         "digits and underscores, no blanks or line breaks, and do not start with a digit.")
+            continue
+        for kind in layout[uid]:
+            if name in used[kind]:
+                report.error(path, None, f"unit '{uid}': the name '{name}' is already used by '{used[kind][name]}' "
+                             f"in the {kind} class. Every name must be unique.")
+                continue
+            used[kind][name] = uid
+            wanted[kind][core] = name
+            actual = to_name[kind].get(core)
+            if actual is not None and actual != name:
+                if stable:
+                    report.error(path, None, f"unit '{uid}': the file says '{name}', but the released language "
+                                 f"'{lang}' calls this method '{actual}' in the code. Renaming breaks the programs "
+                                 f"of the users. Revert the name, or the maintainer renames deliberately with "
+                                 f"'python -m pystage.l10n.review apply {lang} --force'.")
+                else:
+                    report.warn(path, None, f"unit '{uid}': the file says '{name}', the code still calls this method "
+                                f"'{actual}' (will be applied after the merge).")
+    for kind in CLASSES:
+        other = set(dir(mine[kind])) - set(_get_core_names(mine[kind]))
+        for core, name in wanted[kind].items():
+            if name in other:
+                report.error(path, None, f"the name '{name}' ({core}) is already a different member of the {kind} class.")
 
 
 def check(lang):
@@ -538,65 +585,74 @@ def check(lang):
     check_templates(report)
     check_messages(lang, report)
     check_aliases(lang, report)
-    check_api(lang, report)
+    check_methods(lang, report)
     return report
 
 
-def apply(lang):
-    """Rename the facade methods to the names in api.tsv. Returns (renames, errors)."""
+def apply(lang, force=False):
+    """Rename the facade methods to the names in methods.xlf. Returns (renames, errors).
+
+    A stable language (``STABLE_LANGUAGES``) is only renamed with ``force``.
+    """
+    path = language_path(lang, "methods")
     report = Report()
-    path, rows = _read(lang, "api", report)
-    if report.errors:
+    xliff = _read_xliff(path, report)
+    if xliff is None:
         return [], report.errors
     files = facade_files(lang)
     classes = _facade(lang)
-    renames = []
+    names = method_names(lang)
+    plan = {}
     errors = []
     for kind in CLASSES:
         mapping = _get_core_names(classes[kind])
         to_name = {core: name for name, core in mapping.items()}
         wanted = {}
-        for number, row in rows:
-            if row["class"] == kind and row["core_method"] in to_name and row["name"] != to_name[row["core_method"]]:
-                new = row["name"]
-                if not new.isidentifier() or keyword.iskeyword(new):
-                    errors.append(f"{_shown(path)}, line {number}: '{new}' cannot be used as a method name.")
+        for core, new in names[kind].items():
+            if core in to_name and new != to_name[core]:
+                if not _valid_name(new):
+                    errors.append(f"{_shown(path)}: '{new}' cannot be used as a method name.")
                 else:
-                    wanted[to_name[row["core_method"]]] = (new, number)
+                    wanted[to_name[core]] = new
         if not wanted:
             continue
-        final = [wanted[n][0] if n in wanted else n for n in mapping]
-        for new in set(final):
+        final = [wanted.get(n, n) for n in mapping]
+        for new in sorted(set(final)):
             if final.count(new) > 1:
                 errors.append(f"{_shown(path)}: the name '{new}' would be used twice in the {kind} class.")
         existing = set(dir(classes[kind])) - set(mapping)
-        for old, (new, number) in wanted.items():
+        for old, new in wanted.items():
             if new in existing:
-                errors.append(f"{_shown(path)}, line {number}: '{new}' is already a different member of the {kind} class.")
-        if errors:
-            continue
+                errors.append(f"{_shown(path)}: '{new}' is already a different member of the {kind} class.")
+        plan[kind] = wanted
+    if plan and lang in STABLE_LANGUAGES and not force:
+        errors.append(f"'{lang}' is a released language, renaming its methods breaks the programs of its users. "
+                      "Nothing was changed. Use --force if this is intended.")
+    if errors:
+        return [], errors
+    renames = []
+    for kind, wanted in plan.items():
         source = open(files[kind], encoding="utf-8").read()
-        for old, (new, number) in wanted.items():
+        for old in wanted:
             pattern = re.compile(rf"^(\s+def ){re.escape(old)}(\s*\()", re.M)
             if len(pattern.findall(source)) != 1:
                 errors.append(f"{_shown(files[kind])}: could not find the definition of '{old}'.")
         if errors:
-            continue
+            return [], errors
         pattern = re.compile(r"^(\s+def )(\w+)(\s*\()", re.M)
 
         def sub(match):
             name = match.group(2)
-            return match.group(1) + (wanted[name][0] if name in wanted else name) + match.group(3)
+            return match.group(1) + wanted.get(name, name) + match.group(3)
 
         with open(files[kind], "w", encoding="utf-8", newline="") as f:
             f.write(pattern.sub(sub, source))
-        for old, (new, number) in wanted.items():
-            renames.append(f"{_shown(files[kind])}: {old} -> {new}")
+        renames += [f"{_shown(files[kind])}: {old} -> {new}" for old, new in wanted.items()]
     return renames, errors
 
 
 def _open_units(lang, report):
-    """The units of messages.xlf and aliases.xlf that need work: {table: [(kind, unit)]}."""
+    """The units of the XLIFF files that need work: {table: [(kind, unit)]}."""
     result = {}
     for table in XLIFF_TABLES:
         xliff = _read_xliff(language_path(lang, table), report)
@@ -616,7 +672,7 @@ def todo(lang):
     """What needs work in a language, as text lines.
 
     messages.xlf and aliases.xlf: units that are translated but not approved,
-    units without target and units in a ``needs-*`` state. api.tsv: rows with status ``todo``.
+    units without target and units in a ``needs-*`` state (all three files).
     """
     report = Report()
     out = []
@@ -630,15 +686,6 @@ def todo(lang):
                 line += "  |  " + unit.source
             out.append(line)
         out.append("")
-    path, rows = _read(lang, "api", report)
-    open_rows = [(n, r) for n, r in rows if r["status"] == "todo"]
-    out.append(f"api.tsv: {len(open_rows)} open")
-    for number, row in open_rows:
-        line = f"  line {number}: " + "  |  ".join(row[c] for c in ("class", "core_method", "name")) + f"  [{row['origin']}]"
-        if row["comment"]:
-            line += f"  -- {row['comment']}"
-        out.append(line)
-    out.append("")
     return out + [f"Problems while reading: {e}" for e in report.errors]
 
 
@@ -646,7 +693,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="python -m pystage.l10n.review", description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
     for name, text in (("check", "check the files of a language (or 'all')"),
-                       ("apply", "rename the facade methods to the names in api.tsv"),
+                       ("apply", "rename the facade methods to the names in methods.xlf (a released language only with --force)"),
                        ("todo", "list the units and rows that still need a review (or translation)"),
                        ("update", "regenerate the templates from the English source and bring the language "
                                   "files in line: new units are added, removed ones dropped, changed sources "
@@ -657,6 +704,9 @@ def main(argv=None):
             p.add_argument("lang", nargs="?", default="all", help="language code, e.g. de or lt, or 'all' (default)")
         else:
             p.add_argument("lang", help="language code, e.g. de or lt" + ("" if name == "apply" else ", or 'all'"))
+        if name == "apply":
+            p.add_argument("--force", action="store_true",
+                           help="rename the methods of a released language, too (breaks the programs of its users)")
     args = parser.parse_args(argv)
     langs = languages() if args.lang == "all" and args.command != "apply" else [args.lang]
     status = 0
@@ -693,7 +743,7 @@ def main(argv=None):
             else:
                 print(f"{lang}: the files are fine.")
     elif args.command == "apply":
-        renames, errors = apply(args.lang)
+        renames, errors = apply(args.lang, args.force)
         for text in renames:
             print("Renamed " + text)
         for text in errors:
@@ -701,7 +751,7 @@ def main(argv=None):
         if errors:
             status = 1
         elif not renames:
-            print("Nothing to do, the code already uses the names of the table.")
+            print("Nothing to do, the code already uses the names of methods.xlf.")
     else:
         for lang in langs:
             print(f"== {lang} ==")

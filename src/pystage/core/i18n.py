@@ -28,16 +28,15 @@ accepted aliases, one per line. The notes of a unit tell the origin of a text
 reviewers. Every non-empty target is used, whatever its state. Messages and
 aliases that are missing for a language fall back to English, so a translation
 can be added step by step. Language independent templates with all units and
-without targets are ``l10n/data/messages.xlf`` and ``aliases.xlf``.
+without targets are ``l10n/data/messages.xlf``, ``aliases.xlf`` and ``methods.xlf``.
 
 Adding a language
 -----------------
 Add the directory ``l10n/data/<lang>/`` with ``messages.xlf`` and
-``aliases.xlf`` (copies of the templates with ``target-language`` set).
+``aliases.xlf`` and ``methods.xlf`` (copies of the templates with ``target-language`` set).
 Nothing else needs to change (see TRANSLATING.md).
 """
 
-import csv
 import os
 import xml.etree.ElementTree as ET
 
@@ -131,65 +130,12 @@ ALIASES = {
 ##
 # Translation tables
 #
-# Every language other than English lives in XLIFF files (messages, aliases) and
-# a tab-separated table (api) in pystage/l10n/data/<lang>/ (see TRANSLATING.md).
-# The XLIFF files are loaded here.
+# Every language other than English lives in XLIFF files in
+# pystage/l10n/data/<lang>/ (see TRANSLATING.md): messages, aliases and the
+# method names (methods.xlf, used by the facades and pystage.l10n.review, not
+# loaded at run time). Messages and aliases are loaded here.
 
 _DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "l10n", "data")
-
-
-def read_table(path):
-    """Read a translation table as standard tab-separated text.
-
-    Returns ``(header, rows)``; ``rows`` is a list of ``(line number, fields)``
-    (the line number is where the row starts). ``\\n`` in texts is not yet resolved.
-    The file is UTF-8 (with or without BOM), lines end with LF or CRLF, and
-    fields may be quoted the way spreadsheets export them (``"..."`` with inner
-    quotes doubled). The first line is the header, empty lines are skipped.
-    Broken quoting never raises, the rows are returned as far as they can be read.
-    """
-    with open(path, encoding="utf-8-sig", newline="") as f:
-        reader = csv.reader(f, delimiter="\t", quotechar='"')
-        records = []
-        start = 1
-        try:
-            for fields in reader:
-                records.append((start, fields))
-                start = reader.line_num + 1
-        except csv.Error:
-            pass
-    if not records:
-        return [], []
-    header = records[0][1]
-    rows = [(number, fields) for number, fields in records[1:] if any(c.strip() for c in fields)]
-    return header, rows
-
-
-def format_table(header, rows):
-    """The canonical text of a table: LF, tab-separated, quotes only where needed.
-
-    A field is quoted only if it starts with a quote or contains a tab or a line
-    break, so that it reads back unchanged with :func:`read_table`.
-    """
-    def cell(field):
-        if field.startswith('"') or any(c in field for c in "\t\r\n"):
-            return '"' + field.replace('"', '""') + '"'
-        return field
-
-    return "".join("\t".join(cell(c) for c in fields) + "\n" for fields in [header] + [list(r) for r in rows])
-
-
-def _load_table(path, columns):
-    """Like read_table, but returns a list of dicts.
-
-    Damaged rows (and files without the needed columns) are skipped, so that a
-    wrong edit never makes pystage unimportable; ``python -m pystage.l10n.review
-    check`` reports them.
-    """
-    header, rows = read_table(path)
-    if not set(columns) <= set(header):
-        return []
-    return [dict(zip(header, fields)) for number, fields in rows if len(fields) == len(header)]
 
 
 _XLIFF = "{urn:oasis:names:tc:xliff:document:1.2}"

@@ -1,4 +1,5 @@
 """The translation tables must be consistent (see TRANSLATING.md)."""
+import importlib
 import os
 
 import pytest
@@ -89,16 +90,19 @@ def test_todo(tmp_path, monkeypatch):
     out = "\n".join(review.todo("lt"))
     assert "[needs-review-translation] list_missing" in out
     assert "[to review] svg_notice" in out
-    assert "api.tsv:" in out
+    assert "methods.xlf:" in out
     assert not any("variable_missing" in line and "[untranslated]" not in line for line in review.todo("lt"))
 
 
 def test_update(tmp_path, monkeypatch):
     data = _copy_data(tmp_path, monkeypatch)
     assert review.update() == []
-    monkeypatch.setitem(i18n.MESSAGES["en"], "new_message", "A new message {x}.")
-    monkeypatch.setitem(i18n.MESSAGES["en"], "list_missing", "The list {name} is gone.")
-    monkeypatch.delitem(i18n.MESSAGES["en"], "list_exists")
+    # work on a copy: monkeypatch would restore a deleted key at the end and change the order of the catalogue
+    english = dict(i18n.MESSAGES["en"])
+    monkeypatch.setitem(i18n.MESSAGES, "en", english)
+    english["new_message"] = "A new message {x}."
+    english["list_missing"] = "The list {name} is gone."
+    del english["list_exists"]
     changed = review.update("lt")
     assert str(data / "messages.xlf") in changed and str(data / "lt" / "messages.xlf") in changed
     assert str(data / "de" / "messages.xlf") not in changed  # only the template and one language
@@ -129,17 +133,6 @@ def test_update_alias_sources():
     assert template["keys/space"].source == "space"
 
 
-FIXTURE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "src", "translations", "messages.spreadsheet.tsv")
-
-
-@pytest.mark.parametrize("lang", review.languages())
-def test_api_table_is_canonical(lang):
-    path = os.path.join(review.DATA_DIR, lang, "api.tsv")
-    header, rows = i18n.read_table(path)
-    with open(path, "rb") as f:
-        assert f.read() == i18n.format_table(header, [r for n, r in rows]).encode("utf-8"), path
-
-
 def _xliff_files():
     found = []
     for root, dirs, files in os.walk(review.DATA_DIR):
@@ -161,9 +154,9 @@ def test_xliff_roundtrip_is_byte_identical(path):
 
 def test_repository_has_all_xliff_files():
     names = {os.path.relpath(p, review.DATA_DIR) for p in _xliff_files() if review.DATA_DIR in p}
-    assert {"messages.xlf", "aliases.xlf"} <= names
+    assert {"messages.xlf", "aliases.xlf", "methods.xlf"} <= names
     for lang in review.languages():
-        assert {f"{lang}/messages.xlf", f"{lang}/aliases.xlf"} <= names
+        assert {f"{lang}/messages.xlf", f"{lang}/aliases.xlf", f"{lang}/methods.xlf"} <= names
 
 
 def test_loader_reads_targets(tmp_path):
@@ -211,27 +204,192 @@ def test_loaded_values():
     assert i18n.ALIASES["keys"]["de"]["space"][0] == "Leertaste"
 
 
-def test_spreadsheet_export_is_read():
-    # CRLF, quoted fields with doubled quotes (as exported by spreadsheets)
-    header, rows = i18n.read_table(FIXTURE)
-    assert header[0] == "key"
-    assert [r[0] for n, r in rows] == ["variable_exists", "sprite_unknown"]
-    assert rows[0][1][2] == 'Kintamasis vardu "{name}" jau yra.'
-    assert rows[0][1][5] == '"quoted" start'
-    assert rows[1][1][2] == "Žinomas {sprite}\\nantra"
-    assert rows[1][0] == 3
+##
+# Method names (methods.xlf)
+#
+
+def _rename_in_xlf(path, old, new):
+    text = path.read_text(encoding="utf-8")
+    assert f">{old}</target>" in text
+    path.write_text(text.replace(f">{old}</target>", f">{new}</target>", 1), encoding="utf-8")
 
 
-def test_bom_and_lf(tmp_path):
-    path = tmp_path / "t.tsv"
-    path.write_bytes("\ufeffa\tb\nx\ty\n\nz\t\"q\"\n".encode("utf-8"))
-    assert i18n.read_table(str(path)) == (["a", "b"], [(2, ["x", "y"]), (4, ["z", "q"])])
+def _xlf_name(lang, kind, core):
+    return review.method_names(lang)[kind][core]
 
 
-def test_format_roundtrip(tmp_path):
-    rows = [['"start', "mid\"dle", "plain"], ["a\tb", "c\nd", ""]]
-    text = i18n.format_table(["a", "b", "c"], rows)
-    assert text.startswith("a\tb\tc\n") and "\r" not in text
-    path = tmp_path / "t.tsv"
-    path.write_text(text, encoding="utf-8", newline="")
-    assert i18n.read_table(str(path))[1] == [(2, rows[0]), (3, rows[1])]
+def _facade_names(lang):
+    from pystage.l10n.api import _get_core_names
+    module = importlib.import_module(f"pystage.{lang}")
+    return {kind: {core: name for name, core in _get_core_names(cls).items()}
+            for kind, cls in (("sprite", module.sprite_class), ("stage", module.stage_class))}
+
+
+def test_method_units_layout():
+    layout = review.method_layout()
+    ids = [uid for uid, source, kinds in layout]
+    assert len(ids) == len(set(ids)) == 198
+    by_id = {uid: kinds for uid, source, kinds in layout}
+    assert by_id["control_create_clone_of_myself"] == ["sprite"]
+    assert by_id["motion_goto_random"] == ["sprite"]
+    assert by_id["control_create_clone_of_sprite"] == ["sprite", "stage"]  # same English name in both classes
+    shared = [uid for uid, kinds in by_id.items() if len(kinds) == 2]
+    assert len(shared) == 118  # 119 methods are in both classes, control_stop_other has two units
+    assert by_id["sprite/control_stop_other"] == ["sprite"] and by_id["stage/control_stop_other"] == ["stage"]
+    assert "control_stop_other" not in by_id
+    assert review.method_unit_id("stage", "x", True) == "x" and review.method_unit_id("stage", "x", False) == "stage/x"
+
+
+@pytest.mark.parametrize("lang", review.languages())
+def test_method_names_cover_the_facade(lang):
+    names = review.method_names(lang)
+    english = review.english_methods()
+    for kind in review.CLASSES:
+        assert set(names[kind]) == set(english[kind]), (lang, kind)
+        assert len(set(names[kind].values())) == len(names[kind])  # unique per class
+        if lang == "de":  # released: the file is exactly what the code has
+            assert names[kind] == _facade_names(lang)[kind]
+
+
+def test_methods_template_has_no_targets():
+    template = i18n.read_xliff(os.path.join(review.DATA_DIR, "methods.xlf"))
+    assert all(u.target is None and u.source.isidentifier() for u in template.units)
+
+
+def test_stable_rename_is_an_error(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    old = _facade_names("de")["sprite"]["motion_movesteps"]
+    _rename_in_xlf(data / "de" / "methods.xlf", _xlf_name("de", "sprite", "motion_movesteps"), "gehe_los")
+    report = review.check("de")
+    assert any("released language 'de'" in e and "'gehe_los'" in e and f"'{old}'" in e for e in report.errors)
+
+
+def test_non_stable_rename_is_a_note(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    old = _facade_names("lt")["sprite"]["motion_movesteps"]
+    _rename_in_xlf(data / "lt" / "methods.xlf", _xlf_name("lt", "sprite", "motion_movesteps"), "testinis_pavadinimas")
+    report = review.check("lt")
+    assert not report.errors
+    assert any("'testinis_pavadinimas'" in w and "will be applied after the merge" in w for w in report.warnings)
+
+
+def test_check_reports_bad_method_names(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    sprite = {c: _xlf_name("lt", "sprite", c) for c in ("motion_movesteps", "motion_turnright", "motion_turnleft", "motion_gotoxy")}
+    path = data / "lt" / "methods.xlf"
+    _rename_in_xlf(path, sprite["motion_movesteps"], "eik pirmyn")  # blank
+    _rename_in_xlf(path, sprite["motion_turnright"], "class")  # keyword
+    _rename_in_xlf(path, sprite["motion_turnleft"], sprite["motion_gotoxy"])  # duplicate
+    errors = "\n".join(review.check("lt").errors)
+    assert "'eik pirmyn' cannot be used as a method name" in errors
+    assert "'class' cannot be used as a method name" in errors
+    assert f"the name '{sprite['motion_gotoxy']}' is already used by 'motion_gotoxy' in the sprite class" in errors
+
+
+def test_check_reports_english_drift(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "methods.xlf"
+    path.write_text(path.read_text(encoding="utf-8").replace("<source>move</source>",
+                                                             "<source>move_some_steps</source>", 1), encoding="utf-8")
+    errors = "\n".join(review.check("lt").errors)
+    assert "English changed" in errors and "move_some_steps" in errors
+    # units that are not in the template
+    path = data / "lt" / "methods.xlf"
+    path.write_text(path.read_text(encoding="utf-8").replace('id="motion_movesteps" resname="motion_movesteps"',
+                                                             'id="motion_walk" resname="motion_walk"', 1), encoding="utf-8")
+    errors = "\n".join(review.check("lt").errors)
+    assert "unit 'motion_walk': does not exist in the template" in errors
+
+
+def test_update_marks_changed_english_method(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    # a language file with an older English name (as after a rename of the English method) is marked as
+    # needing a review by update
+    path = data / "lt" / "methods.xlf"
+    path.write_text(path.read_text(encoding="utf-8").replace("<source>move</source>",
+                                                             "<source>move_steps</source>", 1), encoding="utf-8")
+    before = {u.id: u.approved for u in i18n.read_xliff(str(path)).units}
+    review.update("lt")
+    units = {u.id: u for u in i18n.read_xliff(str(path)).units}
+    assert all(units[uid].approved == a for uid, a in before.items() if uid != "motion_movesteps")
+    unit = units["motion_movesteps"]
+    assert unit.source == "move" and unit.state == "needs-review-translation" and not unit.approved
+    assert unit.target
+    assert review.update("lt") == []
+    assert not review.check("lt").errors
+
+
+def test_update_keeps_translation_when_unit_ids_change(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "methods.xlf"
+    xliff = i18n.read_xliff(str(path))
+    unit = next(u for u in xliff.units if u.id == "sprite/control_stop_other")
+    unit.attrs = [(k, "control_stop_other" if k in ("id", "resname") else v) for k, v in unit.attrs]
+    xliff.units = [u for u in xliff.units if u.id != "stage/control_stop_other"]
+    review.write_xliff(str(path), xliff)
+    review.update("lt")
+    units = {u.id: u for u in i18n.read_xliff(str(path)).units}
+    assert "control_stop_other" not in units
+    assert units["sprite/control_stop_other"].target == "sustok_kitus_veikėjo_scenarijus"
+    assert units["sprite/control_stop_other"].state == "needs-review-translation"
+    # both new units take over the translation of the old one; it has to be reviewed again
+    assert units["stage/control_stop_other"].target == "sustok_kitus_veikėjo_scenarijus"
+    assert units["stage/control_stop_other"].state == "needs-review-translation"
+
+
+def _copy_facades(tmp_path, monkeypatch):
+    """Apply works on the source files of the facades: let the module of a language point to copies."""
+    import shutil
+    for lang in ("lt", "de"):
+        module = importlib.import_module(f"pystage.{lang}")
+        target = tmp_path / "facades" / lang
+        shutil.copytree(os.path.dirname(module.__file__), target, ignore=shutil.ignore_patterns("__pycache__"))
+    return tmp_path / "facades"
+
+
+def test_apply_renames_non_stable_language(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _copy_facades(tmp_path, monkeypatch)
+    old = _facade_names("lt")["sprite"]["motion_movesteps"]
+    _rename_in_xlf(data / "lt" / "methods.xlf", _xlf_name("lt", "sprite", "motion_movesteps"), "testinis_pavadinimas")
+    monkeypatch.setattr(review, "facade_files", lambda lang: {k: str(facades / lang / f"{k}.py") for k in review.CLASSES})
+    renames, errors = review.apply("lt")
+    assert not errors and len(renames) == 1 and f"{old} -> testinis_pavadinimas" in renames[0]
+    source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
+    assert "def testinis_pavadinimas(" in source and f"def {old}(" not in source
+    assert not review.check("lt").errors  # facade copies are not what check imports: only the note remains
+
+
+def test_apply_renames_shared_method_in_both_classes(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _copy_facades(tmp_path, monkeypatch)
+    names = _facade_names("lt")
+    shared = next(c for c in names["sprite"] if c in names["stage"] and names["sprite"][c] == names["stage"][c])
+    _rename_in_xlf(data / "lt" / "methods.xlf", _xlf_name("lt", "sprite", shared), "pervadinta_bendrai")
+    monkeypatch.setattr(review, "facade_files", lambda lang: {k: str(facades / lang / f"{k}.py") for k in review.CLASSES})
+    renames, errors = review.apply("lt")
+    assert not errors and len(renames) == 2
+    for kind in review.CLASSES:
+        assert "def pervadinta_bendrai(" in (facades / "lt" / f"{kind}.py").read_text(encoding="utf-8")
+
+
+def test_apply_refuses_stable_language_without_force(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _copy_facades(tmp_path, monkeypatch)
+    old = _facade_names("de")["sprite"]["motion_movesteps"]
+    _rename_in_xlf(data / "de" / "methods.xlf", _xlf_name("de", "sprite", "motion_movesteps"), "gehe_los")
+    monkeypatch.setattr(review, "facade_files", lambda lang: {k: str(facades / lang / f"{k}.py") for k in review.CLASSES})
+    before = (facades / "de" / "sprite.py").read_bytes()
+    renames, errors = review.apply("de")
+    assert renames == [] and any("released language" in e for e in errors)
+    assert (facades / "de" / "sprite.py").read_bytes() == before
+    renames, errors = review.apply("de", force=True)
+    assert not errors and len(renames) == 1
+    assert "def gehe_los(" in (facades / "de" / "sprite.py").read_text(encoding="utf-8")
+
+
+def test_apply_command_line(tmp_path, monkeypatch, capsys):
+    data = _copy_data(tmp_path, monkeypatch)
+    _rename_in_xlf(data / "de" / "methods.xlf", _xlf_name("de", "sprite", "motion_movesteps"), "gehe_los")
+    assert review.main(["apply", "de"]) == 1
+    assert "released language" in capsys.readouterr().out
