@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="aliases" source-language="en" target-language="lt" datatype="plaintext">
+    <body>
+      <trans-unit id="keys/space" resname="keys/space" xml:space="preserve" approved="yes">
+        <source>space</source>
+        <target state="final">tarpą
+tarpas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+tarpą: taken from Scratch's translation, reviewed.
+tarpas: adapted from Scratch's translation, not yet reviewed. Scratch has only the accusative "tarpą".</note>
+      </trans-unit>
+      <trans-unit id="keys/left arrow" resname="keys/left arrow" xml:space="preserve">
+        <source>left arrow</source>
+        <target state="translated">&lt;--
+rodyklė kairėn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+&lt;--: taken from Scratch's translation, reviewed.
+rodyklė kairėn: adapted from Scratch's translation, not yet reviewed. Scratch uses the symbol "&lt;--".</note>
+      </trans-unit>
+      <trans-unit id="keys/right arrow" resname="keys/right arrow" xml:space="preserve">
+        <source>right arrow</source>
+        <target state="translated">--&gt;
+rodyklė dešinėn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+--&gt;: taken from Scratch's translation, reviewed.
+rodyklė dešinėn: adapted from Scratch's translation, not yet reviewed. Scratch uses "--&gt;".</note>
+      </trans-unit>
+      <trans-unit id="keys/up arrow" resname="keys/up arrow" xml:space="preserve">
+        <source>up arrow</source>
+        <target state="translated">⬆️
+rodyklė aukštyn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+⬆️: taken from Scratch's translation, reviewed.
+rodyklė aukštyn: adapted from Scratch's translation, not yet reviewed. Scratch uses the emoji arrow.</note>
+      </trans-unit>
+      <trans-unit id="keys/down arrow" resname="keys/down arrow" xml:space="preserve">
+        <source>down arrow</source>
+        <target state="translated">⬇️
+rodyklė žemyn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+⬇️: taken from Scratch's translation, reviewed.
+rodyklė žemyn: adapted from Scratch's translation, not yet reviewed. Scratch uses the emoji arrow.</note>
+      </trans-unit>
+      <trans-unit id="keys/any" resname="keys/any" xml:space="preserve">
+        <source>any</source>
+        <target state="translated">bet kurį
+bet kuris
+bet kuris klavišas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+bet kurį: taken from Scratch's translation, reviewed.
+bet kuris: adapted from Scratch's translation, not yet reviewed. Scratch has only "bet kurį" (accusative).
+bet kuris klavišas: adapted from Scratch's translation, not yet reviewed. Scratch has only "bet kurį" (accusative).</note>
+      </trans-unit>
+      <trans-unit id="keys/enter" resname="keys/enter" xml:space="preserve">
+        <source>enter</source>
+        <target state="translated">įvesties klavišas
+A second line why not</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">keys</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+įvesties klavišas: no Scratch text exists, newly translated, not yet reviewed. Scratch editor has no entry for it.</note>
+      </trans-unit>
+      <trans-unit id="math/abs" resname="math/abs" approved="yes" xml:space="preserve">
+        <source>abs</source>
+        <target state="translated">teigiama reikšmė</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+teigiama reikšmė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/floor" resname="math/floor" approved="yes" xml:space="preserve">
+        <source>floor</source>
+        <target state="translated">apvalinimas žemyn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+apvalinimas žemyn: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/ceiling" resname="math/ceiling" approved="yes" xml:space="preserve">
+        <source>ceiling</source>
+        <target state="translated">apvalinimas aukštyn</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+apvalinimas aukštyn: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/sqrt" resname="math/sqrt" approved="yes" xml:space="preserve">
+        <source>sqrt</source>
+        <target state="translated">kvadratinė šaknis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kvadratinė šaknis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/all" resname="list_positions/all" approved="yes" xml:space="preserve">
+        <source>all</source>
+        <target state="translated">viskas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">list_positions</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+viskas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/last" resname="list_positions/last" approved="yes" xml:space="preserve">
+        <source>last</source>
+        <target state="translated">paskutinis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">list_positions</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+paskutinis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="list_positions/random" resname="list_positions/random" approved="yes" xml:space="preserve">
+        <source>random</source>
+        <target state="translated">atsitiktinis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">list_positions</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/next backdrop" resname="backdrops/next backdrop" xml:space="preserve">
+        <source>next backdrop</source>
+        <target state="translated">next backdrop</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">backdrops</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kitas fonas: adapted from Scratch's translation, not yet reviewed. Scratch text has two blanks ("kitas  fonas"); both spellings are accepted.
+kitas  fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/previous backdrop" resname="backdrops/previous backdrop" approved="yes" xml:space="preserve">
+        <source>previous backdrop</source>
+        <target state="translated">ankstesnis fonas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">backdrops</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+ankstesnis fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="backdrops/random backdrop" resname="backdrops/random backdrop" approved="yes" xml:space="preserve">
+        <source>random backdrop</source>
+        <target state="translated">atsitiktinis fonas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">backdrops</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinis fonas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_mouse_" resname="sprites/_mouse_" approved="yes" xml:space="preserve">
+        <source>_mouse_</source>
+        <target state="translated">pelės žymeklis
+pelės žymeklį
+pelės žymeklio</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">sprites</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+pelės žymeklis: taken from Scratch's translation, reviewed.
+pelės žymeklį: taken from Scratch's translation, reviewed.
+pelės žymeklio: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_random_" resname="sprites/_random_" approved="yes" xml:space="preserve">
+        <source>_random_</source>
+        <target state="translated">atsitiktinė pozicija
+atsitiktinę kryptį</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">sprites</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsitiktinė pozicija: taken from Scratch's translation, reviewed.
+atsitiktinę kryptį: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_edge_" resname="sprites/_edge_" xml:space="preserve">
+        <source>_edge_</source>
+        <target state="translated">kraštą
+kraštas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">sprites</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kraštą: taken from Scratch's translation, reviewed.
+kraštas: adapted from Scratch's translation, not yet reviewed. Scratch has only "kraštą" (accusative).</note>
+      </trans-unit>
+      <trans-unit id="sprites/_myself_" resname="sprites/_myself_" approved="yes" xml:space="preserve">
+        <source>_myself_</source>
+        <target state="translated">savęs</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">sprites</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+savęs: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="sprites/_stage_" resname="sprites/_stage_" approved="yes" xml:space="preserve">
+        <source>_stage_</source>
+        <target state="translated">Scena</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">sprites</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+Scena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_xposition" resname="reporters/motion_xposition" xml:space="preserve">
+        <source>motion_xposition</source>
+        <target state="translated">x vieta
+x koordinatė</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+x vieta: taken from Scratch's translation, reviewed.
+x koordinatė: adapted from Scratch's translation, not yet reviewed. Scratch words of the "of" block (SENSING_OF_*), used here as extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_yposition" resname="reporters/motion_yposition" xml:space="preserve">
+        <source>motion_yposition</source>
+        <target state="translated">y vieta
+y koordinatė</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+y vieta: taken from Scratch's translation, reviewed.
+y koordinatė: adapted from Scratch's translation, not yet reviewed. Scratch words of the "of" block (SENSING_OF_*), used here as extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/motion_direction" resname="reporters/motion_direction" approved="yes" xml:space="preserve">
+        <source>motion_direction</source>
+        <target state="translated">kryptis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kryptis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:number" resname="reporters/looks_costumenumbername:number" xml:space="preserve">
+        <source>looks_costumenumbername:number</source>
+        <target state="translated">kaukė numeris
+kaukės nr.</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kaukė numeris: no Scratch text exists, newly translated, not yet reviewed. composed of the block "kaukė %1" and the dropdown words (LOOKS_NUMBERNAME_*), no single Scratch string.
+kaukės nr.: adapted from Scratch's translation, not yet reviewed. SENSING_OF_COSTUMENUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_costumenumbername:name" resname="reporters/looks_costumenumbername:name" xml:space="preserve">
+        <source>looks_costumenumbername:name</source>
+        <target state="translated">kaukė vardas
+kaukės pavadinimas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+kaukė vardas: no Scratch text exists, newly translated, not yet reviewed. composed of the block "kaukė %1" and the dropdown words (LOOKS_NUMBERNAME_*), no single Scratch string.
+kaukės pavadinimas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_COSTUMENUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:number" resname="reporters/looks_backdropnumbername:number" xml:space="preserve">
+        <source>looks_backdropnumbername:number</source>
+        <target state="translated">fonas numeris
+fono nr.</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+fonas numeris: no Scratch text exists, newly translated, not yet reviewed. composed like the costume entries.
+fono nr.: adapted from Scratch's translation, not yet reviewed. SENSING_OF_BACKDROPNUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_backdropnumbername:name" resname="reporters/looks_backdropnumbername:name" xml:space="preserve">
+        <source>looks_backdropnumbername:name</source>
+        <target state="translated">fonas vardas
+fono pavadinimas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+fonas vardas: no Scratch text exists, newly translated, not yet reviewed. composed like the costume entries.
+fono pavadinimas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_BACKDROPNUMBER/NAME, extra aliases.</note>
+      </trans-unit>
+      <trans-unit id="reporters/looks_size" resname="reporters/looks_size" approved="yes" xml:space="preserve">
+        <source>looks_size</source>
+        <target state="translated">dydis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+dydis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sound_volume" resname="reporters/sound_volume" xml:space="preserve">
+        <source>sound_volume</source>
+        <target state="translated">garsumas
+garsas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+garsumas: taken from Scratch's translation, reviewed.
+garsas: adapted from Scratch's translation, not yet reviewed. SENSING_OF_VOLUME, extra alias (the block itself says "garsumas").</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_answer" resname="reporters/sensing_answer" approved="yes" xml:space="preserve">
+        <source>sensing_answer</source>
+        <target state="translated">atsakas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+atsakas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_loudness" resname="reporters/sensing_loudness" xml:space="preserve">
+        <source>sensing_loudness</source>
+        <target state="translated">mikrofono garsumas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mikrofono garsumas: adapted from Scratch's translation, not yet reviewed. Scratch LT uses "garsumas" for both volume and loudness, so loudness needs another name.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_timer" resname="reporters/sensing_timer" approved="yes" xml:space="preserve">
+        <source>sensing_timer</source>
+        <target state="translated">laikmatis</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+laikmatis: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:YEAR" resname="reporters/sensing_current:YEAR" approved="yes" xml:space="preserve">
+        <source>sensing_current:YEAR</source>
+        <target state="translated">metai</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+metai: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MONTH" resname="reporters/sensing_current:MONTH" approved="yes" xml:space="preserve">
+        <source>sensing_current:MONTH</source>
+        <target state="translated">mėnuo</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mėnuo: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DATE" resname="reporters/sensing_current:DATE" approved="yes" xml:space="preserve">
+        <source>sensing_current:DATE</source>
+        <target state="translated">mėn. diena</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+mėn. diena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:DAYOFWEEK" resname="reporters/sensing_current:DAYOFWEEK" approved="yes" xml:space="preserve">
+        <source>sensing_current:DAYOFWEEK</source>
+        <target state="translated">savaitės diena</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+savaitės diena: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:HOUR" resname="reporters/sensing_current:HOUR" approved="yes" xml:space="preserve">
+        <source>sensing_current:HOUR</source>
+        <target state="translated">valanda</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+valanda: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:MINUTE" resname="reporters/sensing_current:MINUTE" approved="yes" xml:space="preserve">
+        <source>sensing_current:MINUTE</source>
+        <target state="translated">minutė</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+minutė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_current:SECOND" resname="reporters/sensing_current:SECOND" approved="yes" xml:space="preserve">
+        <source>sensing_current:SECOND</source>
+        <target state="translated">sekundė</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+sekundė: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="reporters/sensing_username" resname="reporters/sensing_username" approved="yes" xml:space="preserve">
+        <source>sensing_username</source>
+        <target state="translated">vartotojo vardas</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">reporters</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+vartotojo vardas: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/tan" resname="math/tan" approved="yes" xml:space="preserve">
+        <source>tan</source>
+        <target state="translated">tg</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+tg: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/asin" resname="math/asin" approved="yes" xml:space="preserve">
+        <source>asin</source>
+        <target state="translated">arcsin</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arcsin: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/acos" resname="math/acos" approved="yes" xml:space="preserve">
+        <source>acos</source>
+        <target state="translated">arccos</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arccos: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+      <trans-unit id="math/atan" resname="math/atan" approved="yes" xml:space="preserve">
+        <source>atan</source>
+        <target state="translated">arctg</target>
+        <context-group purpose="location">
+          <context context-type="x-pystage-table">math</context>
+        </context-group>
+        <note from="developer">One alias per line. All of them are accepted in programs.
+arctg: taken from Scratch's translation, reviewed.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
