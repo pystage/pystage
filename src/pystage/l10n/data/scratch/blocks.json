@@ -327,13 +327,13 @@
  "looks_say": {
   "block": "LOOKS_SAY",
   "args": [
-   "({LOOKS_HELLO})"
+   "[{LOOKS_HELLO}]"
   ]
  },
  "looks_sayforsecs": {
   "block": "LOOKS_SAYFORSECS",
   "args": [
-   "({LOOKS_HELLO})",
+   "[{LOOKS_HELLO}]",
    "(2)"
   ]
  },
@@ -426,25 +426,25 @@
  "looks_switchbackdroptoandwait": {
   "block": "LOOKS_SWITCHBACKDROPTOANDWAIT",
   "args": [
-   "({gui.sharedMessages.backdrop|index=1})"
+   "({gui.sharedMessages.backdrop|index=1} v)"
   ]
  },
  "looks_switchcostumeto": {
   "block": "LOOKS_SWITCHCOSTUMETO",
   "args": [
-   "({gui.sharedMessages.costume|index=2})"
+   "({gui.sharedMessages.costume|index=2} v)"
   ]
  },
  "looks_think": {
   "block": "LOOKS_THINK",
   "args": [
-   "({LOOKS_HMM})"
+   "[{LOOKS_HMM}]"
   ]
  },
  "looks_thinkforsecs": {
   "block": "LOOKS_THINKFORSECS",
   "args": [
-   "({LOOKS_HMM})",
+   "[{LOOKS_HMM}]",
    "(2)"
   ]
  },
@@ -775,7 +775,7 @@
  "sensing_askandwait": {
   "block": "SENSING_ASKANDWAIT",
   "args": [
-   "({SENSING_ASK_TEXT})"
+   "[{SENSING_ASK_TEXT}]"
   ]
  },
  "sensing_coloristouchingcolor": {

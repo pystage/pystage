@@ -520,7 +520,7 @@ class Veikėjas():
     def sakyk(self, text):
         """Parodo šalia veikėjo kalbos debesėlį su nurodytu tekstu.
 
-        Scratch blokas: sakyk (Sveiki!)
+        Scratch blokas: sakyk [Sveiki!]
 
         Parameters
         ----------
@@ -534,7 +534,7 @@ class Veikėjas():
 
         Scenarijus laukia, kol laikas pasibaigs.
 
-        Scratch blokas: sakyk (Sveiki!) (2) s.
+        Scratch blokas: sakyk [Sveiki!] (2) s.
 
         Parameters
         ----------
@@ -696,7 +696,7 @@ class Veikėjas():
     def nustatyk_kaukę_į(self, costume):
         """Persijungia į kitą veikėjo kaukę.
 
-        Scratch blokas: kaukė = (kaukė2)
+        Scratch blokas: kaukė = (kaukė2 v)
 
         Parameters
         ----------
@@ -708,7 +708,7 @@ class Veikėjas():
     def galvok(self, text):
         """Parodo šalia veikėjo minčių debesėlį su nurodytu tekstu.
 
-        Scratch blokas: galvok (Hmm...)
+        Scratch blokas: galvok [Hmm...]
 
         Parameters
         ----------
@@ -722,7 +722,7 @@ class Veikėjas():
 
         Scenarijus laukia, kol laikas pasibaigs.
 
-        Scratch blokas: galvok (Hmm...) (2) s.
+        Scratch blokas: galvok [Hmm...] (2) s.
 
         Parameters
         ----------
@@ -1371,7 +1371,7 @@ class Veikėjas():
 
         Atsakymą galima perskaityti bloku atsakas.
 
-        Scratch blokas: paklausk (Koks tavo vardas?) ir lauk
+        Scratch blokas: paklausk [Koks tavo vardas?] ir lauk
 
         Parameters
         ----------

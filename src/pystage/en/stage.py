@@ -542,7 +542,7 @@ class Stage():
     def switch_backdrop_to_and_wait(self, backdrop):
         """Switches the stage to another backdrop and waits until all scripts started by "when backdrop switches to" are finished.
 
-        Scratch block: switch backdrop to (backdrop1) and wait
+        Scratch block: switch backdrop to (backdrop1 v) and wait
 
         Parameters
         ----------
@@ -734,7 +734,7 @@ class Stage():
 
         The answer can be read with the answer block.
 
-        Scratch block: ask (What's your name?) and wait
+        Scratch block: ask [What's your name?] and wait
 
         Parameters
         ----------

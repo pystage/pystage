@@ -543,7 +543,7 @@ class Sprite:
     def say(self, text):
         """Shows a speech bubble with the given text next to the sprite.
 
-        Scratch block: say (Hello!)
+        Scratch block: say [Hello!]
 
         Parameters
         ----------
@@ -557,7 +557,7 @@ class Sprite:
 
         The script waits until the time is over.
 
-        Scratch block: say (Hello!) for (2) seconds
+        Scratch block: say [Hello!] for (2) seconds
 
         Parameters
         ----------
@@ -719,7 +719,7 @@ class Sprite:
     def switch_costume_to(self, costume):
         """Switches the sprite to another costume.
 
-        Scratch block: switch costume to (costume2)
+        Scratch block: switch costume to (costume2 v)
 
         Parameters
         ----------
@@ -731,7 +731,7 @@ class Sprite:
     def think(self, text):
         """Shows a thought bubble with the given text next to the sprite.
 
-        Scratch block: think (Hmm...)
+        Scratch block: think [Hmm...]
 
         Parameters
         ----------
@@ -745,7 +745,7 @@ class Sprite:
 
         The script waits until the time is over.
 
-        Scratch block: think (Hmm...) for (2) seconds
+        Scratch block: think [Hmm...] for (2) seconds
 
         Parameters
         ----------
@@ -1396,7 +1396,7 @@ class Sprite:
 
         The answer can be read with the answer block.
 
-        Scratch block: ask (What's your name?) and wait
+        Scratch block: ask [What's your name?] and wait
 
         Parameters
         ----------

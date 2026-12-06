@@ -544,7 +544,7 @@ class Scena():
     def nustatyk_foną_į_ir_palauk(self, backdrop):
         """Persijungia į kitą foną ir laukia, kol baigs darbą visi scenarijai, paleisti bloku "kai fonas perjungiamas".
 
-        Scratch blokas: fonas = (fonas1) \\(palauk, kol pasikeis\\)
+        Scratch blokas: fonas = (fonas1 v) \\(palauk, kol pasikeis\\)
 
         Parameters
         ----------
@@ -736,7 +736,7 @@ class Scena():
 
         Atsakymą galima perskaityti bloku atsakas.
 
-        Scratch blokas: paklausk (Koks tavo vardas?) ir lauk
+        Scratch blokas: paklausk [Koks tavo vardas?] ir lauk
 
         Parameters
         ----------

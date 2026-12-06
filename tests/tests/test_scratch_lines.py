@@ -211,7 +211,7 @@ def test_snapshots_use_the_bsd_commit(lang):
 
 def test_default_names_come_from_scratch():
     spec = scratch.load_spec()
-    assert scratch.render_line(spec, "sprite", "looks_switchcostumeto", "de") == "Scratch-Block: wechsle zu Kostüm (Kostüm2)"
+    assert scratch.render_line(spec, "sprite", "looks_switchcostumeto", "de") == "Scratch-Block: wechsle zu Kostüm (Kostüm2 v)"
     assert scratch.render_line(spec, "stage", "looks_switchbackdropto_backdrop", "de") == \
         "Scratch-Block: wechsle zu Bühnenbild (Hintergrund1 v)"
     assert scratch.render_line(spec, "sprite", "sound_play", "lt").endswith("(pokšt v)")

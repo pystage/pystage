@@ -520,7 +520,7 @@ class Figur():
     def sage(self, text):
         """Zeigt eine Sprechblase mit dem angegebenen Text neben der Figur.
 
-        Scratch-Block: sage (Hallo!)
+        Scratch-Block: sage [Hallo!]
 
         Parameters
         ----------
@@ -534,7 +534,7 @@ class Figur():
 
         Das Skript wartet, bis die Zeit vorbei ist.
 
-        Scratch-Block: sage (Hallo!) für (2) Sekunden
+        Scratch-Block: sage [Hallo!] für (2) Sekunden
 
         Parameters
         ----------
@@ -696,7 +696,7 @@ class Figur():
     def wechsle_zu_kostüm(self, costume):
         """Wechselt zu einem anderen Kostüm der Figur.
 
-        Scratch-Block: wechsle zu Kostüm (Kostüm2)
+        Scratch-Block: wechsle zu Kostüm (Kostüm2 v)
 
         Parameters
         ----------
@@ -708,7 +708,7 @@ class Figur():
     def denke(self, text):
         """Zeigt eine Denkblase mit dem angegebenen Text neben der Figur.
 
-        Scratch-Block: denke (Hmm...)
+        Scratch-Block: denke [Hmm...]
 
         Parameters
         ----------
@@ -722,7 +722,7 @@ class Figur():
 
         Das Skript wartet, bis die Zeit vorbei ist.
 
-        Scratch-Block: denke (Hmm...) für (2) Sekunden
+        Scratch-Block: denke [Hmm...] für (2) Sekunden
 
         Parameters
         ----------
@@ -1371,7 +1371,7 @@ class Figur():
 
         Die Antwort kann mit dem Block Antwort gelesen werden.
 
-        Scratch-Block: frage (Wie heißt du?) und warte
+        Scratch-Block: frage [Wie heißt du?] und warte
 
         Parameters
         ----------

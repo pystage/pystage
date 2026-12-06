@@ -544,7 +544,7 @@ class Bühne():
     def wechsle_zu_bühnenbild_und_warte(self, backdrop):
         """Wechselt zu einem anderen Bühnenbild und wartet, bis alle Skripte fertig sind, die mit "Wenn das Bühnenbild wechselt" gestartet wurden.
 
-        Scratch-Block: wechsle zu Bühnenbild (Hintergrund1) und warte
+        Scratch-Block: wechsle zu Bühnenbild (Hintergrund1 v) und warte
 
         Parameters
         ----------
@@ -736,7 +736,7 @@ class Bühne():
 
         Die Antwort kann mit dem Block Antwort gelesen werden.
 
-        Scratch-Block: frage (Wie heißt du?) und warte
+        Scratch-Block: frage [Wie heißt du?] und warte
 
         Parameters
         ----------
