@@ -1,0 +1,2720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="helptexts" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="type/None" resname="type/None" xml:space="preserve">
+        <source>None</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/Sprite" resname="type/Sprite" xml:space="preserve">
+        <source>Sprite</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/bool" resname="type/bool" xml:space="preserve">
+        <source>bool</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/float" resname="type/float" xml:space="preserve">
+        <source>float</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/function" resname="type/function" xml:space="preserve">
+        <source>function</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/int" resname="type/int" xml:space="preserve">
+        <source>int</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/int or str" resname="type/int or str" xml:space="preserve">
+        <source>int or str</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/list" resname="type/list" xml:space="preserve">
+        <source>list</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/number" resname="type/number" xml:space="preserve">
+        <source>number</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/number or str" resname="type/number or str" xml:space="preserve">
+        <source>number or str</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/object" resname="type/object" xml:space="preserve">
+        <source>object</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/str" resname="type/str" xml:space="preserve">
+        <source>str</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/str or int" resname="type/str or int" xml:space="preserve">
+        <source>str or int</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="type/str or tuple" resname="type/str or tuple" xml:space="preserve">
+        <source>str or tuple</source>
+        <note from="developer">A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
+      </trans-unit>
+      <trans-unit id="control_create_clone_of_myself/description" resname="control_create_clone_of_myself/description" xml:space="preserve">
+        <source>Creates a clone of this sprite. A clone is a copy that starts at the same position, with the same costume and variables.
+
+At most 300 clones can exist at the same time. Further clones are not created.</source>
+        <note from="developer">Method: create_clone_of_myself
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_create_clone_of_sprite/description" resname="control_create_clone_of_sprite/description" xml:space="preserve">
+        <source>Creates a clone of a sprite. A clone is a copy that starts at the same position, with the same costume and variables.
+
+At most 300 clones can exist at the same time. Further clones are not created.</source>
+        <note from="developer">Method: create_clone_of_sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_create_clone_of_sprite/param/sprite" resname="control_create_clone_of_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite to clone. Use "_myself_" to clone the sprite that runs this block.</source>
+        <note from="developer">Method: create_clone_of_sprite
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_delete_this_clone/description" resname="control_delete_this_clone/description" xml:space="preserve">
+        <source>Deletes the clone that runs this block. A sprite that is not a clone is not deleted.</source>
+        <note from="developer">Method: delete_this_clone
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_start_as_clone/description" resname="control_start_as_clone/description" xml:space="preserve">
+        <source>Runs the code each time a clone of this sprite is created.</source>
+        <note from="developer">Method: when_i_start_as_a_clone
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_start_as_clone/param/generator_function" resname="control_start_as_clone/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_i_start_as_a_clone
+Parameter: generator_function
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_start_as_clone/param/name" resname="control_start_as_clone/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_i_start_as_a_clone
+Parameter: name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_start_as_clone/param/no_refresh" resname="control_start_as_clone/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_i_start_as_a_clone
+Parameter: no_refresh
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="control_stop_all/description" resname="control_stop_all/description" xml:space="preserve">
+        <source>Stops all scripts of all sprites and the stage, removes all clones, and stops all sounds.</source>
+        <note from="developer">Method: stop_all
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sprite/control_stop_other/description" resname="sprite/control_stop_other/description" xml:space="preserve">
+        <source>Stops all other scripts of this sprite. The script that runs this block keeps running.</source>
+        <note from="developer">Method: stop_other_scripts_in_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="stage/control_stop_other/description" resname="stage/control_stop_other/description" xml:space="preserve">
+        <source>Stops all other scripts of the stage. The script that runs this block keeps running.</source>
+        <note from="developer">Method: stop_other_scripts_in_stage
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="control_stop_this/description" resname="control_stop_this/description" xml:space="preserve">
+        <source>Stops the script that runs this block. The other scripts keep running.</source>
+        <note from="developer">Method: stop_this_script
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_wait/description" resname="control_wait/description" xml:space="preserve">
+        <source>Waits the given number of seconds before the script continues. Other scripts keep running meanwhile.</source>
+        <note from="developer">Method: wait
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="control_wait/param/secs" resname="control_wait/param/secs" xml:space="preserve">
+        <source>The number of seconds to wait. Negative values are treated as 0.</source>
+        <note from="developer">Method: wait
+Parameter: secs
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_addtolist/description" resname="data_addtolist/description" xml:space="preserve">
+        <source>Adds an item to the end of a list.</source>
+        <note from="developer">Method: add_to_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_addtolist/param/name" resname="data_addtolist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: add_to_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_addtolist/param/item" resname="data_addtolist/param/item" xml:space="preserve">
+        <source>The item, a number or a text.</source>
+        <note from="developer">Method: add_to_list
+Parameter: item
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_changevariableby/description" resname="data_changevariableby/description" xml:space="preserve">
+        <source>Changes the value of a variable by the given number. The variable must contain a number.</source>
+        <note from="developer">Method: change_variable_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_changevariableby/param/name" resname="data_changevariableby/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: change_variable_by
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_changevariableby/param/value" resname="data_changevariableby/param/value" xml:space="preserve">
+        <source>The number to add. Negative values make the variable smaller.</source>
+        <note from="developer">Method: change_variable_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deletealloflist/description" resname="data_deletealloflist/description" xml:space="preserve">
+        <source>Deletes all items of a list.</source>
+        <note from="developer">Method: delete_all_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deletealloflist/param/name" resname="data_deletealloflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: delete_all_of_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deleteoflist/description" resname="data_deleteoflist/description" xml:space="preserve">
+        <source>Deletes one item of a list.</source>
+        <note from="developer">Method: delete_item_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deleteoflist/param/name" resname="data_deleteoflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: delete_item_of_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_deleteoflist/param/index" resname="data_deleteoflist/param/index" xml:space="preserve">
+        <source>The position, starting with 1. Also possible: "last" and "random". With "all", all items are deleted.</source>
+        <note from="developer">Method: delete_item_of_list
+Parameter: index
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidelist/description" resname="data_hidelist/description" xml:space="preserve">
+        <source>Hides the list from the stage.</source>
+        <note from="developer">Method: hide_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidelist/param/name" resname="data_hidelist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: hide_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidevariable/description" resname="data_hidevariable/description" xml:space="preserve">
+        <source>Hides the monitor of a variable on the stage.</source>
+        <note from="developer">Method: hide_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_hidevariable/param/name" resname="data_hidevariable/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: hide_variable
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_insertatlist/description" resname="data_insertatlist/description" xml:space="preserve">
+        <source>Inserts an item into a list at a position.</source>
+        <note from="developer">Method: insert_at_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_insertatlist/param/name" resname="data_insertatlist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: insert_at_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_insertatlist/param/item" resname="data_insertatlist/param/item" xml:space="preserve">
+        <source>The item, a number or a text.</source>
+        <note from="developer">Method: insert_at_list
+Parameter: item
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_insertatlist/param/index" resname="data_insertatlist/param/index" xml:space="preserve">
+        <source>The position, starting with 1. Also possible: "last" and "random".</source>
+        <note from="developer">Method: insert_at_list
+Parameter: index
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemnumoflist/description" resname="data_itemnumoflist/description" xml:space="preserve">
+        <source>Gives the position of an item in a list.</source>
+        <note from="developer">Method: item_number_in_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemnumoflist/param/name" resname="data_itemnumoflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: item_number_in_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemnumoflist/param/item" resname="data_itemnumoflist/param/item" xml:space="preserve">
+        <source>The item, a number or a text.</source>
+        <note from="developer">Method: item_number_in_list
+Parameter: item
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemnumoflist/returns" resname="data_itemnumoflist/returns" xml:space="preserve">
+        <source>The position of the first occurrence, 0 if the item is not in the list.</source>
+        <note from="developer">Method: item_number_in_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemoflist/description" resname="data_itemoflist/description" xml:space="preserve">
+        <source>Gives one item of a list.</source>
+        <note from="developer">Method: item_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemoflist/param/name" resname="data_itemoflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: item_of_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemoflist/param/index" resname="data_itemoflist/param/index" xml:space="preserve">
+        <source>The position, starting with 1. Also possible: "last" and "random".</source>
+        <note from="developer">Method: item_of_list
+Parameter: index
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_itemoflist/returns" resname="data_itemoflist/returns" xml:space="preserve">
+        <source>The item or an empty text, if there is no item at this position.</source>
+        <note from="developer">Method: item_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_lengthoflist/description" resname="data_lengthoflist/description" xml:space="preserve">
+        <source>Gives the number of items in a list.</source>
+        <note from="developer">Method: length_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_lengthoflist/param/name" resname="data_lengthoflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: length_of_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listcontainsitem/description" resname="data_listcontainsitem/description" xml:space="preserve">
+        <source>Tells whether a list contains an item.</source>
+        <note from="developer">Method: list_contains
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listcontainsitem/param/name" resname="data_listcontainsitem/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: list_contains
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listcontainsitem/param/item" resname="data_listcontainsitem/param/item" xml:space="preserve">
+        <source>The item, a number or a text.</source>
+        <note from="developer">Method: list_contains
+Parameter: item
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listvariable/description" resname="data_listvariable/description" xml:space="preserve">
+        <source>The list itself.
+
+This is the real Python list, you can use it like any other list.</source>
+        <note from="developer">Method: get_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_listvariable/param/name" resname="data_listvariable/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: get_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_replaceitemoflist/description" resname="data_replaceitemoflist/description" xml:space="preserve">
+        <source>Replaces an item of a list by another one.</source>
+        <note from="developer">Method: replace_item_of_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_replaceitemoflist/param/name" resname="data_replaceitemoflist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: replace_item_of_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_replaceitemoflist/param/index" resname="data_replaceitemoflist/param/index" xml:space="preserve">
+        <source>The position, starting with 1. Also possible: "last" and "random".</source>
+        <note from="developer">Method: replace_item_of_list
+Parameter: index
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_replaceitemoflist/param/item" resname="data_replaceitemoflist/param/item" xml:space="preserve">
+        <source>The item, a number or a text.</source>
+        <note from="developer">Method: replace_item_of_list
+Parameter: item
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_setvariableto/description" resname="data_setvariableto/description" xml:space="preserve">
+        <source>Sets a variable to a new value.</source>
+        <note from="developer">Method: set_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_setvariableto/param/name" resname="data_setvariableto/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: set_variable
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_setvariableto/param/value" resname="data_setvariableto/param/value" xml:space="preserve">
+        <source>The new value, a number or a text.</source>
+        <note from="developer">Method: set_variable
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showlist/description" resname="data_showlist/description" xml:space="preserve">
+        <source>Shows the list on the stage.</source>
+        <note from="developer">Method: show_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showlist/param/name" resname="data_showlist/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: show_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showvariable/description" resname="data_showvariable/description" xml:space="preserve">
+        <source>Shows the monitor of a variable on the stage, so that its value can be seen.</source>
+        <note from="developer">Method: show_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_showvariable/param/name" resname="data_showvariable/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: show_variable
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_variable/description" resname="data_variable/description" xml:space="preserve">
+        <source>Returns the value of a variable.</source>
+        <note from="developer">Method: get_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_variable/param/name" resname="data_variable/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: get_variable
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="data_variable/returns" resname="data_variable/returns" xml:space="preserve">
+        <source>The value of the variable.</source>
+        <note from="developer">Method: get_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcast/description" resname="event_broadcast/description" xml:space="preserve">
+        <source>Sends a message to all sprites and the stage. Every "when I receive" block with this message starts running. The script does not wait for them.</source>
+        <note from="developer">Method: broadcast
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcast/param/message" resname="event_broadcast/param/message" xml:space="preserve">
+        <source>The name of the message. Upper and lower case do not matter.</source>
+        <note from="developer">Method: broadcast
+Parameter: message
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcastandwait/description" resname="event_broadcastandwait/description" xml:space="preserve">
+        <source>Sends a message to all sprites and the stage and waits until all scripts that receive it are finished.</source>
+        <note from="developer">Method: broadcast_and_wait
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_broadcastandwait/param/message" resname="event_broadcastandwait/param/message" xml:space="preserve">
+        <source>The name of the message. Upper and lower case do not matter.</source>
+        <note from="developer">Method: broadcast_and_wait
+Parameter: message
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto/description" resname="event_whenbackdropswitchesto/description" xml:space="preserve">
+        <source>Runs the code when the stage switches to the given backdrop.</source>
+        <note from="developer">Method: when_backdrop_switches_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto/param/backdrop" resname="event_whenbackdropswitchesto/param/backdrop" xml:space="preserve">
+        <source>The name of the backdrop. Upper and lower case do not matter.</source>
+        <note from="developer">Method: when_backdrop_switches_to
+Parameter: backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto/param/generator_function" resname="event_whenbackdropswitchesto/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_backdrop_switches_to
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto/param/name" resname="event_whenbackdropswitchesto/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_backdrop_switches_to
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbackdropswitchesto/param/no_refresh" resname="event_whenbackdropswitchesto/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_backdrop_switches_to
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived/description" resname="event_whenbroadcastreceived/description" xml:space="preserve">
+        <source>Runs the code when the given message is broadcast.</source>
+        <note from="developer">Method: when_i_receive_message
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived/param/message" resname="event_whenbroadcastreceived/param/message" xml:space="preserve">
+        <source>The name of the message. Upper and lower case do not matter.</source>
+        <note from="developer">Method: when_i_receive_message
+Parameter: message
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived/param/generator_function" resname="event_whenbroadcastreceived/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_i_receive_message
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived/param/name" resname="event_whenbroadcastreceived/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_i_receive_message
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenbroadcastreceived/param/no_refresh" resname="event_whenbroadcastreceived/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_i_receive_message
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenflagclicked/description" resname="event_whenflagclicked/description" xml:space="preserve">
+        <source>Runs the code when the green flag is clicked, i.e. when the program starts.</source>
+        <note from="developer">Method: when_program_starts
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenflagclicked/param/generator_function" resname="event_whenflagclicked/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_program_starts
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenflagclicked/param/name" resname="event_whenflagclicked/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_program_starts
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenflagclicked/param/no_refresh" resname="event_whenflagclicked/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_program_starts
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness/description" resname="event_whengreaterthan_loudness/description" xml:space="preserve">
+        <source>Runs the code when the loudness of the microphone is greater than the given value.
+
+This is only a stub: the microphone is not supported, the loudness is always -1 and the code never runs.</source>
+        <note from="developer">Method: when_loudness_greater_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness/param/value" resname="event_whengreaterthan_loudness/param/value" xml:space="preserve">
+        <source>The loudness value that must be exceeded.</source>
+        <note from="developer">Method: when_loudness_greater_than
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness/param/generator_function" resname="event_whengreaterthan_loudness/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_loudness_greater_than
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness/param/name" resname="event_whengreaterthan_loudness/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_loudness_greater_than
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_loudness/param/no_refresh" resname="event_whengreaterthan_loudness/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_loudness_greater_than
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer/description" resname="event_whengreaterthan_timer/description" xml:space="preserve">
+        <source>Runs the code when the timer is greater than the given value.
+
+The code runs once each time the timer becomes greater than the value. It runs again after the timer has been reset.</source>
+        <note from="developer">Method: when_timer_greater_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer/param/value" resname="event_whengreaterthan_timer/param/value" xml:space="preserve">
+        <source>The number of seconds the timer must exceed.</source>
+        <note from="developer">Method: when_timer_greater_than
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer/param/generator_function" resname="event_whengreaterthan_timer/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_timer_greater_than
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer/param/name" resname="event_whengreaterthan_timer/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_timer_greater_than
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whengreaterthan_timer/param/no_refresh" resname="event_whengreaterthan_timer/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_timer_greater_than
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed/description" resname="event_whenkeypressed/description" xml:space="preserve">
+        <source>Runs the code when a key is pressed.</source>
+        <note from="developer">Method: when_key_pressed
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed/param/key" resname="event_whenkeypressed/param/key" xml:space="preserve">
+        <source>The key, e.g. "a", "1", "space", "left arrow", "right arrow", "up arrow", "down arrow" or "any" (any key). Upper and lower case do not matter.</source>
+        <note from="developer">Method: when_key_pressed
+Parameter: key
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed/param/generator_function" resname="event_whenkeypressed/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_key_pressed
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed/param/name" resname="event_whenkeypressed/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_key_pressed
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenkeypressed/param/no_refresh" resname="event_whenkeypressed/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_key_pressed
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenstageclicked/description" resname="event_whenstageclicked/description" xml:space="preserve">
+        <source>Runs the code each time the stage is clicked.</source>
+        <note from="developer">Method: when_stage_clicked
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenstageclicked/param/generator_function" resname="event_whenstageclicked/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_stage_clicked
+Parameter: generator_function
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenstageclicked/param/name" resname="event_whenstageclicked/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_stage_clicked
+Parameter: name
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenstageclicked/param/no_refresh" resname="event_whenstageclicked/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_stage_clicked
+Parameter: no_refresh
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenthisspriteclicked/description" resname="event_whenthisspriteclicked/description" xml:space="preserve">
+        <source>Runs the code when the sprite is clicked with the mouse.</source>
+        <note from="developer">Method: when_this_sprite_clicked
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenthisspriteclicked/param/generator_function" resname="event_whenthisspriteclicked/param/generator_function" xml:space="preserve">
+        <source>The function with the code to be executed.</source>
+        <note from="developer">Method: when_this_sprite_clicked
+Parameter: generator_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenthisspriteclicked/param/name" resname="event_whenthisspriteclicked/param/name" xml:space="preserve">
+        <source>A name to distinguish code blocks using the same function.</source>
+        <note from="developer">Method: when_this_sprite_clicked
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="event_whenthisspriteclicked/param/no_refresh" resname="event_whenthisspriteclicked/param/no_refresh" xml:space="preserve">
+        <source>If True, the code is executed in one go without screen refresh.</source>
+        <note from="developer">Method: when_this_sprite_clicked
+Parameter: no_refresh
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_name/description" resname="looks_backdropnumbername_name/description" xml:space="preserve">
+        <source>Returns the name of the current backdrop of the stage.</source>
+        <note from="developer">Method: backdrop_name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_name/returns" resname="looks_backdropnumbername_name/returns" xml:space="preserve">
+        <source>The name of the current backdrop, or an empty text if there is no backdrop.</source>
+        <note from="developer">Method: backdrop_name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_number/description" resname="looks_backdropnumbername_number/description" xml:space="preserve">
+        <source>Returns the number of the current backdrop of the stage (starting with 1).</source>
+        <note from="developer">Method: backdrop_number
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_backdropnumbername_number/returns" resname="looks_backdropnumbername_number/returns" xml:space="preserve">
+        <source>The number of the current backdrop.</source>
+        <note from="developer">Method: backdrop_number
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_brightness/description" resname="looks_changeeffectby_brightness/description" xml:space="preserve">
+        <source>Changes the brightness effect of the sprite by the given amount. Negative values make the costume darker.</source>
+        <note from="developer">Method: change_brightness_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_brightness/param/value" resname="looks_changeeffectby_brightness/param/value" xml:space="preserve">
+        <source>The change of the effect. The effect goes from -100 (black) to 100 (white).</source>
+        <note from="developer">Method: change_brightness_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_color/description" resname="looks_changeeffectby_color/description" xml:space="preserve">
+        <source>Changes the color effect of the sprite by the given amount. The color effect changes the colors of the costume.</source>
+        <note from="developer">Method: change_color_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_color/param/value" resname="looks_changeeffectby_color/param/value" xml:space="preserve">
+        <source>The change of the effect. The effect goes from 0 to 200 and starts again at 0 after 200.</source>
+        <note from="developer">Method: change_color_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_fisheye/description" resname="looks_changeeffectby_fisheye/description" xml:space="preserve">
+        <source>Changes the fisheye effect of the sprite by the given amount. The fisheye effect bends the costume like a fish-eye lens.</source>
+        <note from="developer">Method: change_fisheye_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_fisheye/param/value" resname="looks_changeeffectby_fisheye/param/value" xml:space="preserve">
+        <source>The change of the effect. 0 means no effect.</source>
+        <note from="developer">Method: change_fisheye_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_ghost/description" resname="looks_changeeffectby_ghost/description" xml:space="preserve">
+        <source>Changes the ghost effect of the sprite by the given amount. The higher the effect, the more transparent the sprite becomes.</source>
+        <note from="developer">Method: change_ghost_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_ghost/param/value" resname="looks_changeeffectby_ghost/param/value" xml:space="preserve">
+        <source>The change of the effect. 0 means visible, 100 means invisible.</source>
+        <note from="developer">Method: change_ghost_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_mosaic/description" resname="looks_changeeffectby_mosaic/description" xml:space="preserve">
+        <source>Changes the mosaic effect of the sprite by the given amount. The mosaic effect repeats the costume as small tiles.</source>
+        <note from="developer">Method: change_mosaic_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_mosaic/param/value" resname="looks_changeeffectby_mosaic/param/value" xml:space="preserve">
+        <source>The change of the effect. 0 means no effect.</source>
+        <note from="developer">Method: change_mosaic_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_pixelate/description" resname="looks_changeeffectby_pixelate/description" xml:space="preserve">
+        <source>Changes the pixelate effect of the sprite by the given amount. The pixelate effect makes the costume look blocky.</source>
+        <note from="developer">Method: change_pixelate_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_pixelate/param/value" resname="looks_changeeffectby_pixelate/param/value" xml:space="preserve">
+        <source>The change of the effect. 0 means no effect.</source>
+        <note from="developer">Method: change_pixelate_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_whirl/description" resname="looks_changeeffectby_whirl/description" xml:space="preserve">
+        <source>Changes the whirl effect of the sprite by the given amount. The whirl effect twists the costume.</source>
+        <note from="developer">Method: change_whirl_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changeeffectby_whirl/param/value" resname="looks_changeeffectby_whirl/param/value" xml:space="preserve">
+        <source>The change of the effect. 0 means no effect.</source>
+        <note from="developer">Method: change_whirl_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_changesizeby/description" resname="looks_changesizeby/description" xml:space="preserve">
+        <source>Changes the size of the sprite by the given percentage. Negative values make it smaller.</source>
+        <note from="developer">Method: change_size_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_changesizeby/param/percent" resname="looks_changesizeby/param/percent" xml:space="preserve">
+        <source>The change in percent. For example, 10 makes the sprite 10 percent bigger.</source>
+        <note from="developer">Method: change_size_by
+Parameter: percent
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_cleargraphiceffects/description" resname="looks_cleargraphiceffects/description" xml:space="preserve">
+        <source>Removes all graphic effects (color, fisheye, whirl, pixelate, mosaic, brightness and ghost) of the sprite.</source>
+        <note from="developer">Method: clear_graphic_effects
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_name/description" resname="looks_costumenumbername_name/description" xml:space="preserve">
+        <source>Returns the name of the current costume of the sprite.</source>
+        <note from="developer">Method: costume_name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_name/returns" resname="looks_costumenumbername_name/returns" xml:space="preserve">
+        <source>The name of the current costume, or an empty text if the sprite has no costume.</source>
+        <note from="developer">Method: costume_name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_number/description" resname="looks_costumenumbername_number/description" xml:space="preserve">
+        <source>Returns the number of the current costume of the sprite (starting with 1).</source>
+        <note from="developer">Method: costume_number
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_costumenumbername_number/returns" resname="looks_costumenumbername_number/returns" xml:space="preserve">
+        <source>The number of the current costume.</source>
+        <note from="developer">Method: costume_number
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_backward/description" resname="looks_goforwardbackwardlayers_backward/description" xml:space="preserve">
+        <source>Moves the sprite backward by the given number of layers, so that it is shown behind other sprites.</source>
+        <note from="developer">Method: go_backward
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_backward/param/value" resname="looks_goforwardbackwardlayers_backward/param/value" xml:space="preserve">
+        <source>The number of layers to move backward.</source>
+        <note from="developer">Method: go_backward
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_forward/description" resname="looks_goforwardbackwardlayers_forward/description" xml:space="preserve">
+        <source>Moves the sprite forward by the given number of layers, so that it is shown in front of other sprites.</source>
+        <note from="developer">Method: go_forward
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_goforwardbackwardlayers_forward/param/value" resname="looks_goforwardbackwardlayers_forward/param/value" xml:space="preserve">
+        <source>The number of layers to move forward.</source>
+        <note from="developer">Method: go_forward
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_gotofrontback_back/description" resname="looks_gotofrontback_back/description" xml:space="preserve">
+        <source>Moves the sprite behind all other sprites.</source>
+        <note from="developer">Method: go_to_back_layer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_gotofrontback_front/description" resname="looks_gotofrontback_front/description" xml:space="preserve">
+        <source>Moves the sprite in front of all other sprites.</source>
+        <note from="developer">Method: go_to_front_layer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_hide/description" resname="looks_hide/description" xml:space="preserve">
+        <source>Hides the sprite. It is not shown on the stage until it is shown again.</source>
+        <note from="developer">Method: hide
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_nextbackdrop/description" resname="looks_nextbackdrop/description" xml:space="preserve">
+        <source>Switches the stage to the next backdrop. After the last backdrop, the first one is used again.</source>
+        <note from="developer">Method: next_backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_nextcostume/description" resname="looks_nextcostume/description" xml:space="preserve">
+        <source>Switches the sprite to the next costume. After the last costume, the first one is used again.</source>
+        <note from="developer">Method: next_costume
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_say/description" resname="looks_say/description" xml:space="preserve">
+        <source>Shows a speech bubble with the given text next to the sprite.</source>
+        <note from="developer">Method: say
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_say/param/text" resname="looks_say/param/text" xml:space="preserve">
+        <source>The text to show in the bubble.</source>
+        <note from="developer">Method: say
+Parameter: text
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_sayforsecs/description" resname="looks_sayforsecs/description" xml:space="preserve">
+        <source>Shows a speech bubble with the given text next to the sprite for a number of seconds.
+
+The script waits until the time is over.</source>
+        <note from="developer">Method: say_for_seconds
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_sayforsecs/param/text" resname="looks_sayforsecs/param/text" xml:space="preserve">
+        <source>The text to show in the bubble.</source>
+        <note from="developer">Method: say_for_seconds
+Parameter: text
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_sayforsecs/param/secs" resname="looks_sayforsecs/param/secs" xml:space="preserve">
+        <source>The number of seconds the bubble is shown.</source>
+        <note from="developer">Method: say_for_seconds
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_brightness/description" resname="looks_seteffectto_brightness/description" xml:space="preserve">
+        <source>Sets the brightness effect of the sprite. Negative values make the costume darker.</source>
+        <note from="developer">Method: set_brightness_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_brightness/param/value" resname="looks_seteffectto_brightness/param/value" xml:space="preserve">
+        <source>The new value of the effect, from -100 (black) to 100 (white). 0 means no effect.</source>
+        <note from="developer">Method: set_brightness_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_color/description" resname="looks_seteffectto_color/description" xml:space="preserve">
+        <source>Sets the color effect of the sprite. The color effect changes the colors of the costume.</source>
+        <note from="developer">Method: set_color_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_color/param/value" resname="looks_seteffectto_color/param/value" xml:space="preserve">
+        <source>The new value of the effect, from 0 to 200. 0 means no effect.</source>
+        <note from="developer">Method: set_color_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_fisheye/description" resname="looks_seteffectto_fisheye/description" xml:space="preserve">
+        <source>Sets the fisheye effect of the sprite. The fisheye effect bends the costume like a fish-eye lens.</source>
+        <note from="developer">Method: set_fisheye_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_fisheye/param/value" resname="looks_seteffectto_fisheye/param/value" xml:space="preserve">
+        <source>The new value of the effect. 0 means no effect.</source>
+        <note from="developer">Method: set_fisheye_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_ghost/description" resname="looks_seteffectto_ghost/description" xml:space="preserve">
+        <source>Sets the ghost effect of the sprite. The higher the effect, the more transparent the sprite becomes.</source>
+        <note from="developer">Method: set_ghost_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_ghost/param/value" resname="looks_seteffectto_ghost/param/value" xml:space="preserve">
+        <source>The new value of the effect. 0 means visible, 100 means invisible.</source>
+        <note from="developer">Method: set_ghost_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_mosaic/description" resname="looks_seteffectto_mosaic/description" xml:space="preserve">
+        <source>Sets the mosaic effect of the sprite. The mosaic effect repeats the costume as small tiles.</source>
+        <note from="developer">Method: set_mosaic_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_mosaic/param/value" resname="looks_seteffectto_mosaic/param/value" xml:space="preserve">
+        <source>The new value of the effect. 0 means no effect.</source>
+        <note from="developer">Method: set_mosaic_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_pixelate/description" resname="looks_seteffectto_pixelate/description" xml:space="preserve">
+        <source>Sets the pixelate effect of the sprite. The pixelate effect makes the costume look blocky.</source>
+        <note from="developer">Method: set_pixelate_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_pixelate/param/value" resname="looks_seteffectto_pixelate/param/value" xml:space="preserve">
+        <source>The new value of the effect. 0 means no effect.</source>
+        <note from="developer">Method: set_pixelate_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_whirl/description" resname="looks_seteffectto_whirl/description" xml:space="preserve">
+        <source>Sets the whirl effect of the sprite. The whirl effect twists the costume.</source>
+        <note from="developer">Method: set_whirl_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_seteffectto_whirl/param/value" resname="looks_seteffectto_whirl/param/value" xml:space="preserve">
+        <source>The new value of the effect. 0 means no effect.</source>
+        <note from="developer">Method: set_whirl_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_setsizeto/description" resname="looks_setsizeto/description" xml:space="preserve">
+        <source>Sets the size of the sprite in percent. 100 is the normal size.</source>
+        <note from="developer">Method: set_size_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_setsizeto/param/percent" resname="looks_setsizeto/param/percent" xml:space="preserve">
+        <source>The new size in percent. 100 is the normal size, 50 is half size.</source>
+        <note from="developer">Method: set_size_to
+Parameter: percent
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_show/description" resname="looks_show/description" xml:space="preserve">
+        <source>Shows the sprite on the stage.</source>
+        <note from="developer">Method: show
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_size/description" resname="looks_size/description" xml:space="preserve">
+        <source>Returns the size of the sprite in percent. 100 is the normal size.</source>
+        <note from="developer">Method: size
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_size/returns" resname="looks_size/returns" xml:space="preserve">
+        <source>The size of the sprite in percent.</source>
+        <note from="developer">Method: size
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_backdrop/description" resname="looks_switchbackdropto_backdrop/description" xml:space="preserve">
+        <source>Switches the stage to another backdrop.</source>
+        <note from="developer">Method: switch_backdrop_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_backdrop/param/backdrop" resname="looks_switchbackdropto_backdrop/param/backdrop" xml:space="preserve">
+        <source>The name of the backdrop, its number (starting with 1), or one of "next backdrop", "previous backdrop" and "random backdrop".</source>
+        <note from="developer">Method: switch_backdrop_to
+Parameter: backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_next/description" resname="looks_switchbackdropto_next/description" xml:space="preserve">
+        <source>Switches the stage to the next backdrop. After the last backdrop, the first one is used again.</source>
+        <note from="developer">Method: switch_to_next_backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_previous/description" resname="looks_switchbackdropto_previous/description" xml:space="preserve">
+        <source>Switches the stage to the previous backdrop. Before the first backdrop, the last one is used.</source>
+        <note from="developer">Method: switch_to_previous_backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdropto_random/description" resname="looks_switchbackdropto_random/description" xml:space="preserve">
+        <source>Switches the stage to a random backdrop.</source>
+        <note from="developer">Method: switch_to_random_backdrop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdroptoandwait/description" resname="looks_switchbackdroptoandwait/description" xml:space="preserve">
+        <source>Switches the stage to another backdrop and waits until all scripts started by "when backdrop switches to" are finished.</source>
+        <note from="developer">Method: switch_backdrop_to_and_wait
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchbackdroptoandwait/param/backdrop" resname="looks_switchbackdroptoandwait/param/backdrop" xml:space="preserve">
+        <source>The name of the backdrop, its number (starting with 1), or one of "next backdrop", "previous backdrop" and "random backdrop".</source>
+        <note from="developer">Method: switch_backdrop_to_and_wait
+Parameter: backdrop
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchcostumeto/description" resname="looks_switchcostumeto/description" xml:space="preserve">
+        <source>Switches the sprite to another costume.</source>
+        <note from="developer">Method: switch_costume_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_switchcostumeto/param/costume" resname="looks_switchcostumeto/param/costume" xml:space="preserve">
+        <source>The name of the costume, or its number (starting with 1).</source>
+        <note from="developer">Method: switch_costume_to
+Parameter: costume
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_think/description" resname="looks_think/description" xml:space="preserve">
+        <source>Shows a thought bubble with the given text next to the sprite.</source>
+        <note from="developer">Method: think
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_think/param/text" resname="looks_think/param/text" xml:space="preserve">
+        <source>The text to show in the bubble.</source>
+        <note from="developer">Method: think
+Parameter: text
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_thinkforsecs/description" resname="looks_thinkforsecs/description" xml:space="preserve">
+        <source>Shows a thought bubble with the given text next to the sprite for a number of seconds.
+
+The script waits until the time is over.</source>
+        <note from="developer">Method: think_for_seconds
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_thinkforsecs/param/text" resname="looks_thinkforsecs/param/text" xml:space="preserve">
+        <source>The text to show in the bubble.</source>
+        <note from="developer">Method: think_for_seconds
+Parameter: text
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="looks_thinkforsecs/param/secs" resname="looks_thinkforsecs/param/secs" xml:space="preserve">
+        <source>The number of seconds the bubble is shown.</source>
+        <note from="developer">Method: think_for_seconds
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changexby/description" resname="motion_changexby/description" xml:space="preserve">
+        <source>Moves the sprite horizontally by the given amount. Positive values move it to the right.</source>
+        <note from="developer">Method: change_x_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changexby/param/value" resname="motion_changexby/param/value" xml:space="preserve">
+        <source>The number of steps to move horizontally.</source>
+        <note from="developer">Method: change_x_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changeyby/description" resname="motion_changeyby/description" xml:space="preserve">
+        <source>Moves the sprite vertically by the given amount. Positive values move it up.</source>
+        <note from="developer">Method: change_y_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_changeyby/param/value" resname="motion_changeyby/param/value" xml:space="preserve">
+        <source>The number of steps to move vertically.</source>
+        <note from="developer">Method: change_y_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_direction/description" resname="motion_direction/description" xml:space="preserve">
+        <source>Returns the direction the sprite is pointing in degrees. 90 is right, 0 is up, 180 is down and -90 is left.</source>
+        <note from="developer">Method: direction
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_direction/returns" resname="motion_direction/returns" xml:space="preserve">
+        <source>The direction of the sprite, between -180 and 180.</source>
+        <note from="developer">Method: direction
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glidesecstoxy/description" resname="motion_glidesecstoxy/description" xml:space="preserve">
+        <source>Glides the sprite to the given x and y position within the given number of seconds.
+
+The script waits until the glide is finished.</source>
+        <note from="developer">Method: glide_to_x_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glidesecstoxy/param/secs" resname="motion_glidesecstoxy/param/secs" xml:space="preserve">
+        <source>The duration of the glide in seconds. 0 moves the sprite at once.</source>
+        <note from="developer">Method: glide_to_x_y
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glidesecstoxy/param/x" resname="motion_glidesecstoxy/param/x" xml:space="preserve">
+        <source>The horizontal position to glide to.</source>
+        <note from="developer">Method: glide_to_x_y
+Parameter: x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glidesecstoxy/param/y" resname="motion_glidesecstoxy/param/y" xml:space="preserve">
+        <source>The vertical position to glide to.</source>
+        <note from="developer">Method: glide_to_x_y
+Parameter: y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_pointer/description" resname="motion_glideto_pointer/description" xml:space="preserve">
+        <source>Glides the sprite to the position of the mouse pointer within the given number of seconds.
+
+The script waits until the glide is finished.</source>
+        <note from="developer">Method: glide_to_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_pointer/param/secs" resname="motion_glideto_pointer/param/secs" xml:space="preserve">
+        <source>The duration of the glide in seconds. 0 moves the sprite at once.</source>
+        <note from="developer">Method: glide_to_mouse_pointer
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_random/description" resname="motion_glideto_random/description" xml:space="preserve">
+        <source>Glides the sprite to a random position within the given number of seconds.
+
+The script waits until the glide is finished.</source>
+        <note from="developer">Method: glide_to_random_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_random/param/secs" resname="motion_glideto_random/param/secs" xml:space="preserve">
+        <source>The duration of the glide in seconds. 0 moves the sprite at once.</source>
+        <note from="developer">Method: glide_to_random_position
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_sprite/description" resname="motion_glideto_sprite/description" xml:space="preserve">
+        <source>Glides the sprite to the position of another sprite within the given number of seconds.
+
+The script waits until the glide is finished.</source>
+        <note from="developer">Method: glide_to_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_sprite/param/secs" resname="motion_glideto_sprite/param/secs" xml:space="preserve">
+        <source>The duration of the glide in seconds. 0 moves the sprite at once.</source>
+        <note from="developer">Method: glide_to_sprite
+Parameter: secs
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_glideto_sprite/param/sprite" resname="motion_glideto_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite to glide to. Use "_mouse_" for the mouse pointer
+or "_random_" for a random position.</source>
+        <note from="developer">Method: glide_to_sprite
+Parameter: sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_pointer/description" resname="motion_goto_pointer/description" xml:space="preserve">
+        <source>Moves the sprite to the position of the mouse pointer.</source>
+        <note from="developer">Method: go_to_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_random/description" resname="motion_goto_random/description" xml:space="preserve">
+        <source>Moves the sprite to a random position on the stage.</source>
+        <note from="developer">Method: go_to_random_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_sprite/description" resname="motion_goto_sprite/description" xml:space="preserve">
+        <source>Moves the sprite to the position of another sprite.</source>
+        <note from="developer">Method: go_to_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_goto_sprite/param/sprite" resname="motion_goto_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite to go to. Use "_mouse_" for the mouse pointer
+or "_random_" for a random position.</source>
+        <note from="developer">Method: go_to_sprite
+Parameter: sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_gotoxy/description" resname="motion_gotoxy/description" xml:space="preserve">
+        <source>Moves the sprite to the given x and y position. The center of the stage is x = 0, y = 0.</source>
+        <note from="developer">Method: go_to_x_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_gotoxy/param/x" resname="motion_gotoxy/param/x" xml:space="preserve">
+        <source>The horizontal position. On the default stage of 480 by 360 pixels, x goes from -240 (left) to 240 (right).</source>
+        <note from="developer">Method: go_to_x_y
+Parameter: x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_gotoxy/param/y" resname="motion_gotoxy/param/y" xml:space="preserve">
+        <source>The vertical position. On the default stage, y goes from -180 (bottom) to 180 (top).</source>
+        <note from="developer">Method: go_to_x_y
+Parameter: y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_ifonedgebounce/description" resname="motion_ifonedgebounce/description" xml:space="preserve">
+        <source>If the sprite touches the edge of the stage, it bounces back and stays on the stage.</source>
+        <note from="developer">Method: if_on_edge_bounce
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_movesteps/description" resname="motion_movesteps/description" xml:space="preserve">
+        <source>Moves the sprite forward by the given number of steps, in the direction it is pointing.</source>
+        <note from="developer">Method: move
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_movesteps/param/steps" resname="motion_movesteps/param/steps" xml:space="preserve">
+        <source>How many steps to move. Negative values move the sprite backwards.</source>
+        <note from="developer">Method: move
+Parameter: steps
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointindirection/description" resname="motion_pointindirection/description" xml:space="preserve">
+        <source>Turns the sprite to face the given direction.</source>
+        <note from="developer">Method: point_in_direction
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointindirection/param/direction" resname="motion_pointindirection/param/direction" xml:space="preserve">
+        <source>The direction in degrees. 0 is up, 90 is right, 180 is down and -90 is left.</source>
+        <note from="developer">Method: point_in_direction
+Parameter: direction
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_pointer/description" resname="motion_pointtowards_pointer/description" xml:space="preserve">
+        <source>Turns the sprite to face the mouse pointer.</source>
+        <note from="developer">Method: point_towards_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_random/description" resname="motion_pointtowards_random/description" xml:space="preserve">
+        <source>Turns the sprite towards a random direction.</source>
+        <note from="developer">Method: point_towards_random_direction
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_sprite/description" resname="motion_pointtowards_sprite/description" xml:space="preserve">
+        <source>Turns the sprite to face another sprite.</source>
+        <note from="developer">Method: point_towards_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_pointtowards_sprite/param/sprite" resname="motion_pointtowards_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite to face. Use "_mouse_" for the mouse pointer
+or "_random_" for a random direction.</source>
+        <note from="developer">Method: point_towards_sprite
+Parameter: sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_allaround/description" resname="motion_setrotationstyle_allaround/description" xml:space="preserve">
+        <source>Sets the rotation style to "all around": the costume turns with the direction of the sprite.</source>
+        <note from="developer">Method: set_rotation_style_around
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_dontrotate/description" resname="motion_setrotationstyle_dontrotate/description" xml:space="preserve">
+        <source>Sets the rotation style to "don't rotate": the costume always looks the same, whatever direction the sprite points in.</source>
+        <note from="developer">Method: set_rotation_style_none
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setrotationstyle_leftright/description" resname="motion_setrotationstyle_leftright/description" xml:space="preserve">
+        <source>Sets the rotation style to left-right: the costume only turns to face left or right and is never upside down.</source>
+        <note from="developer">Method: set_rotation_style_left_right
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setx/description" resname="motion_setx/description" xml:space="preserve">
+        <source>Sets the horizontal position of the sprite. The center of the stage is x = 0.</source>
+        <note from="developer">Method: set_x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_setx/param/value" resname="motion_setx/param/value" xml:space="preserve">
+        <source>The new x position.</source>
+        <note from="developer">Method: set_x
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_sety/description" resname="motion_sety/description" xml:space="preserve">
+        <source>Sets the vertical position of the sprite. The center of the stage is y = 0.</source>
+        <note from="developer">Method: set_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_sety/param/value" resname="motion_sety/param/value" xml:space="preserve">
+        <source>The new y position.</source>
+        <note from="developer">Method: set_y
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnleft/description" resname="motion_turnleft/description" xml:space="preserve">
+        <source>Turns the sprite to the left (counter-clockwise) by the given number of degrees.</source>
+        <note from="developer">Method: turn_left
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnleft/param/deg" resname="motion_turnleft/param/deg" xml:space="preserve">
+        <source>The number of degrees to turn. 90 is a quarter turn.</source>
+        <note from="developer">Method: turn_left
+Parameter: deg
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnright/description" resname="motion_turnright/description" xml:space="preserve">
+        <source>Turns the sprite to the right (clockwise) by the given number of degrees.</source>
+        <note from="developer">Method: turn_right
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_turnright/param/deg" resname="motion_turnright/param/deg" xml:space="preserve">
+        <source>The number of degrees to turn. 90 is a quarter turn.</source>
+        <note from="developer">Method: turn_right
+Parameter: deg
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_xposition/description" resname="motion_xposition/description" xml:space="preserve">
+        <source>Returns the horizontal position of the sprite. The center of the stage is 0.</source>
+        <note from="developer">Method: x_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_xposition/returns" resname="motion_xposition/returns" xml:space="preserve">
+        <source>The x position of the sprite.</source>
+        <note from="developer">Method: x_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_yposition/description" resname="motion_yposition/description" xml:space="preserve">
+        <source>Returns the vertical position of the sprite. The center of the stage is 0.</source>
+        <note from="developer">Method: y_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="motion_yposition/returns" resname="motion_yposition/returns" xml:space="preserve">
+        <source>The y position of the sprite.</source>
+        <note from="developer">Method: y_position
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="operator_contains/description" resname="operator_contains/description" xml:space="preserve">
+        <source>Tells whether a text contains another text.</source>
+        <note from="developer">Method: contains
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_contains/details" resname="operator_contains/details" xml:space="preserve">
+        <source>Upper and lower case is ignored.</source>
+        <note from="developer">Method: contains
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_contains/param/string1" resname="operator_contains/param/string1" xml:space="preserve">
+        <source>The text to search in.</source>
+        <note from="developer">Method: contains
+Parameter: string1
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_contains/param/string2" resname="operator_contains/param/string2" xml:space="preserve">
+        <source>The text to search for.</source>
+        <note from="developer">Method: contains
+Parameter: string2
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_divide/description" resname="operator_divide/description" xml:space="preserve">
+        <source>Divides a by b.</source>
+        <note from="developer">Method: divide
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_divide/details" resname="operator_divide/details" xml:space="preserve">
+        <source>Like in Scratch, dividing by 0 gives Infinity, -Infinity or NaN
+instead of an error.</source>
+        <note from="developer">Method: divide
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_equals/description" resname="operator_equals/description" xml:space="preserve">
+        <source>Checks whether two values are equal. Numbers are compared as numbers, texts without regard to upper and lower case.</source>
+        <note from="developer">Method: equals
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_equals/param/operand1" resname="operator_equals/param/operand1" xml:space="preserve">
+        <source>The first value.</source>
+        <note from="developer">Method: equals
+Parameter: operand1
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_equals/param/operand2" resname="operator_equals/param/operand2" xml:space="preserve">
+        <source>The second value.</source>
+        <note from="developer">Method: equals
+Parameter: operand2
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_equals/returns" resname="operator_equals/returns" xml:space="preserve">
+        <source>True if the values are equal, otherwise False.</source>
+        <note from="developer">Method: equals
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_gt/description" resname="operator_gt/description" xml:space="preserve">
+        <source>Checks whether the first value is greater than the second. Numbers are compared as numbers, texts alphabetically without regard to upper and lower case.</source>
+        <note from="developer">Method: greater_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_gt/param/operand1" resname="operator_gt/param/operand1" xml:space="preserve">
+        <source>The first value.</source>
+        <note from="developer">Method: greater_than
+Parameter: operand1
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_gt/param/operand2" resname="operator_gt/param/operand2" xml:space="preserve">
+        <source>The second value.</source>
+        <note from="developer">Method: greater_than
+Parameter: operand2
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_gt/returns" resname="operator_gt/returns" xml:space="preserve">
+        <source>True if operand1 is greater than operand2, otherwise False.</source>
+        <note from="developer">Method: greater_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_join/description" resname="operator_join/description" xml:space="preserve">
+        <source>Joins two texts into one.</source>
+        <note from="developer">Method: join
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_join/param/string1" resname="operator_join/param/string1" xml:space="preserve">
+        <source>The first text or number.</source>
+        <note from="developer">Method: join
+Parameter: string1
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_join/param/string2" resname="operator_join/param/string2" xml:space="preserve">
+        <source>The second text or number.</source>
+        <note from="developer">Method: join
+Parameter: string2
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_length/description" resname="operator_length/description" xml:space="preserve">
+        <source>Gives the number of letters of a text.</source>
+        <note from="developer">Method: length_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_length/param/string" resname="operator_length/param/string" xml:space="preserve">
+        <source>The text.</source>
+        <note from="developer">Method: length_of
+Parameter: string
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_letter_of/description" resname="operator_letter_of/description" xml:space="preserve">
+        <source>Gives one letter of a text.</source>
+        <note from="developer">Method: letter_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_letter_of/param/letter" resname="operator_letter_of/param/letter" xml:space="preserve">
+        <source>The position of the letter, starting with 1.</source>
+        <note from="developer">Method: letter_of
+Parameter: letter
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_letter_of/param/string" resname="operator_letter_of/param/string" xml:space="preserve">
+        <source>The text.</source>
+        <note from="developer">Method: letter_of
+Parameter: string
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_letter_of/returns" resname="operator_letter_of/returns" xml:space="preserve">
+        <source>The letter or an empty text, if there is no letter at this position.</source>
+        <note from="developer">Method: letter_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_lt/description" resname="operator_lt/description" xml:space="preserve">
+        <source>Checks whether the first value is less than the second. Numbers are compared as numbers, texts alphabetically without regard to upper and lower case.</source>
+        <note from="developer">Method: less_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_lt/param/operand1" resname="operator_lt/param/operand1" xml:space="preserve">
+        <source>The first value.</source>
+        <note from="developer">Method: less_than
+Parameter: operand1
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_lt/param/operand2" resname="operator_lt/param/operand2" xml:space="preserve">
+        <source>The second value.</source>
+        <note from="developer">Method: less_than
+Parameter: operand2
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_lt/returns" resname="operator_lt/returns" xml:space="preserve">
+        <source>True if operand1 is less than operand2, otherwise False.</source>
+        <note from="developer">Method: less_than
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mathop/description" resname="operator_mathop/description" xml:space="preserve">
+        <source>Calculates a mathematical function of a number.</source>
+        <note from="developer">Method: math_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mathop/param/operator" resname="operator_mathop/param/operator" xml:space="preserve">
+        <source>The function: "abs", "floor", "ceiling", "sqrt", "sin", "cos", "tan", "asin", "acos", "atan", "ln", "log", "e ^" or "10 ^". The sine, cosine and tangent use degrees.</source>
+        <note from="developer">Method: math_function
+Parameter: operator
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mathop/param/number" resname="operator_mathop/param/number" xml:space="preserve">
+        <source>The number to calculate the function of.</source>
+        <note from="developer">Method: math_function
+Parameter: number
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mathop/returns" resname="operator_mathop/returns" xml:space="preserve">
+        <source>The result. It is "Infinity", "-Infinity" or "NaN" if the result is not a number.</source>
+        <note from="developer">Method: math_function
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mod/description" resname="operator_mod/description" xml:space="preserve">
+        <source>Gives the remainder of dividing a by b.</source>
+        <note from="developer">Method: modulo
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_mod/details" resname="operator_mod/details" xml:space="preserve">
+        <source>The remainder of a division, with the sign of the divisor like in
+Scratch. The modulo of 0 is NaN.</source>
+        <note from="developer">Method: modulo
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_random/description" resname="operator_random/description" xml:space="preserve">
+        <source>Returns a random number between two numbers, both ends included. If both numbers are whole numbers, the result is a whole number too.</source>
+        <note from="developer">Method: pick_random
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_random/param/start" resname="operator_random/param/start" xml:space="preserve">
+        <source>The lowest possible number.</source>
+        <note from="developer">Method: pick_random
+Parameter: start
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_random/param/end" resname="operator_random/param/end" xml:space="preserve">
+        <source>The highest possible number. If it is lower than start, the two are swapped.</source>
+        <note from="developer">Method: pick_random
+Parameter: end
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_random/returns" resname="operator_random/returns" xml:space="preserve">
+        <source>A random number between start and end.</source>
+        <note from="developer">Method: pick_random
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_round/description" resname="operator_round/description" xml:space="preserve">
+        <source>Rounds a number to the nearest whole number.</source>
+        <note from="developer">Method: round
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="operator_round/details" resname="operator_round/details" xml:space="preserve">
+        <source>Like in Scratch, .5 is always rounded up.</source>
+        <note from="developer">Method: round
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_brightness/description" resname="pen_changePenColorParamBy_brightness/description" xml:space="preserve">
+        <source>Changes the brightness of the pen color by the given amount. 0 is black and 100 is the brightest color.</source>
+        <note from="developer">Method: change_pen_brightness_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_brightness/param/value" resname="pen_changePenColorParamBy_brightness/param/value" xml:space="preserve">
+        <source>The change of the brightness, from 0 to 100.</source>
+        <note from="developer">Method: change_pen_brightness_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_color/description" resname="pen_changePenColorParamBy_color/description" xml:space="preserve">
+        <source>Changes the color (hue) of the pen by the given amount. The color goes from 0 to 100 and starts again at 0 after 100.</source>
+        <note from="developer">Method: change_pen_hue_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_color/param/value" resname="pen_changePenColorParamBy_color/param/value" xml:space="preserve">
+        <source>The change of the pen color.</source>
+        <note from="developer">Method: change_pen_hue_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_saturation/description" resname="pen_changePenColorParamBy_saturation/description" xml:space="preserve">
+        <source>Changes the saturation of the pen color by the given amount. Higher saturation makes the color more colorful.</source>
+        <note from="developer">Method: change_pen_saturation_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_saturation/param/value" resname="pen_changePenColorParamBy_saturation/param/value" xml:space="preserve">
+        <source>The change of the saturation, from 0 to 100.</source>
+        <note from="developer">Method: change_pen_saturation_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_transparency/description" resname="pen_changePenColorParamBy_transparency/description" xml:space="preserve">
+        <source>Changes the transparency of the pen color by the given amount. 0 is not transparent, higher values make the lines more see-through.</source>
+        <note from="developer">Method: change_pen_transparency_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenColorParamBy_transparency/param/value" resname="pen_changePenColorParamBy_transparency/param/value" xml:space="preserve">
+        <source>The change of the transparency, from 0 to 100.</source>
+        <note from="developer">Method: change_pen_transparency_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenSizeBy/description" resname="pen_changePenSizeBy/description" xml:space="preserve">
+        <source>Changes the thickness of the pen by the given amount. The pen is at least 1 thick.</source>
+        <note from="developer">Method: change_pen_size_by
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_changePenSizeBy/param/value" resname="pen_changePenSizeBy/param/value" xml:space="preserve">
+        <source>The change of the pen thickness. Negative values make the pen thinner.</source>
+        <note from="developer">Method: change_pen_size_by
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sprite/pen_clear/description" resname="sprite/pen_clear/description" xml:space="preserve">
+        <source>Erases everything that the pens of all sprites have drawn on the stage.</source>
+        <note from="developer">Method: erase_all
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="stage/pen_clear/description" resname="stage/pen_clear/description" xml:space="preserve">
+        <source>erase all
+
+Clears everything that was drawn with the pen.</source>
+        <note from="developer">Method: erase_all
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pen_penDown/description" resname="pen_penDown/description" xml:space="preserve">
+        <source>Puts the pen down. From now on, the sprite draws a line on the stage while it moves.</source>
+        <note from="developer">Method: pen_down
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_penUp/description" resname="pen_penUp/description" xml:space="preserve">
+        <source>Lifts the pen up. The sprite no longer draws while it moves.</source>
+        <note from="developer">Method: pen_up
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_brightness/description" resname="pen_setPenColorParamTo_brightness/description" xml:space="preserve">
+        <source>Sets the brightness of the pen color. 0 is black and 100 is the brightest color.</source>
+        <note from="developer">Method: set_pen_brightness_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_brightness/param/value" resname="pen_setPenColorParamTo_brightness/param/value" xml:space="preserve">
+        <source>The new brightness, from 0 to 100.</source>
+        <note from="developer">Method: set_pen_brightness_to
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_color/description" resname="pen_setPenColorParamTo_color/description" xml:space="preserve">
+        <source>Sets the color (hue) of the pen. The color goes from 0 to 100 and starts again at 0 after 100.</source>
+        <note from="developer">Method: set_pen_hue_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_color/param/value" resname="pen_setPenColorParamTo_color/param/value" xml:space="preserve">
+        <source>The new pen color, from 0 to 100.</source>
+        <note from="developer">Method: set_pen_hue_to
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_saturation/description" resname="pen_setPenColorParamTo_saturation/description" xml:space="preserve">
+        <source>Sets the saturation of the pen color. Higher saturation makes the color more colorful.</source>
+        <note from="developer">Method: set_pen_saturation_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_saturation/param/value" resname="pen_setPenColorParamTo_saturation/param/value" xml:space="preserve">
+        <source>The new saturation, from 0 to 100.</source>
+        <note from="developer">Method: set_pen_saturation_to
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_transparency/description" resname="pen_setPenColorParamTo_transparency/description" xml:space="preserve">
+        <source>Sets the transparency of the pen color. 0 is not transparent, higher values make the lines more see-through.</source>
+        <note from="developer">Method: set_pen_transparency_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorParamTo_transparency/param/value" resname="pen_setPenColorParamTo_transparency/param/value" xml:space="preserve">
+        <source>The new transparency, from 0 to 100.</source>
+        <note from="developer">Method: set_pen_transparency_to
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorToColor/description" resname="pen_setPenColorToColor/description" xml:space="preserve">
+        <source>Sets the color of the pen.</source>
+        <note from="developer">Method: set_pen_color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenColorToColor/param/color" resname="pen_setPenColorToColor/param/color" xml:space="preserve">
+        <source>The color, e.g. "#ff0000" for red, or a tuple of red, green and blue values from 0 to 255.</source>
+        <note from="developer">Method: set_pen_color
+Parameter: color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenSizeTo/description" resname="pen_setPenSizeTo/description" xml:space="preserve">
+        <source>Sets the thickness of the pen. The pen is at least 1 thick.</source>
+        <note from="developer">Method: set_pen_size_to
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_setPenSizeTo/param/value" resname="pen_setPenSizeTo/param/value" xml:space="preserve">
+        <source>The new pen thickness.</source>
+        <note from="developer">Method: set_pen_size_to
+Parameter: value
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pen_stamp/description" resname="pen_stamp/description" xml:space="preserve">
+        <source>Stamps a copy of the sprite's costume onto the stage. The copy stays there, even when the sprite moves.</source>
+        <note from="developer">Method: stamp
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop/description" resname="pystage_addbackdrop/description" xml:space="preserve">
+        <source>Adds a backdrop (an image) to the stage. The backdrop is added at the end of the backdrop list.</source>
+        <note from="developer">Method: add_backdrop
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop/param/name" resname="pystage_addbackdrop/param/name" xml:space="preserve">
+        <source>The name of the image file, e.g. "forest.png". The file must be in the project folder.</source>
+        <note from="developer">Method: add_backdrop
+Parameter: name
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop/param/center_x" resname="pystage_addbackdrop/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: add_backdrop
+Parameter: center_x
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop/param/center_y" resname="pystage_addbackdrop/param/center_y" xml:space="preserve">
+        <source>The vertical position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: add_backdrop
+Parameter: center_y
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addbackdrop/param/factor" resname="pystage_addbackdrop/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size.</source>
+        <note from="developer">Method: add_backdrop
+Parameter: factor
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume/description" resname="pystage_addcostume/description" xml:space="preserve">
+        <source>Adds a costume (an image) to the sprite. The costume is added at the end of the costume list.</source>
+        <note from="developer">Method: add_costume
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume/param/name" resname="pystage_addcostume/param/name" xml:space="preserve">
+        <source>The name of the image file, e.g. "cat.png". The file must be in the project folder.</source>
+        <note from="developer">Method: add_costume
+Parameter: name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume/param/center_x" resname="pystage_addcostume/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: add_costume
+Parameter: center_x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume/param/center_y" resname="pystage_addcostume/param/center_y" xml:space="preserve">
+        <source>The vertical position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: add_costume
+Parameter: center_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addcostume/param/factor" resname="pystage_addcostume/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size, 2 shows it at double size.</source>
+        <note from="developer">Method: add_costume
+Parameter: factor
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addsound/description" resname="pystage_addsound/description" xml:space="preserve">
+        <source>Loads a sound file, so that the sprite or stage can play it.
+
+Sounds are also loaded automatically when they are played for the first time.</source>
+        <note from="developer">Method: add_sound
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_addsound/param/name" resname="pystage_addsound/param/name" xml:space="preserve">
+        <source>The name of the sound file, e.g. "pop.wav". The file must be in the project folder.</source>
+        <note from="developer">Method: add_sound
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_createsprite/description" resname="pystage_createsprite/description" xml:space="preserve">
+        <source>Adds a new sprite to the stage and returns it. The sprite is shown with the given costume.
+
+The name of the sprite is "Sprite" for the default costume, otherwise the name of the costume.</source>
+        <note from="developer">Method: add_a_sprite
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_createsprite/param/costume" resname="pystage_createsprite/param/costume" xml:space="preserve">
+        <source>The name of the image file for the sprite's costume, e.g. "cat.png". "default" is the standard costume of pystage.</source>
+        <note from="developer">Method: add_a_sprite
+Parameter: costume
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_createsprite/returns" resname="pystage_createsprite/returns" xml:space="preserve">
+        <source>The new sprite.</source>
+        <note from="developer">Method: add_a_sprite
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_hidemonitor/description" resname="pystage_hidemonitor/description" xml:space="preserve">
+        <source>Hides the monitor of a value.</source>
+        <note from="developer">Method: hide_monitor
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_hidemonitor/param/reporter" resname="pystage_hidemonitor/param/reporter" xml:space="preserve">
+        <source>The value, e.g. "x position", "size", "timer" or "year". The same values as for show_monitor are allowed.</source>
+        <note from="developer">Method: hide_monitor
+Parameter: reporter
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/description" resname="pystage_insertbackdrop/description" xml:space="preserve">
+        <source>Inserts a backdrop (an image) into the stage's backdrop list at the given position.</source>
+        <note from="developer">Method: insert_backdrop
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/param/index" resname="pystage_insertbackdrop/param/index" xml:space="preserve">
+        <source>The position where the backdrop is inserted, starting with 1.</source>
+        <note from="developer">Method: insert_backdrop
+Parameter: index
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/param/name" resname="pystage_insertbackdrop/param/name" xml:space="preserve">
+        <source>The name of the image file, e.g. "forest.png".</source>
+        <note from="developer">Method: insert_backdrop
+Parameter: name
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/param/center_x" resname="pystage_insertbackdrop/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: insert_backdrop
+Parameter: center_x
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/param/center_y" resname="pystage_insertbackdrop/param/center_y" xml:space="preserve">
+        <source>The vertical position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: insert_backdrop
+Parameter: center_y
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertbackdrop/param/factor" resname="pystage_insertbackdrop/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size.</source>
+        <note from="developer">Method: insert_backdrop
+Parameter: factor
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/description" resname="pystage_insertcostume/description" xml:space="preserve">
+        <source>Inserts a costume (an image) into the sprite's costume list at the given position.</source>
+        <note from="developer">Method: insert_costume
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/param/index" resname="pystage_insertcostume/param/index" xml:space="preserve">
+        <source>The position where the costume is inserted, starting with 1.</source>
+        <note from="developer">Method: insert_costume
+Parameter: index
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/param/name" resname="pystage_insertcostume/param/name" xml:space="preserve">
+        <source>The name of the image file, e.g. "cat.png".</source>
+        <note from="developer">Method: insert_costume
+Parameter: name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/param/center_x" resname="pystage_insertcostume/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: insert_costume
+Parameter: center_x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/param/center_y" resname="pystage_insertcostume/param/center_y" xml:space="preserve">
+        <source>The vertical position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: insert_costume
+Parameter: center_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_insertcostume/param/factor" resname="pystage_insertcostume/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size.</source>
+        <note from="developer">Method: insert_costume
+Parameter: factor
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makelistvariable/description" resname="pystage_makelistvariable/description" xml:space="preserve">
+        <source>Create a list.</source>
+        <note from="developer">Method: create_list
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makelistvariable/param/name" resname="pystage_makelistvariable/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: create_list
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makelistvariable/param/values" resname="pystage_makelistvariable/param/values" xml:space="preserve">
+        <source>The initial items of the list.</source>
+        <note from="developer">Method: create_list
+Parameter: values
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makelistvariable/param/all_sprites" resname="pystage_makelistvariable/param/all_sprites" xml:space="preserve">
+        <source>If True, the list can be used by the stage and all sprites.
+If False, it belongs to this sprite only.</source>
+        <note from="developer">Method: create_list
+Parameter: all_sprites
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makevariable/description" resname="pystage_makevariable/description" xml:space="preserve">
+        <source>Creates a new variable. The variable can be used with the variable blocks and shown as a monitor.</source>
+        <note from="developer">Method: create_variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makevariable/param/name" resname="pystage_makevariable/param/name" xml:space="preserve">
+        <source>The name of the variable. It must not exist yet.</source>
+        <note from="developer">Method: create_variable
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makevariable/param/value" resname="pystage_makevariable/param/value" xml:space="preserve">
+        <source>The initial value of the variable. The default is 0.</source>
+        <note from="developer">Method: create_variable
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_makevariable/param/all_sprites" resname="pystage_makevariable/param/all_sprites" xml:space="preserve">
+        <source>If True, the variable is shared by the stage and all sprites. If False, it belongs to this sprite only.</source>
+        <note from="developer">Method: create_variable
+Parameter: all_sprites
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_play/description" resname="pystage_play/description" xml:space="preserve">
+        <source>Starts the program. The stage is shown and all scripts run until the window is closed.
+
+Call this once, at the end of the program.</source>
+        <note from="developer">Method: play
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/description" resname="pystage_replacebackdrop/description" xml:space="preserve">
+        <source>Replaces an existing backdrop of the stage with another image.</source>
+        <note from="developer">Method: replace_backdrop
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/param/index" resname="pystage_replacebackdrop/param/index" xml:space="preserve">
+        <source>The number of the backdrop to replace, starting with 1.</source>
+        <note from="developer">Method: replace_backdrop
+Parameter: index
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/param/name" resname="pystage_replacebackdrop/param/name" xml:space="preserve">
+        <source>The name of the new image file.</source>
+        <note from="developer">Method: replace_backdrop
+Parameter: name
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/param/center_x" resname="pystage_replacebackdrop/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: replace_backdrop
+Parameter: center_x
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/param/center_y" resname="pystage_replacebackdrop/param/center_y" xml:space="preserve">
+        <source>The vertical position of the image's center, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: replace_backdrop
+Parameter: center_y
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacebackdrop/param/factor" resname="pystage_replacebackdrop/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size.</source>
+        <note from="developer">Method: replace_backdrop
+Parameter: factor
+Used in: stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/description" resname="pystage_replacecostume/description" xml:space="preserve">
+        <source>Replaces an existing costume of the sprite with another image.</source>
+        <note from="developer">Method: replace_costume
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/param/index" resname="pystage_replacecostume/param/index" xml:space="preserve">
+        <source>The number of the costume to replace, starting with 1.</source>
+        <note from="developer">Method: replace_costume
+Parameter: index
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/param/name" resname="pystage_replacecostume/param/name" xml:space="preserve">
+        <source>The name of the new image file.</source>
+        <note from="developer">Method: replace_costume
+Parameter: name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/param/center_x" resname="pystage_replacecostume/param/center_x" xml:space="preserve">
+        <source>The horizontal position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: replace_costume
+Parameter: center_x
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/param/center_y" resname="pystage_replacecostume/param/center_y" xml:space="preserve">
+        <source>The vertical position of the costume's center in the image, in pixels. If not given, the center of the image is used.</source>
+        <note from="developer">Method: replace_costume
+Parameter: center_y
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_replacecostume/param/factor" resname="pystage_replacecostume/param/factor" xml:space="preserve">
+        <source>The scaling of the image. 1 keeps the original size.</source>
+        <note from="developer">Method: replace_costume
+Parameter: factor
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/description" resname="pystage_setlistmonitorposition/description" xml:space="preserve">
+        <source>Set position and size of the list shown on the stage.</source>
+        <note from="developer">Method: set_list_monitor_position
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/param/name" resname="pystage_setlistmonitorposition/param/name" xml:space="preserve">
+        <source>The name of the list.</source>
+        <note from="developer">Method: set_list_monitor_position
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/param/x" resname="pystage_setlistmonitorposition/param/x" xml:space="preserve">
+        <source>Left border.</source>
+        <note from="developer">Method: set_list_monitor_position
+Parameter: x
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/param/y" resname="pystage_setlistmonitorposition/param/y" xml:space="preserve">
+        <source>Upper border.</source>
+        <note from="developer">Method: set_list_monitor_position
+Parameter: y
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/param/width" resname="pystage_setlistmonitorposition/param/width" xml:space="preserve">
+        <source>Width in pixels, automatic if not given.</source>
+        <note from="developer">Method: set_list_monitor_position
+Parameter: width
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setlistmonitorposition/param/height" resname="pystage_setlistmonitorposition/param/height" xml:space="preserve">
+        <source>Height in pixels, automatic if not given.</source>
+        <note from="developer">Method: set_list_monitor_position
+Parameter: height
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorposition/description" resname="pystage_setmonitorposition/description" xml:space="preserve">
+        <source>Sets the position of the monitor of a variable on the stage.</source>
+        <note from="developer">Method: set_monitor_position
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorposition/param/name" resname="pystage_setmonitorposition/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: set_monitor_position
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorposition/param/x" resname="pystage_setmonitorposition/param/x" xml:space="preserve">
+        <source>The horizontal position of the upper left corner of the monitor. The center of the stage is 0.</source>
+        <note from="developer">Method: set_monitor_position
+Parameter: x
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorposition/param/y" resname="pystage_setmonitorposition/param/y" xml:space="preserve">
+        <source>The vertical position of the upper left corner of the monitor. The center of the stage is 0.</source>
+        <note from="developer">Method: set_monitor_position
+Parameter: y
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_large/description" resname="pystage_setmonitorstyle_large/description" xml:space="preserve">
+        <source>Shows the monitor of a variable in the large style, with a big display of its value.</source>
+        <note from="developer">Method: set_monitor_style_large
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_large/param/name" resname="pystage_setmonitorstyle_large/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: set_monitor_style_large
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_normal/description" resname="pystage_setmonitorstyle_normal/description" xml:space="preserve">
+        <source>Shows the monitor of a variable in the normal style, with a small display of its value.</source>
+        <note from="developer">Method: set_monitor_style_normal
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_normal/param/name" resname="pystage_setmonitorstyle_normal/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: set_monitor_style_normal
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider/description" resname="pystage_setmonitorstyle_slider/description" xml:space="preserve">
+        <source>Shows the variable as a slider that can be dragged with the mouse.</source>
+        <note from="developer">Method: set_monitor_style_slider
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider/param/name" resname="pystage_setmonitorstyle_slider/param/name" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: set_monitor_style_slider
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider/param/minimum" resname="pystage_setmonitorstyle_slider/param/minimum" xml:space="preserve">
+        <source>The lowest value of the slider. Like in Scratch, the default is 0.</source>
+        <note from="developer">Method: set_monitor_style_slider
+Parameter: minimum
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider/param/maximum" resname="pystage_setmonitorstyle_slider/param/maximum" xml:space="preserve">
+        <source>The highest value of the slider. Like in Scratch, the default is 100.</source>
+        <note from="developer">Method: set_monitor_style_slider
+Parameter: maximum
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setmonitorstyle_slider/param/integer" resname="pystage_setmonitorstyle_slider/param/integer" xml:space="preserve">
+        <source>If True, the slider only sets whole numbers, otherwise numbers with two decimals.</source>
+        <note from="developer">Method: set_monitor_style_slider
+Parameter: integer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setname/description" resname="pystage_setname/description" xml:space="preserve">
+        <source>Sets the name of the sprite. Other blocks can refer to the sprite by this name.</source>
+        <note from="developer">Method: set_name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setname/param/name" resname="pystage_setname/param/name" xml:space="preserve">
+        <source>The new name of the sprite.</source>
+        <note from="developer">Method: set_name
+Parameter: name
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorposition/description" resname="pystage_setreportermonitorposition/description" xml:space="preserve">
+        <source>Set the position of the monitor of a value.</source>
+        <note from="developer">Method: set_value_monitor_position
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorposition/param/reporter" resname="pystage_setreportermonitorposition/param/reporter" xml:space="preserve">
+        <source>The value, see show_monitor.</source>
+        <note from="developer">Method: set_value_monitor_position
+Parameter: reporter
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorposition/param/x" resname="pystage_setreportermonitorposition/param/x" xml:space="preserve">
+        <source>Left border (Scratch coordinates).</source>
+        <note from="developer">Method: set_value_monitor_position
+Parameter: x
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorposition/param/y" resname="pystage_setreportermonitorposition/param/y" xml:space="preserve">
+        <source>Upper border (Scratch coordinates).</source>
+        <note from="developer">Method: set_value_monitor_position
+Parameter: y
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorstyle/description" resname="pystage_setreportermonitorstyle/description" xml:space="preserve">
+        <source>Set the style of the monitor of a value.</source>
+        <note from="developer">Method: set_value_monitor_style
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorstyle/param/reporter" resname="pystage_setreportermonitorstyle/param/reporter" xml:space="preserve">
+        <source>The value, see show_monitor.</source>
+        <note from="developer">Method: set_value_monitor_style
+Parameter: reporter
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_setreportermonitorstyle/param/style" resname="pystage_setreportermonitorstyle/param/style" xml:space="preserve">
+        <source>"normal" or "large".</source>
+        <note from="developer">Method: set_value_monitor_style
+Parameter: style
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_showmonitor/description" resname="pystage_showmonitor/description" xml:space="preserve">
+        <source>Show the monitor of a value, like the checkbox next to a block in Scratch.</source>
+        <note from="developer">Method: show_monitor
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="pystage_showmonitor/param/reporter" resname="pystage_showmonitor/param/reporter" xml:space="preserve">
+        <source>What to show: "x position", "y position", "direction",
+"costume number", "costume name", "size", "volume" (sprites and
+stage), "backdrop number", "backdrop name" (stage), "answer",
+"loudness", "timer", "year", "month", "date", "day of week",
+"hour", "minute", "second" or "username".</source>
+        <note from="developer">Method: show_monitor
+Parameter: reporter
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_answer/description" resname="sensing_answer/description" xml:space="preserve">
+        <source>Returns the last answer that the user typed for an ask block.</source>
+        <note from="developer">Method: answer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_answer/returns" resname="sensing_answer/returns" xml:space="preserve">
+        <source>The last answer. It is an empty text before the first question.</source>
+        <note from="developer">Method: answer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_askandwait/description" resname="sensing_askandwait/description" xml:space="preserve">
+        <source>Shows a question on the stage in a text box and waits until the user has answered it.
+
+The answer can be read with the answer block.</source>
+        <note from="developer">Method: ask_and_wait
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_askandwait/param/question" resname="sensing_askandwait/param/question" xml:space="preserve">
+        <source>The question to show to the user.</source>
+        <note from="developer">Method: ask_and_wait
+Parameter: question
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_coloristouchingcolor/description" resname="sensing_coloristouchingcolor/description" xml:space="preserve">
+        <source>Checks whether a color of the sprite touches another color on the stage.</source>
+        <note from="developer">Method: color_is_touching
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_coloristouchingcolor/param/sprite_color" resname="sensing_coloristouchingcolor/param/sprite_color" xml:space="preserve">
+        <source>The color of the sprite, e.g. "#ff0000" for red, or a tuple of red, green and blue values from 0 to 255.</source>
+        <note from="developer">Method: color_is_touching
+Parameter: sprite_color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_coloristouchingcolor/param/color" resname="sensing_coloristouchingcolor/param/color" xml:space="preserve">
+        <source>The color on the stage that is searched for, in the same format.</source>
+        <note from="developer">Method: color_is_touching
+Parameter: color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_coloristouchingcolor/returns" resname="sensing_coloristouchingcolor/returns" xml:space="preserve">
+        <source>True if the sprite color touches the color, otherwise False.</source>
+        <note from="developer">Method: color_is_touching
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_date/description" resname="sensing_current_date/description" xml:space="preserve">
+        <source>Returns the current day of the month, from 1 to 31.</source>
+        <note from="developer">Method: current_date
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_date/returns" resname="sensing_current_date/returns" xml:space="preserve">
+        <source>The current day of the month.</source>
+        <note from="developer">Method: current_date
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_dayofweek/description" resname="sensing_current_dayofweek/description" xml:space="preserve">
+        <source>Returns the current day of the week as a number. 1 is Sunday, 2 is Monday and 7 is Saturday.</source>
+        <note from="developer">Method: current_day_of_week
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_dayofweek/returns" resname="sensing_current_dayofweek/returns" xml:space="preserve">
+        <source>The current day of the week, from 1 (Sunday) to 7 (Saturday).</source>
+        <note from="developer">Method: current_day_of_week
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_hour/description" resname="sensing_current_hour/description" xml:space="preserve">
+        <source>Returns the current hour, from 0 to 23.</source>
+        <note from="developer">Method: current_hour
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_hour/returns" resname="sensing_current_hour/returns" xml:space="preserve">
+        <source>The current hour.</source>
+        <note from="developer">Method: current_hour
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_minute/description" resname="sensing_current_minute/description" xml:space="preserve">
+        <source>Returns the current minute, from 0 to 59.</source>
+        <note from="developer">Method: current_minute
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_minute/returns" resname="sensing_current_minute/returns" xml:space="preserve">
+        <source>The current minute.</source>
+        <note from="developer">Method: current_minute
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_month/description" resname="sensing_current_month/description" xml:space="preserve">
+        <source>Returns the current month as a number, from 1 (January) to 12 (December).</source>
+        <note from="developer">Method: current_month
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_month/returns" resname="sensing_current_month/returns" xml:space="preserve">
+        <source>The current month.</source>
+        <note from="developer">Method: current_month
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_second/description" resname="sensing_current_second/description" xml:space="preserve">
+        <source>Returns the current second, from 0 to 59.</source>
+        <note from="developer">Method: current_second
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_second/returns" resname="sensing_current_second/returns" xml:space="preserve">
+        <source>The current second.</source>
+        <note from="developer">Method: current_second
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_year/description" resname="sensing_current_year/description" xml:space="preserve">
+        <source>Returns the current year.</source>
+        <note from="developer">Method: current_year
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_current_year/returns" resname="sensing_current_year/returns" xml:space="preserve">
+        <source>The current year, e.g. 2026.</source>
+        <note from="developer">Method: current_year
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_dayssince2000/description" resname="sensing_dayssince2000/description" xml:space="preserve">
+        <source>Returns the number of days since 1 January 2000 (in UTC), including the fraction of the current day.</source>
+        <note from="developer">Method: days_since
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_dayssince2000/returns" resname="sensing_dayssince2000/returns" xml:space="preserve">
+        <source>The number of days since 2000, e.g. 9500.5.</source>
+        <note from="developer">Method: days_since
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_pointer/description" resname="sensing_distanceto_pointer/description" xml:space="preserve">
+        <source>Returns the distance between the sprite and the mouse pointer in pixels.</source>
+        <note from="developer">Method: distance_to_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_pointer/returns" resname="sensing_distanceto_pointer/returns" xml:space="preserve">
+        <source>The distance in pixels.</source>
+        <note from="developer">Method: distance_to_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_sprite/description" resname="sensing_distanceto_sprite/description" xml:space="preserve">
+        <source>Returns the distance between the sprite and another sprite in pixels.</source>
+        <note from="developer">Method: distance_to_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_sprite/param/sprite" resname="sensing_distanceto_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. Use "_mouse_" for the mouse pointer. If there is no such sprite, 10000 is returned.</source>
+        <note from="developer">Method: distance_to_sprite
+Parameter: sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_distanceto_sprite/returns" resname="sensing_distanceto_sprite/returns" xml:space="preserve">
+        <source>The distance in pixels.</source>
+        <note from="developer">Method: distance_to_sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_keypressed/description" resname="sensing_keypressed/description" xml:space="preserve">
+        <source>Checks whether a key is pressed at this moment.</source>
+        <note from="developer">Method: key_pressed
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_keypressed/param/key" resname="sensing_keypressed/param/key" xml:space="preserve">
+        <source>The key, e.g. "a", "1", "space", "left arrow", "right arrow", "up arrow", "down arrow" or "any" (any key). Upper and lower case do not matter.</source>
+        <note from="developer">Method: key_pressed
+Parameter: key
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_keypressed/returns" resname="sensing_keypressed/returns" xml:space="preserve">
+        <source>True if the key is pressed, otherwise False.</source>
+        <note from="developer">Method: key_pressed
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_loudness/description" resname="sensing_loudness/description" xml:space="preserve">
+        <source>Returns the loudness of the microphone.
+
+This is only a stub: the microphone is not supported, so the value is always -1.</source>
+        <note from="developer">Method: loudness
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_loudness/returns" resname="sensing_loudness/returns" xml:space="preserve">
+        <source>Always -1.</source>
+        <note from="developer">Method: loudness
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousedown/description" resname="sensing_mousedown/description" xml:space="preserve">
+        <source>Checks whether a mouse button is pressed at this moment.</source>
+        <note from="developer">Method: mouse_down
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousedown/returns" resname="sensing_mousedown/returns" xml:space="preserve">
+        <source>True if any mouse button is pressed, otherwise False.</source>
+        <note from="developer">Method: mouse_down
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousex/description" resname="sensing_mousex/description" xml:space="preserve">
+        <source>Returns the horizontal position of the mouse pointer on the stage. The center of the stage is 0.</source>
+        <note from="developer">Method: mouse_x
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousex/returns" resname="sensing_mousex/returns" xml:space="preserve">
+        <source>The x position of the mouse pointer. It is limited to the stage.</source>
+        <note from="developer">Method: mouse_x
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousey/description" resname="sensing_mousey/description" xml:space="preserve">
+        <source>Returns the vertical position of the mouse pointer on the stage. The center of the stage is 0.</source>
+        <note from="developer">Method: mouse_y
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_mousey/returns" resname="sensing_mousey/returns" xml:space="preserve">
+        <source>The y position of the mouse pointer. It is limited to the stage.</source>
+        <note from="developer">Method: mouse_y
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropname/description" resname="sensing_of_backdropname/description" xml:space="preserve">
+        <source>Returns the name of the current backdrop. Only the stage has backdrops.</source>
+        <note from="developer">Method: backdrop_name_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropname/param/stage" resname="sensing_of_backdropname/param/stage" xml:space="preserve">
+        <source>The name of the stage, "_stage_" by default. For a sprite, 0 is returned.</source>
+        <note from="developer">Method: backdrop_name_of
+Parameter: stage
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropname/returns" resname="sensing_of_backdropname/returns" xml:space="preserve">
+        <source>The name of the current backdrop.</source>
+        <note from="developer">Method: backdrop_name_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropnumber/description" resname="sensing_of_backdropnumber/description" xml:space="preserve">
+        <source>Returns the number of the current backdrop (starting with 1). Only the stage has backdrops.</source>
+        <note from="developer">Method: backdrop_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropnumber/param/stage" resname="sensing_of_backdropnumber/param/stage" xml:space="preserve">
+        <source>The name of the stage, "_stage_" by default. For a sprite, 0 is returned.</source>
+        <note from="developer">Method: backdrop_of
+Parameter: stage
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_backdropnumber/returns" resname="sensing_of_backdropnumber/returns" xml:space="preserve">
+        <source>The number of the current backdrop.</source>
+        <note from="developer">Method: backdrop_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumename/description" resname="sensing_of_costumename/description" xml:space="preserve">
+        <source>Returns the name of the current costume of another sprite.</source>
+        <note from="developer">Method: costume_name_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumename/param/sprite" resname="sensing_of_costumename/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: costume_name_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumename/returns" resname="sensing_of_costumename/returns" xml:space="preserve">
+        <source>The name of the current costume.</source>
+        <note from="developer">Method: costume_name_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumenumber/description" resname="sensing_of_costumenumber/description" xml:space="preserve">
+        <source>Returns the number of the current costume of another sprite (starting with 1).</source>
+        <note from="developer">Method: costume_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumenumber/param/sprite" resname="sensing_of_costumenumber/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: costume_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_costumenumber/returns" resname="sensing_of_costumenumber/returns" xml:space="preserve">
+        <source>The number of the current costume.</source>
+        <note from="developer">Method: costume_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_direction/description" resname="sensing_of_direction/description" xml:space="preserve">
+        <source>Returns the direction of another sprite in degrees. 90 is right, 0 is up.</source>
+        <note from="developer">Method: direction_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_direction/param/sprite" resname="sensing_of_direction/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: direction_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_direction/returns" resname="sensing_of_direction/returns" xml:space="preserve">
+        <source>The direction of the sprite, between -180 and 180.</source>
+        <note from="developer">Method: direction_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_size/description" resname="sensing_of_size/description" xml:space="preserve">
+        <source>Returns the size of another sprite in percent. 100 is the normal size.</source>
+        <note from="developer">Method: size_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_size/param/sprite" resname="sensing_of_size/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: size_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_size/returns" resname="sensing_of_size/returns" xml:space="preserve">
+        <source>The size of the sprite in percent.</source>
+        <note from="developer">Method: size_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_variable/description" resname="sensing_of_variable/description" xml:space="preserve">
+        <source>Returns the value of a variable of a sprite or of the stage.</source>
+        <note from="developer">Method: get_variable_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_variable/param/variable" resname="sensing_of_variable/param/variable" xml:space="preserve">
+        <source>The name of the variable.</source>
+        <note from="developer">Method: get_variable_of
+Parameter: variable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_variable/param/sprite" resname="sensing_of_variable/param/sprite" xml:space="preserve">
+        <source>The name of the sprite, or "_stage_" for the stage. Defaults to the stage.</source>
+        <note from="developer">Method: get_variable_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_variable/returns" resname="sensing_of_variable/returns" xml:space="preserve">
+        <source>The value of the variable. If the variable does not exist, 0 is returned.</source>
+        <note from="developer">Method: get_variable_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_volume/description" resname="sensing_of_volume/description" xml:space="preserve">
+        <source>Returns the volume of the sounds of a sprite or of the stage, from 0 to 100.</source>
+        <note from="developer">Method: volume_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_volume/param/sprite" resname="sensing_of_volume/param/sprite" xml:space="preserve">
+        <source>The name of the sprite, or "_stage_" for the stage. Defaults to the stage.</source>
+        <note from="developer">Method: volume_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_volume/returns" resname="sensing_of_volume/returns" xml:space="preserve">
+        <source>The volume, from 0 to 100.</source>
+        <note from="developer">Method: volume_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_xposition/description" resname="sensing_of_xposition/description" xml:space="preserve">
+        <source>Returns the x position of another sprite.</source>
+        <note from="developer">Method: x_position_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_xposition/param/sprite" resname="sensing_of_xposition/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: x_position_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_xposition/returns" resname="sensing_of_xposition/returns" xml:space="preserve">
+        <source>The x position of the sprite.</source>
+        <note from="developer">Method: x_position_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_yposition/description" resname="sensing_of_yposition/description" xml:space="preserve">
+        <source>Returns the y position of another sprite.</source>
+        <note from="developer">Method: y_position_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_yposition/param/sprite" resname="sensing_of_yposition/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. If there is no such sprite, 0 is returned.</source>
+        <note from="developer">Method: y_position_of
+Parameter: sprite
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_of_yposition/returns" resname="sensing_of_yposition/returns" xml:space="preserve">
+        <source>The y position of the sprite.</source>
+        <note from="developer">Method: y_position_of
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_resettimer/description" resname="sensing_resettimer/description" xml:space="preserve">
+        <source>Resets the timer to 0.</source>
+        <note from="developer">Method: reset_timer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_setdragmode_draggable/description" resname="sensing_setdragmode_draggable/description" xml:space="preserve">
+        <source>Makes the sprite draggable: the user can move it with the mouse while the program runs.</source>
+        <note from="developer">Method: set_drag_mode_draggable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_setdragmode_notdraggable/description" resname="sensing_setdragmode_notdraggable/description" xml:space="preserve">
+        <source>Makes the sprite not draggable: the user cannot move it with the mouse.</source>
+        <note from="developer">Method: set_drag_mode_not_draggable
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_timer/description" resname="sensing_timer/description" xml:space="preserve">
+        <source>Returns the time in seconds since the program started or since the timer was last reset.</source>
+        <note from="developer">Method: timer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_timer/returns" resname="sensing_timer/returns" xml:space="preserve">
+        <source>The time of the timer in seconds.</source>
+        <note from="developer">Method: timer
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingcolor/description" resname="sensing_touchingcolor/description" xml:space="preserve">
+        <source>Checks whether the sprite touches a color on the stage.</source>
+        <note from="developer">Method: touching_color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingcolor/param/color" resname="sensing_touchingcolor/param/color" xml:space="preserve">
+        <source>The color, e.g. "#ff0000" for red, or a tuple of red, green and blue values from 0 to 255.</source>
+        <note from="developer">Method: touching_color
+Parameter: color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingcolor/returns" resname="sensing_touchingcolor/returns" xml:space="preserve">
+        <source>True if the sprite touches the color, otherwise False.</source>
+        <note from="developer">Method: touching_color
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_edge/description" resname="sensing_touchingobject_edge/description" xml:space="preserve">
+        <source>Checks whether the sprite touches the edge of the stage.</source>
+        <note from="developer">Method: touching_edge
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_edge/returns" resname="sensing_touchingobject_edge/returns" xml:space="preserve">
+        <source>True if the sprite reaches beyond the edge of the stage, otherwise False.</source>
+        <note from="developer">Method: touching_edge
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_pointer/description" resname="sensing_touchingobject_pointer/description" xml:space="preserve">
+        <source>Checks whether the sprite touches the mouse pointer.</source>
+        <note from="developer">Method: touching_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_pointer/returns" resname="sensing_touchingobject_pointer/returns" xml:space="preserve">
+        <source>True if the sprite is visible and the mouse pointer is on it, otherwise False.</source>
+        <note from="developer">Method: touching_mouse_pointer
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_sprite/description" resname="sensing_touchingobject_sprite/description" xml:space="preserve">
+        <source>Checks whether the sprite touches another sprite, the mouse pointer or the edge.</source>
+        <note from="developer">Method: touching
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_sprite/param/sprite" resname="sensing_touchingobject_sprite/param/sprite" xml:space="preserve">
+        <source>The name of the sprite. Use "_mouse_" for the mouse pointer or "_edge_" for the edge of the stage.</source>
+        <note from="developer">Method: touching
+Parameter: sprite
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_touchingobject_sprite/returns" resname="sensing_touchingobject_sprite/returns" xml:space="preserve">
+        <source>True if the sprite touches it, otherwise False.</source>
+        <note from="developer">Method: touching
+Used in: sprite.</note>
+      </trans-unit>
+      <trans-unit id="sensing_username/description" resname="sensing_username/description" xml:space="preserve">
+        <source>Returns the user name. pystage does not know the user name, so the result is always an empty text.</source>
+        <note from="developer">Method: username
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sensing_username/returns" resname="sensing_username/returns" xml:space="preserve">
+        <source>Always an empty text.</source>
+        <note from="developer">Method: username
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pan/description" resname="sound_changeeffectby_pan/description" xml:space="preserve">
+        <source>Changes the pan effect of the sound by the given amount. The pan effect moves the sound between the left and the right speaker.</source>
+        <note from="developer">Method: change_pan_left_right_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pan/param/value" resname="sound_changeeffectby_pan/param/value" xml:space="preserve">
+        <source>The change of the pan effect. -100 is all left, 0 is the middle and 100 is all right.</source>
+        <note from="developer">Method: change_pan_left_right_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pitch/description" resname="sound_changeeffectby_pitch/description" xml:space="preserve">
+        <source>Changes the pitch effect of the sound by the given amount. Positive values make the sound higher.</source>
+        <note from="developer">Method: change_pitch_effect_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changeeffectby_pitch/param/value" resname="sound_changeeffectby_pitch/param/value" xml:space="preserve">
+        <source>The change of the pitch effect. The effect goes from -360 to 360, and 0 is the normal pitch.</source>
+        <note from="developer">Method: change_pitch_effect_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changevolumeby/description" resname="sound_changevolumeby/description" xml:space="preserve">
+        <source>Changes the volume of the sprite's sounds by the given amount. Negative values make the sound quieter.</source>
+        <note from="developer">Method: change_volume_by
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_changevolumeby/param/value" resname="sound_changevolumeby/param/value" xml:space="preserve">
+        <source>The change of the volume. The volume goes from 0 to 100.</source>
+        <note from="developer">Method: change_volume_by
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_cleareffects/description" resname="sound_cleareffects/description" xml:space="preserve">
+        <source>Removes all sound effects (pitch and pan) of the sprite.</source>
+        <note from="developer">Method: clear_sound_effects
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_play/description" resname="sound_play/description" xml:space="preserve">
+        <source>Starts playing a sound. The script does not wait until the sound is finished.</source>
+        <note from="developer">Method: start_sound
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_play/param/name" resname="sound_play/param/name" xml:space="preserve">
+        <source>The name of the sound file, e.g. "pop.wav", or the number of the sound (starting with 1).</source>
+        <note from="developer">Method: start_sound
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_play/param/loop" resname="sound_play/param/loop" xml:space="preserve">
+        <source>How often the sound is repeated after the first time. 0 plays it once, -1 repeats it forever.</source>
+        <note from="developer">Method: start_sound
+Parameter: loop
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_playuntildone/description" resname="sound_playuntildone/description" xml:space="preserve">
+        <source>Plays a sound and waits until it is finished.</source>
+        <note from="developer">Method: play_sound_until_done
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_playuntildone/param/name" resname="sound_playuntildone/param/name" xml:space="preserve">
+        <source>The name of the sound file, e.g. "pop.wav", or the number of the sound (starting with 1).</source>
+        <note from="developer">Method: play_sound_until_done
+Parameter: name
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pan/description" resname="sound_seteffectto_pan/description" xml:space="preserve">
+        <source>Sets the pan effect of the sound. The pan effect moves the sound between the left and the right speaker.</source>
+        <note from="developer">Method: set_pan_left_right_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pan/param/value" resname="sound_seteffectto_pan/param/value" xml:space="preserve">
+        <source>The new pan effect. -100 is all left, 0 is the middle and 100 is all right.</source>
+        <note from="developer">Method: set_pan_left_right_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pitch/description" resname="sound_seteffectto_pitch/description" xml:space="preserve">
+        <source>Sets the pitch effect of the sound. Higher values make the sound higher.</source>
+        <note from="developer">Method: set_pitch_effect_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_seteffectto_pitch/param/value" resname="sound_seteffectto_pitch/param/value" xml:space="preserve">
+        <source>The new pitch effect, from -360 to 360. 0 is the normal pitch.</source>
+        <note from="developer">Method: set_pitch_effect_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_setvolumeto/description" resname="sound_setvolumeto/description" xml:space="preserve">
+        <source>Sets the volume of the sprite's sounds. 100 is the loudest and 0 is silent.</source>
+        <note from="developer">Method: set_volume_to
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_setvolumeto/param/value" resname="sound_setvolumeto/param/value" xml:space="preserve">
+        <source>The new volume, from 0 to 100 percent. Values outside this range are limited to it.</source>
+        <note from="developer">Method: set_volume_to
+Parameter: value
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_stopallsounds/description" resname="sound_stopallsounds/description" xml:space="preserve">
+        <source>Stops all sounds that are playing, of all sprites and the stage.</source>
+        <note from="developer">Method: stop_all_sounds
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_volume/description" resname="sound_volume/description" xml:space="preserve">
+        <source>Returns the volume of the sprite's sounds, from 0 to 100.</source>
+        <note from="developer">Method: volume
+Used in: sprite and stage.</note>
+      </trans-unit>
+      <trans-unit id="sound_volume/returns" resname="sound_volume/returns" xml:space="preserve">
+        <source>The current volume, from 0 to 100.</source>
+        <note from="developer">Method: volume
+Used in: sprite and stage.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

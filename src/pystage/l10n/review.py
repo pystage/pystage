@@ -1,16 +1,17 @@
 """Tools for the review of translations.
 
 The translations of a language live in ``pystage/l10n/data/<lang>/`` (see
-TRANSLATING.md in the repository): ``messages.xlf``, ``aliases.xlf`` and
-``methods.xlf`` are bilingual XLIFF 1.2 files that are reviewed on Hosted
+TRANSLATING.md in the repository): ``messages.xlf``, ``aliases.xlf``,
+``methods.xlf`` and ``helptexts.xlf`` are bilingual XLIFF 1.2 files that are reviewed on Hosted
 Weblate. The English templates with all units and no translations are
-``pystage/l10n/data/messages.xlf``, ``aliases.xlf`` and ``methods.xlf``::
+``pystage/l10n/data/messages.xlf``, ``aliases.xlf``, ``methods.xlf`` and ``helptexts.xlf``::
 
     python -m pystage.l10n.review check <lang>     # find mistakes in the files
     python -m pystage.l10n.review todo <lang>      # list what still needs a review
     python -m pystage.l10n.review update [<lang>]  # regenerate the templates, bring the language files in line
     python -m pystage.l10n.review normalize <lang> # rewrite the files in canonical form
-    python -m pystage.l10n.review apply <lang>     # rename facade methods to the names in methods.xlf
+    python -m pystage.l10n.review apply <lang>     # write the method names and help texts into the facade code
+                                                   # (--names-only, --helptexts-only)
 
 ``<lang>`` is a language code like ``de`` or ``lt``; everything except ``apply``
 also accepts ``all``. English is the authoritative source: the English source
@@ -25,6 +26,16 @@ a name in ``methods.xlf`` that differs from the code is an error of ``check``,
 and ``apply`` renames only with ``--force``. For all other (pre-release)
 languages the difference is only a note; ``apply`` renames the methods in the
 code (the GitHub action ``apply-translations`` does this after a merge).
+
+Help texts (``helptexts.xlf``): the docstrings of the facades, split into units by
+``pystage.l10n.helptexts``: ``<id>/description`` and ``<id>/details`` (the paragraphs before and
+after the Scratch line), ``<id>/param/<name>``, ``<id>/returns`` and ``type/<English type>``; the
+id prefix is that of the method (:func:`help_layout`). English is edited in the code and ``update``
+regenerates the template; the other languages are never edited in the code: ``apply`` writes the
+units into the facade docstrings (English fallback for units without translation), for every
+language including the released ones, because a docstring cannot break a program. The Scratch line
+is not a unit (it will be generated from Scratch's translations): ``apply`` keeps it as the
+facade has it. :func:`import_helptexts` is the one-time conversion of existing docstrings.
 """
 
 import argparse
@@ -37,13 +48,14 @@ import sys
 import xml.etree.ElementTree as ET
 
 from pystage.core import i18n
+from pystage.l10n import helptexts
 from pystage.l10n.api import _get_core_names
 
 DATA_DIR = i18n._DATA_DIR
 CLASSES = ("sprite", "stage")
 # Released languages: their method names must not change (programs of users depend on them).
 STABLE_LANGUAGES = {"de"}
-XLIFF_TABLES = ("messages", "aliases", "methods")
+XLIFF_TABLES = ("messages", "aliases", "methods", "helptexts")
 XLIFF_STATES = ("final", "needs-adaptation", "needs-l10n", "needs-review-adaptation", "needs-review-l10n",
                 "needs-review-translation", "needs-translation", "new", "signed-off", "translated")
 INTRO = "One alias per line. All of them are accepted in programs."
@@ -221,8 +233,11 @@ def generate_templates():
                  if uid.partition("/")[0] in tables else len(tables))
     aliases = [make_unit(uid, alias_source(*uid.split("/", 1)), notes=[INTRO]) for uid in ids]
     methods = [make_unit(uid, source, notes=[used_in(kinds)]) for uid, source, kinds in method_layout()]
+    english_names = {k: {c: m.name for c, m in ms.items()} for k, ms in _facade_methods("en").items()}
     return {"messages": make_file("messages", None, messages), "aliases": make_file("aliases", None, aliases),
-            "methods": make_file("methods", None, methods)}
+            "methods": make_file("methods", None, methods),
+            "helptexts": make_file("helptexts", None, [make_unit(i.id, i.source, notes=[help_note(i, english_names)])
+                                                        for i in help_units()])}
 
 
 def _heir(template_unit, units):
@@ -303,7 +318,10 @@ def update(lang=None):
             current = None
             if os.path.isfile(path):
                 current = i18n.read_xliff(path)
-            store(path, sync_language(templates[table], current, code, table))
+            if table == "helptexts":
+                store(path, sync_helptexts(templates[table], current, code))
+            else:
+                store(path, sync_language(templates[table], current, code, table))
     return changed
 
 
@@ -338,6 +356,11 @@ def check_templates(report):
                          "Run 'python -m pystage.l10n.review update'.")
 
 
+def _some(ids, limit=30):
+    """A list of ids for a message, shortened if it is long."""
+    return ", ".join(ids) if len(ids) <= limit else f"{', '.join(ids[:limit])}, ... ({len(ids)} units, 'todo' lists them)"
+
+
 def _check_file(path, lang, table, xliff, template, report, fallback="English is used instead"):
     """Checks common to messages and aliases. Returns {id: unit} (first unit of every id)."""
     if xliff.attr("source-language") != "en":
@@ -367,10 +390,10 @@ def _check_file(path, lang, table, xliff, template, report, fallback="English is
     missing = [u for u in known if u not in seen]
     if missing:
         report.warn(path, None, "units missing (English is used instead; run 'python -m pystage.l10n.review "
-                    "update'): " + ", ".join(missing))
+                    "update'): " + _some(missing))
     open_units = [u.id for u in seen.values() if not (u.target and u.target.strip())]
     if open_units:
-        report.warn(path, None, f"not translated yet ({fallback}): " + ", ".join(open_units))
+        report.warn(path, None, f"not translated yet ({fallback}): " + _some(open_units))
     if open(path, "rb").read() != format_xliff(xliff).encode("utf-8"):
         report.warn(path, None, "the file is not in the canonical form. Run "
                     f"'python -m pystage.l10n.review normalize {lang}'.")
@@ -586,6 +609,7 @@ def check(lang):
     check_messages(lang, report)
     check_aliases(lang, report)
     check_methods(lang, report)
+    check_helptexts(lang, report)
     return report
 
 
@@ -651,6 +675,361 @@ def apply(lang, force=False):
     return renames, errors
 
 
+##
+# Help texts (helptexts.xlf)
+#
+
+# The help texts converted from the facade docstrings are translated but not approved by a native speaker.
+# One constant: set it to True to import them as approved.
+HELP_APPROVED = False
+HELP_ORIGIN = {"de": "Origin: written with AI assistance together with the English text.",
+               "lt": "Origin: machine translation (AI), please check carefully."}
+HELP_ORIGIN_DEFAULT = "Origin: machine translation (AI), please check carefully."
+HELP_SCRATCH_COMMENT = ("Comment: this is only the text of the Scratch block, not a translation of the English "
+                        "description. Please write a real description.")
+TYPE_NOTE = ("A type in the parameter lists and the return values of the help texts. The Python names (str, int, "
+             "bool, list, ...) are usually kept.")
+_MANAGED_NOTES = ("Method: ", "Parameter: ", "Used in: ")
+
+
+class HelpUnit:
+    """A unit of the help texts template: ``kind`` is description, details, param, returns or type."""
+
+    def __init__(self, uid, source, kind, core=None, classes=(), param=None):
+        self.id, self.source, self.kind, self.core = uid, source, kind, core
+        self.classes, self.param = list(classes), param
+
+
+def _facade_methods(lang):
+    """The methods of a facade as found in its source files: ``{kind: {core method: helptexts.Method}}``."""
+    files = {kind: inspect.getsourcefile(cls) for kind, cls in _facade("en").items()} if lang == "en" \
+        else facade_files(lang)  # English is the source and never generated
+    result = {}
+    for kind in CLASSES:
+        with open(files[kind], encoding="utf-8", newline="") as f:
+            methods = helptexts.read_methods(f.read())
+        result[kind] = {m.core: m for m in methods.values() if m.core}
+    return result
+
+
+def _english_docs():
+    """The English facade: ``({kind: {core: Method}}, {kind: {core: Doc}})``."""
+    methods = _facade_methods("en")
+    docs = {kind: {} for kind in CLASSES}
+    for kind in CLASSES:
+        for core, m in methods[kind].items():
+            if m.docstring is not None:
+                try:
+                    docs[kind][core] = helptexts.parse_docstring(m.docstring)
+                except helptexts.DocError as e:
+                    raise ValueError(f"the docstring of the English {kind} method {m.name} does not have the "
+                                     f"expected layout: {e}") from None
+    return methods, docs
+
+
+def help_layout(methods, docs):
+    """The method groups of the help texts: ``[(unit id prefix, core method, [classes])]``, sorted by core method.
+
+    Like :func:`method_layout`: one group for sprite and stage together if the method exists in both with the same
+    English name *and* the same English help text, otherwise the prefixes are ``sprite/<core>`` and ``stage/<core>``."""
+    layout = []
+    for core in sorted(set().union(*(d for d in docs.values()))):
+        kinds = [k for k in CLASSES if core in docs[k]]
+        if len(kinds) == 1 or (methods["sprite"][core].name == methods["stage"][core].name
+                               and docs["sprite"][core] == docs["stage"][core]):
+            layout.append((core, core, kinds))
+        else:
+            layout += [(method_unit_id(k, core, False), core, [k]) for k in kinds]
+    return layout
+
+
+def help_units():
+    """The units of the help texts template: first the types, then the texts of every method."""
+    methods, docs = _english_docs()
+    units, types = [], set()
+    for prefix, core, kinds in help_layout(methods, docs):
+        doc = docs[kinds[0]][core]
+        if doc.description:
+            units.append(HelpUnit(f"{prefix}/description", doc.description, "description", core, kinds))
+        if doc.details:
+            units.append(HelpUnit(f"{prefix}/details", doc.details, "details", core, kinds))
+        for p in doc.params:
+            types.add(p.type)
+            if p.description is not None:
+                units.append(HelpUnit(f"{prefix}/param/{p.name}", p.description, "param", core, kinds, p.name))
+        if doc.returns:
+            types.add(doc.returns.type)
+            if doc.returns.description is not None:
+                units.append(HelpUnit(f"{prefix}/returns", doc.returns.description, "returns", core, kinds))
+    return [HelpUnit(f"type/{t}", t, "type") for t in sorted(t for t in types if t)] + units
+
+
+def _help_names(lang):
+    """The method names of a language as ``{kind: {core: name}}``: the code, and the names of methods.xlf."""
+    try:
+        facade = _facade_methods(lang)
+    except ImportError:  # a new language without code: the English names stand in
+        facade = _facade_methods("en")
+    names = {kind: {core: m.name for core, m in methods.items()} for kind, methods in facade.items()}
+    for kind, translated in method_names(lang).items():
+        names[kind].update(translated)
+    return names
+
+
+def help_note(unit, names, other=()):
+    """The text of the note of a help texts unit: the lines in ``other`` (origin, comments), then the managed lines."""
+    lines = list(other)
+    if unit.kind == "type":
+        lines.append(TYPE_NOTE)
+    else:
+        lines.append("Method: " + ", ".join(dict.fromkeys(names[k][unit.core] for k in unit.classes if unit.core in names[k])))
+        if unit.param:
+            lines.append(f"Parameter: {unit.param}")
+        lines.append(used_in(unit.classes))
+    return "\n".join(lines)
+
+
+def _unmanaged(unit):
+    """The lines of the first note of a unit that are not generated (origin, comments)."""
+    if not unit.notes:
+        return []
+    return [l for l in unit.notes[0][1].split("\n") if l and not l.startswith(_MANAGED_NOTES) and l != TYPE_NOTE]
+
+
+def _strip_class(uid):
+    head, _, tail = uid.partition("/")
+    return tail if head in CLASSES else uid
+
+
+def sync_helptexts(template, current, lang):
+    """The help texts file of a language brought in line with the template (see :func:`sync_language`).
+
+    A unit whose id changed between shared and class-specific keeps its translation."""
+    if current is None:
+        current = make_file("helptexts", lang, [])
+    infos = {u.id: u for u in help_units()}
+    names = _help_names(lang)
+    have = {u.id: u for u in current.units}
+    by_tail = {}
+    for u in current.units:
+        by_tail.setdefault(_strip_class(u.id), []).append(u)
+    units = []
+    for t in template.units:
+        unit = have.get(t.id)
+        if unit is None:
+            old = [u for u in by_tail.get(_strip_class(t.id), []) if u.target and u.target.strip()]
+            if old:
+                unit = i18n.Unit([(k, t.id if k in ("id", "resname") else v) for k, v in old[0].attrs], old[0].source,
+                                 old[0].target, old[0].target_attrs, old[0].notes)
+        if unit is None:
+            unit = make_unit(t.id, t.source)
+        elif unit.source != t.source:
+            unit.source = t.source
+            if unit.target is not None and unit.target.strip():
+                _set_state(unit, "needs-review-translation", False)
+        text = help_note(infos[t.id], names, _unmanaged(unit))
+        unit.notes = [("developer", text)] + unit.notes[1:]
+        units.append(unit)
+    return i18n.XliffFile(current.file_attrs, units)
+
+
+def _arg_name(en_args, lang_args, name):
+    """The name that a language uses for the parameter ``name`` of the English method (the same position)."""
+    if name in en_args and en_args.index(name) < len(lang_args):
+        return lang_args[en_args.index(name)]
+    return name
+
+
+def _scratch_texts(lang):
+    """Scratch's own text of the blocks, from the notes of methods.xlf: ``{core: text}``."""
+    path = language_path(lang, "methods")
+    texts = {}
+    for u in i18n.read_xliff(path).units if os.path.isfile(path) else []:
+        first = u.notes[0][1].split("\n")[0] if u.notes else ""
+        if first.startswith("Scratch block: ") and not first.startswith("Scratch block: —"):
+            texts[u.id.rpartition("/")[2]] = re.sub(r"\s+", " ", first[len("Scratch block: "):].partition(" + ")[0]).strip()
+    return texts
+
+
+def import_helptexts(lang):
+    """The help texts file of a language, read from the docstrings of its facade (one-time conversion).
+
+    Every unit of the template gets the text of the facade as target; the state is ``translated`` (``final`` and
+    approved if ``HELP_APPROVED``). Raises ``ValueError`` listing every docstring that does not fit the
+    structure of the English one."""
+    en_methods, en_docs = _english_docs()
+    lang_methods = _facade_methods(lang)
+    text = "\n".join(m.docstring or "" for ms in lang_methods.values() for m in ms.values())
+    types = set(helptexts._TYPE_WORDS) | set(re.findall(r"^ {8}\w+ : (.+)$", text, re.M))
+    names = _help_names(lang)
+    scratch_texts = _scratch_texts(lang)
+    targets, notes, errors, flagged = {}, {}, [], set()
+    type_map = {}
+
+    def fail(where, text):
+        errors.append(f"{where}: {text}")
+
+    for prefix, core, kinds in help_layout(en_methods, en_docs):
+        parsed = []
+        for kind in kinds:
+            m = lang_methods[kind].get(core)
+            where = f"{lang} {kind} {core}"
+            if m is None or m.docstring is None:
+                fail(where, "no method or no docstring")
+                continue
+            try:
+                parsed.append((helptexts.parse_docstring(m.docstring, types), m))
+            except helptexts.DocError as e:
+                fail(where, str(e))
+        if len(parsed) != len(kinds):
+            continue
+        if len(parsed) == 2 and parsed[0][0] != parsed[1][0]:
+            fail(f"{lang} {core}", "the sprite and the stage help text differ, but the English ones are the same")
+            continue
+        d, m = parsed[0]
+        en, en_args = en_docs[kinds[0]][core], en_methods[kinds[0]][core].args
+        if d.scratch is None and en.details is not None and d.details is None and d.description:
+            paragraphs = d.description.split("\n\n")
+            cut = en.description.count("\n\n") + 1
+            d.description, d.details = "\n\n".join(paragraphs[:cut]), "\n\n".join(paragraphs[cut:]) or None
+        for field in ("description", "details"):
+            if (getattr(en, field) is None) != (getattr(d, field) is None):
+                fail(f"{lang} {core}", f"{field}: English and {lang} differ in having one")
+            elif getattr(en, field) is not None:
+                targets[f"{prefix}/{field}"] = getattr(d, field)
+        if en.scratch is not None and d.description and scratch_texts.get(core) and d.description.split("\n\n")[0].replace("\n", " ") == scratch_texts[core]:
+            flagged.add(f"{prefix}/description")
+        if len(en.params) != len(d.params):
+            fail(f"{lang} {core}", "different number of parameters")
+        for pe, pl in zip(en.params, d.params):
+            if pl.name != _arg_name(en_args, m.args, pe.name):
+                fail(f"{lang} {core}", f"parameter {pl.name!r} is not the parameter {pe.name!r} of the English method")
+            if (pe.type is None) != (pl.type is None) or (pe.description is None) != (pl.description is None):
+                fail(f"{lang} {core}", f"parameter {pe.name}: type or description missing or added")
+            if pe.type and type_map.setdefault(pe.type, pl.type) != pl.type:
+                fail(f"{lang} {core}", f"the type {pe.type!r} is {pl.type!r} here, but {type_map[pe.type]!r} elsewhere")
+            if pe.description is not None:
+                targets[f"{prefix}/param/{pe.name}"] = pl.description
+        if (en.returns is None) != (d.returns is None):
+            fail(f"{lang} {core}", "Returns in English and not in the language, or the other way round")
+        elif en.returns:
+            if (en.returns.type is None) != (d.returns.type is None) or (en.returns.description is None) != (d.returns.description is None):
+                fail(f"{lang} {core}", "the Returns section has another shape")
+            else:
+                if en.returns.type and type_map.setdefault(en.returns.type, d.returns.type) != d.returns.type:
+                    fail(f"{lang} {core}", f"the type {en.returns.type!r} is translated in two ways")
+                if en.returns.description is not None:
+                    targets[f"{prefix}/returns"] = d.returns.description
+    for t, translated in type_map.items():
+        targets[f"type/{t}"] = translated
+    if errors:
+        raise ValueError("\n".join(errors))
+    units = []
+    for info in help_units():
+        target = targets.get(info.id)
+        other = [HELP_ORIGIN.get(lang, HELP_ORIGIN_DEFAULT)] if target is not None else []
+        if info.id in flagged:
+            other.append(HELP_SCRATCH_COMMENT)
+        unit = make_unit(info.id, info.source, target, HELP_APPROVED and info.id not in flagged,
+                         [help_note(info, names, other)])
+        if info.id in flagged:
+            _set_state(unit, "needs-translation", False)
+        units.append(unit)
+    return make_file("helptexts", lang, units)
+
+
+def help_docstrings(lang):
+    """The docstrings of a language as the units of helptexts.xlf produce them.
+
+    Returns ``({kind: {method name: text}}, errors)``. Untranslated units (no target) give the English text.
+    The Scratch line is not a unit: it is kept as the facade has it now, at the same place (or left out)."""
+    en_methods, en_docs = _english_docs()
+    lang_methods = _facade_methods(lang)
+    path = language_path(lang, "helptexts")
+    units = {u.id: u for u in i18n.read_xliff(path).units} if os.path.isfile(path) else {}
+
+    def tr(uid, source):
+        unit = units.get(uid)
+        return unit.target.strip() if unit is not None and unit.target and unit.target.strip() else source
+
+    result = {kind: {} for kind in CLASSES}
+    errors = []
+    for prefix, core, kinds in help_layout(en_methods, en_docs):
+        for kind in kinds:
+            m = lang_methods[kind].get(core)
+            if m is None or m.docstring is None:
+                errors.append(f"{lang} {kind}: the method for '{core}' is missing or has no docstring.")
+                continue
+            try:
+                current = helptexts.parse_docstring(m.docstring)
+            except helptexts.DocError as e:
+                errors.append(f"{lang} {kind} {m.name}: the docstring does not have the expected layout: {e}.")
+                continue
+            en, en_args = en_docs[kind][core], en_methods[kind][core].args
+            description = tr(f"{prefix}/description", en.description) if en.description else None
+            details = tr(f"{prefix}/details", en.details) if en.details else None
+            doc = helptexts.Doc(description, current.scratch, details)
+            if current.scratch is None:  # no Scratch line: the paragraphs follow each other
+                doc.description = "\n\n".join(p for p in (description, details) if p) or None
+                doc.details = None
+            for p in en.params:
+                doc.params.append(helptexts.Param(
+                    _arg_name(en_args, m.args, p.name), tr(f"type/{p.type}", p.type) if p.type else None,
+                    tr(f"{prefix}/param/{p.name}", p.description) if p.description is not None else None))
+            if en.returns:
+                r = en.returns
+                doc.returns = helptexts.Returns(tr(f"type/{r.type}", r.type) if r.type is not None else None,
+                                                tr(f"{prefix}/returns", r.description) if r.description is not None else None)
+            result[kind][m.name] = helptexts.render_docstring(doc)
+    return result, errors
+
+
+def apply_helptexts(lang):
+    """Write the help texts of a language into its facade files. Returns (messages about changed files, errors)."""
+    docs, errors = help_docstrings(lang)
+    if errors:
+        return [], errors
+    changed = []
+    for kind, path in facade_files(lang).items():
+        with open(path, encoding="utf-8", newline="") as f:
+            source = f.read()
+        methods = helptexts.read_methods(source)
+        new = {name: text for name, text in docs[kind].items() if methods[name].docstring != text}
+        if new:
+            with open(path, "w", encoding="utf-8", newline="") as f:
+                f.write(helptexts.replace_docstrings(source, new))
+            changed.append(f"{_shown(path)}: {len(new)} help text(s) written")
+    return changed, errors
+
+
+def check_helptexts(lang, report):
+    path = language_path(lang, "helptexts")
+    xliff = _read_xliff(path, report)
+    if xliff is None:
+        return
+    units = _check_file(path, lang, "helptexts", xliff, _template("helptexts", report), report)
+    for uid, unit in units.items():
+        if uid.startswith("type/") and unit.target and "\n" in unit.target.strip():
+            report.error(path, None, f"unit '{uid}': a type must be on one line.")
+    try:
+        docs, errors = help_docstrings(lang)
+        current = _facade_methods(lang)
+    except ImportError:
+        return  # check_methods reports it
+    except ValueError as e:
+        report.error(path, None, str(e))
+        return
+    for text in errors:
+        report.error(path, None, text)
+    if errors:
+        return
+    differing = [f"{kind} {name}" for kind in CLASSES for name, text in docs[kind].items()
+                 if next(m for m in current[kind].values() if m.name == name).docstring != text]
+    if differing:
+        report.warn(path, None, f"{len(differing)} help text(s) in the facade code differ from helptexts.xlf (will "
+                    "be applied after the merge): " + _some(differing, 10))
+
+
 def _open_units(lang, report):
     """The units of the XLIFF files that need work: {table: [(kind, unit)]}."""
     result = {}
@@ -668,6 +1047,22 @@ def _open_units(lang, report):
     return result
 
 
+def _todo_helptexts(entries):
+    """The open help text units, one line per method: ``prefix: [state] unit, unit; [state] unit``."""
+    groups = {}
+    for kind, unit in entries:
+        parts = unit.id.split("/")
+        if parts[0] == "type":
+            prefix, item = "types", unit.id[len("type/"):]
+        elif parts[0] in CLASSES:
+            prefix, item = "/".join(parts[:2]), "/".join(parts[2:])
+        else:
+            prefix, item = parts[0], "/".join(parts[1:])
+        groups.setdefault(prefix, {}).setdefault(kind, []).append(item)
+    return [f"  {prefix}: " + "; ".join(f"[{kind}] " + ", ".join(items) for kind, items in states.items())
+            for prefix, states in groups.items()]
+
+
 def todo(lang):
     """What needs work in a language, as text lines.
 
@@ -678,6 +1073,10 @@ def todo(lang):
     out = []
     for table, entries in _open_units(lang, report).items():
         out.append(f"{table}.xlf: {len(entries)} open")
+        if table == "helptexts":
+            out += _todo_helptexts(entries)
+            out.append("")
+            continue
         for kind, unit in entries:
             line = f"  [{kind}] {unit.id}"
             if unit.target and unit.target.strip():
@@ -693,7 +1092,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="python -m pystage.l10n.review", description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
     for name, text in (("check", "check the files of a language (or 'all')"),
-                       ("apply", "rename the facade methods to the names in methods.xlf (a released language only with --force)"),
+                       ("apply", "write the translations into the facade code: rename the methods to the names in methods.xlf "
+                                 "(a released language only with --force) and write the help texts of helptexts.xlf"),
                        ("todo", "list the units and rows that still need a review (or translation)"),
                        ("update", "regenerate the templates from the English source and bring the language "
                                   "files in line: new units are added, removed ones dropped, changed sources "
@@ -707,6 +1107,9 @@ def main(argv=None):
         if name == "apply":
             p.add_argument("--force", action="store_true",
                            help="rename the methods of a released language, too (breaks the programs of its users)")
+            only = p.add_mutually_exclusive_group()
+            only.add_argument("--names-only", action="store_true", help="only rename the methods")
+            only.add_argument("--helptexts-only", action="store_true", help="only write the help texts")
     args = parser.parse_args(argv)
     langs = languages() if args.lang == "all" and args.command != "apply" else [args.lang]
     status = 0
@@ -743,15 +1146,22 @@ def main(argv=None):
             else:
                 print(f"{lang}: the files are fine.")
     elif args.command == "apply":
-        renames, errors = apply(args.lang, args.force)
+        renames, errors = [], []
+        if not args.helptexts_only:
+            renames, errors = apply(args.lang, args.force)
         for text in renames:
             print("Renamed " + text)
+        written = []
+        if not errors and not args.names_only:
+            written, errors = apply_helptexts(args.lang)
+        for text in written:
+            print("Wrote " + text)
         for text in errors:
             print("Error: " + text)
         if errors:
             status = 1
-        elif not renames:
-            print("Nothing to do, the code already uses the names of methods.xlf.")
+        elif not renames and not written:
+            print("Nothing to do, the code already has the names and help texts of the XLIFF files.")
     else:
         for lang in langs:
             print(f"== {lang} ==")

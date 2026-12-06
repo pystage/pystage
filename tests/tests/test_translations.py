@@ -1,6 +1,7 @@
 """The translation tables must be consistent (see TRANSLATING.md)."""
 import importlib
 import os
+import re
 
 import pytest
 
@@ -393,3 +394,259 @@ def test_apply_command_line(tmp_path, monkeypatch, capsys):
     _rename_in_xlf(data / "de" / "methods.xlf", _xlf_name("de", "sprite", "motion_movesteps"), "gehe_los")
     assert review.main(["apply", "de"]) == 1
     assert "released language" in capsys.readouterr().out
+
+
+##
+# Help texts (helptexts.xlf)
+#
+
+from pystage.l10n import helptexts
+
+
+def _patch_facades(tmp_path, monkeypatch):
+    facades = _copy_facades(tmp_path, monkeypatch)
+    monkeypatch.setattr(review, "facade_files", lambda lang: {k: str(facades / lang / f"{k}.py") for k in review.CLASSES})
+    return facades
+
+
+def _help_unit(lang, uid):
+    return {u.id: u for u in i18n.read_xliff(review.language_path(lang, "helptexts")).units}[uid]
+
+
+def _set_target(path, uid, target, state="translated"):
+    xliff = i18n.read_xliff(str(path))
+    unit = next(u for u in xliff.units if u.id == uid)
+    unit.target = target
+    unit.target_attrs = [("state", state)] if target is not None else []
+    review.write_xliff(str(path), xliff)
+
+
+@pytest.mark.parametrize("lang", ["en", "de", "lt"])
+def test_docstrings_parse_and_render_exactly(lang):
+    for path in review.facade_files(lang).values():
+        with open(path, encoding="utf-8") as f:
+            source = f.read()
+        methods = helptexts.read_methods(source)
+        assert len(methods) in (190, 126)
+        for m in methods.values():
+            assert helptexts.render_docstring(helptexts.parse_docstring(m.docstring)) == m.docstring, m.name
+        # the source text of the literals is reproduced, too
+        assert helptexts.replace_docstrings(source, {n: m.docstring for n, m in methods.items()}) == source
+
+
+def test_helptext_template_layout():
+    template = i18n.read_xliff(os.path.join(review.DATA_DIR, "helptexts.xlf"))
+    ids = [u.id for u in template.units]
+    assert len(ids) == len(set(ids)) == 492
+    assert all(u.target is None for u in template.units)
+    assert not any("scratch" in i for i in ids)  # the Scratch line is not translated on Weblate
+    assert {"type/number", "type/str or int", "control_create_clone_of_sprite/description",
+            "control_create_clone_of_sprite/param/sprite", "operator_round/details", "data_itemoflist/returns"} <= set(ids)
+    # sprite and stage text differ in English: class-specific units
+    assert "sprite/control_stop_other/description" in ids and "stage/pen_clear/description" in ids
+    assert "control_stop_other/description" not in ids and "control_stop_all/description" in ids
+    unit = next(u for u in template.units if u.id == "control_create_clone_of_sprite/param/sprite")
+    assert unit.notes[0][1] == "Method: create_clone_of_sprite\nParameter: sprite\nUsed in: sprite and stage."
+
+
+@pytest.mark.parametrize("lang", ["de", "lt"])
+def test_conversion_is_lossless(lang, tmp_path, monkeypatch):
+    # the committed file is what the conversion of the facade makes of its docstrings ...
+    path = review.language_path(lang, "helptexts")
+    assert review.format_xliff(review.import_helptexts(lang)).encode("utf-8") == open(path, "rb").read()
+    # ... and applying it reproduces the facade files byte for byte
+    facades = _patch_facades(tmp_path, monkeypatch)
+    before = {k: (facades / lang / f"{k}.py").read_bytes() for k in review.CLASSES}
+    assert review.apply_helptexts(lang) == ([], [])
+    assert before == {k: (facades / lang / f"{k}.py").read_bytes() for k in review.CLASSES}
+    docs, errors = review.help_docstrings(lang)
+    assert not errors and (len(docs["sprite"]), len(docs["stage"])) == (190, 126)
+
+
+def test_converted_units_are_not_approved():
+    assert review.HELP_APPROVED is False
+    for lang in ("de", "lt"):
+        units = i18n.read_xliff(review.language_path(lang, "helptexts")).units
+        assert not any(u.approved for u in units)
+        assert all(u.state in ("translated", "needs-translation") for u in units)
+    notes = _help_unit("de", "type/number").notes[0][1]
+    assert notes.startswith("Origin: written with AI assistance together with the English text.")
+    assert _help_unit("lt", "type/number").notes[0][1].startswith("Origin: machine translation (AI), please check")
+    assert _help_unit("de", "type/number").target == "Zahl" and _help_unit("lt", "type/Sprite").target == "Veikėjas"
+    # a Lithuanian description that is only the text of the Scratch block asks for a real description
+    unit = _help_unit("lt", "operator_join/description")
+    assert unit.target == "sujunk %1 ir %2" and unit.state == "needs-translation"
+    assert "Method: sujunk" in unit.notes[0][1]
+    assert _help_unit("de", "operator_join/description").state == "translated"
+
+
+def test_apply_writes_helptexts_and_keeps_scratch_lines(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _patch_facades(tmp_path, monkeypatch)
+    path = data / "de" / "helptexts.xlf"
+    _set_target(path, "control_stop_all/description", "Stoppt alles, wirklich alles.")
+    _set_target(path, "control_wait/param/secs", "Die Wartezeit in Sekunden.")
+    _set_target(path, "type/number", "Nummer")
+    before = (facades / "de" / "stage.py").read_text(encoding="utf-8")
+    changed, errors = review.apply_helptexts("de")
+    assert not errors and len(changed) == 2
+    for kind in review.CLASSES:
+        source = (facades / "de" / f"{kind}.py").read_text(encoding="utf-8")
+        assert '"""Stoppt alles, wirklich alles.\n\n        Scratch-Block: stoppe [alles v]\n        """' in source
+        assert "secs : Nummer\n            Die Wartezeit in Sekunden." in source
+    # only these docstrings changed, the code and the Scratch lines did not
+    after = (facades / "de" / "stage.py").read_text(encoding="utf-8")
+    assert after.count("\n") == before.count("\n")
+    assert review.apply_helptexts("de") == ([], [])  # nothing left to do
+
+
+def test_apply_helptexts_falls_back_to_english(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _patch_facades(tmp_path, monkeypatch)
+    path = data / "lt" / "helptexts.xlf"
+    _set_target(path, "control_stop_all/description", None)
+    _set_target(path, "type/skaičius".replace("skaičius", "number"), "")
+    review.apply_helptexts("lt")
+    source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
+    assert '"""Stops all scripts of all sprites and the stage, removes all clones, and stops all sounds.\n\n' \
+           '        Scratch blokas: sustok [visiškai v]' in source
+    assert "secs : number\n" in source and "secs : skaičius" not in source
+    # a method without Scratch line in the facade does not get one
+    assert "Scratch blokas: sujunk" not in source and "Scratch blokas: (sujunk" not in source
+
+
+def test_apply_helptexts_joins_paragraphs_without_scratch_line(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _patch_facades(tmp_path, monkeypatch)
+    _set_target(data / "lt" / "helptexts.xlf", "operator_round/details", "Kitas tekstas.")
+    review.apply_helptexts("lt")
+    source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
+    assert '"""suapvalinta %1\n\n        Kitas tekstas.\n\n        Parameters' in source
+
+
+def test_apply_command_line_helptexts_flags(tmp_path, monkeypatch, capsys):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _patch_facades(tmp_path, monkeypatch)
+    _rename_in_xlf(data / "lt" / "methods.xlf", _xlf_name("lt", "sprite", "motion_movesteps"), "testinis_pavadinimas")
+    _set_target(data / "lt" / "helptexts.xlf", "control_stop_all/description", "Sustabdo viską.")
+    assert review.main(["apply", "lt", "--helptexts-only"]) == 0
+    source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
+    assert "Sustabdo viską." in source and "testinis_pavadinimas" not in source
+    _set_target(data / "lt" / "helptexts.xlf", "control_stop_all/description", "Sustabdo viską!")
+    assert review.main(["apply", "lt", "--names-only"]) == 0
+    source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
+    assert "testinis_pavadinimas" in source and "Sustabdo viską!" not in source
+
+
+def test_apply_helptexts_for_stable_language_keeps_names(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    facades = _patch_facades(tmp_path, monkeypatch)
+    _set_target(data / "de" / "helptexts.xlf", "control_stop_all/description", "Alles stoppen.")
+    assert review.main(["apply", "de"]) == 0
+    assert "Alles stoppen." in (facades / "de" / "sprite.py").read_text(encoding="utf-8")
+
+
+def test_check_notes_pending_helptexts(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    assert not any("help text" in w for w in review.check("lt").warnings)
+    _set_target(data / "lt" / "helptexts.xlf", "control_stop_all/description", "Sustabdo viską.")
+    _set_target(data / "lt" / "helptexts.xlf", "type/bool", "taip/ne")
+    report = review.check("lt")
+    assert not report.errors
+    note = next(w for w in report.warnings if "help text" in w)
+    assert "will be applied after the merge" in note and "helptexts.xlf" in note
+    assert re.search(r"\b\d+ help text\(s\)", note)
+
+
+def test_check_reports_bad_helptexts(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "helptexts.xlf"
+    _set_target(path, "type/bool", "taip\nne")
+    text = path.read_text(encoding="utf-8").replace('id="control_stop_all/description" resname="control_stop_all/description"',
+                                                    'id="control_stop_all/summary" resname="control_stop_all/summary"')
+    path.write_text(text, encoding="utf-8")
+    errors = "\n".join(review.check("lt").errors)
+    assert "a type must be on one line" in errors
+    assert "unit 'control_stop_all/summary': does not exist in the template" in errors
+
+
+def test_check_reports_stale_helptext_template(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    (data / "helptexts.xlf").unlink()
+    assert any("template is missing" in e for e in review.check("de").errors)
+    review.update()
+    assert not review.check("de").errors
+
+
+def test_update_marks_changed_english_helptext(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "helptexts.xlf"
+    text = path.read_text(encoding="utf-8")
+    old = "Stops all scripts of all sprites and the stage, removes all clones, and stops all sounds."
+    assert old in text
+    path.write_text(text.replace(old, "Stops all scripts.", 1), encoding="utf-8")
+    assert any("English changed" in e for e in review.check("lt").errors)
+    review.update("lt")
+    units = {u.id: u for u in i18n.read_xliff(str(path)).units}
+    unit = units["control_stop_all/description"]
+    assert unit.source == old and unit.state == "needs-review-translation" and not unit.approved and unit.target
+    assert units["control_wait/description"].state == "translated"
+    assert review.update("lt") == [] and not review.check("lt").errors
+
+
+def test_update_adds_and_removes_helptext_units(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "helptexts.xlf"
+    xliff = i18n.read_xliff(str(path))
+    xliff.units = [u for u in xliff.units if u.id != "control_wait/description"]
+    stray = review.make_unit("control_wait/gone", "x")
+    xliff.units.append(stray)
+    review.write_xliff(str(path), xliff)
+    changed = review.update("lt")
+    assert str(path) in changed
+    units = {u.id: u for u in i18n.read_xliff(str(path)).units}
+    assert "control_wait/gone" not in units
+    assert units["control_wait/description"].target is None
+    assert units["control_wait/description"].notes[0][1].startswith("Method: ")  # notes are generated
+    assert len(units) == 492
+
+
+def test_update_keeps_translation_when_unit_ids_split(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "lt" / "helptexts.xlf"
+    xliff = i18n.read_xliff(str(path))
+    target = next(u for u in xliff.units if u.id == "sprite/pen_clear/description").target
+    unit = next(u for u in xliff.units if u.id == "sprite/pen_clear/description")
+    unit.attrs = [(k, "pen_clear/description" if k in ("id", "resname") else v) for k, v in unit.attrs]
+    review.write_xliff(str(path), xliff)
+    review.update("lt")
+    units = {u.id: u for u in i18n.read_xliff(str(path)).units}
+    assert units["sprite/pen_clear/description"].target == target
+    assert "pen_clear/description" not in units
+
+
+def test_normalize_covers_helptexts(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    path = data / "de" / "helptexts.xlf"
+    original = path.read_bytes()
+    path.write_bytes(original.replace(b"\n        <note", b"\n          <note", 1))
+    assert review.normalize("de") == [str(path)]
+    assert path.read_bytes() == original
+
+
+def test_todo_groups_helptexts_per_method(tmp_path, monkeypatch):
+    data = _copy_data(tmp_path, monkeypatch)
+    _set_target(data / "lt" / "helptexts.xlf", "control_wait/description", None)
+    out = "\n".join(review.todo("lt"))
+    assert "helptexts.xlf: 492 open" in out
+    assert "  control_wait: [untranslated] description; [to review] param/secs" in out
+    assert "  types: [to review] None," in out
+    assert "  sprite/pen_clear: " in out and "[needs-translation] description" in out
+
+
+def test_facade_helptext_methods_match_core_names():
+    from pystage.l10n.api import _get_core_names
+    for lang in ("en", "de", "lt"):
+        for kind, methods in review._facade_methods(lang).items():
+            cls = review._facade(lang)[kind]
+            assert {m.name: m.core for m in methods.values()} == {n: c for n, c in _get_core_names(cls).items() if n != "__init__"}
