@@ -91,7 +91,7 @@ class Figur():
     def ändere_variable_um(self, name, value):
         """Ändert den Wert einer Variable um die angegebene Zahl. Die Variable muss eine Zahl enthalten.
 
-        Scratch-Block: ändere (Variable) um (1)
+        Scratch-Block: ändere (meine Variable) um (1)
 
         Parameters
         ----------
@@ -105,7 +105,7 @@ class Figur():
     def verstecke_variable(self, name):
         """Versteckt den Monitor einer Variable auf der Bühne.
 
-        Scratch-Block: verstecke Variable (Variable)
+        Scratch-Block: verstecke Variable (meine Variable)
 
         Parameters
         ----------
@@ -117,7 +117,7 @@ class Figur():
     def setze_variable(self, name, value):
         """Setzt eine Variable auf einen neuen Wert.
 
-        Scratch-Block: setze (Variable) auf (0)
+        Scratch-Block: setze (meine Variable) auf (0)
 
         Parameters
         ----------
@@ -131,7 +131,7 @@ class Figur():
     def zeige_variable(self, name):
         """Zeigt den Monitor einer Variable auf der Bühne, damit ihr Wert zu sehen ist.
 
-        Scratch-Block: zeige Variable (Variable)
+        Scratch-Block: zeige Variable (meine Variable)
 
         Parameters
         ----------
@@ -143,7 +143,7 @@ class Figur():
     def gib_variable(self, name):
         """Gibt den Wert einer Variable zurück.
 
-        Scratch-Block: (Variable)
+        Scratch-Block: (meine Variable)
 
         Parameters
         ----------
@@ -184,7 +184,7 @@ class Figur():
     def wenn_das_bühnenbild_wechselt_zu(self, backdrop, generator_function, name='', no_refresh=False):
         """Führt den Code aus, wenn die Bühne zu dem angegebenen Bühnenbild wechselt.
 
-        Scratch-Block: Wenn das Bühnenbild zu [Bühnenbild1 v] wechselt
+        Scratch-Block: Wenn das Bühnenbild zu [backdrop1 v] wechselt
 
         Parameters
         ----------
@@ -632,7 +632,7 @@ class Figur():
     def setze_größe_auf(self, percent):
         """Setzt die Größe der Figur in Prozent. 100 ist die normale Größe.
 
-        Scratch-Block: setze Größe auf (100) %
+        Scratch-Block: setze Größe auf (100)
 
         Parameters
         ----------
@@ -663,7 +663,7 @@ class Figur():
     def wechsle_zu_bühnenbild(self, backdrop):
         """Wechselt zu einem anderen Bühnenbild.
 
-        Scratch-Block: wechsle zu Bühnenbild (Bühnenbild1 v)
+        Scratch-Block: wechsle zu Bühnenbild (backdrop1 v)
 
         Parameters
         ----------
@@ -696,7 +696,7 @@ class Figur():
     def wechsle_zu_kostüm(self, costume):
         """Wechselt zu einem anderen Kostüm der Figur.
 
-        Scratch-Block: wechsle zu Kostüm (Kostüm2)
+        Scratch-Block: wechsle zu Kostüm (costume2)
 
         Parameters
         ----------
@@ -774,7 +774,7 @@ class Figur():
 
         Das Skript wartet, bis das Gleiten beendet ist.
 
-        Scratch-Block: gleite in (1) Sek. zu x: (0) y: (0)
+        Scratch-Block: gleite in (1) Sek. zu x:(0) y:(0)
 
         Parameters
         ----------
@@ -1383,7 +1383,7 @@ class Figur():
     def farbe_berührt(self, sprite_color, color):
         """Prüft, ob eine Farbe der Figur eine andere Farbe auf der Bühne berührt.
 
-        Scratch-Block: Farbe (Farbe) berührt (Farbe)?
+        Scratch-Block: Farbe (color) berührt (color)?
 
         Parameters
         ----------
@@ -1546,7 +1546,7 @@ class Figur():
 
         Dies ist nur ein Platzhalter: Das Mikrofon wird nicht unterstützt, deshalb ist der Wert immer -1.
 
-        Scratch-Block: (Lautstärke::sensing)
+        Scratch-Block: (Lautstärke)
 
         Returns
         -------
@@ -1696,7 +1696,7 @@ class Figur():
     def gib_variable_von(self, variable, sprite='_stage_'):
         """Gibt den Wert einer Variable einer Figur oder der Bühne zurück.
 
-        Scratch-Block: ([Variable v] von (Figur v))
+        Scratch-Block: ([variable v] von (Figur v))
 
         Parameters
         ----------
@@ -1799,7 +1799,7 @@ class Figur():
     def wird_farbe_berührt(self, color):
         """Prüft, ob die Figur eine Farbe auf der Bühne berührt.
 
-        Scratch-Block: wird Farbe (Farbe) berührt?
+        Scratch-Block: wird Farbe (color) berührt?
 
         Parameters
         ----------
@@ -1912,7 +1912,7 @@ class Figur():
     def spiele_klang(self, name, loop=0):
         """Startet das Abspielen eines Klangs. Das Skript wartet nicht, bis der Klang zu Ende ist.
 
-        Scratch-Block: spiele Klang (Pop v)
+        Scratch-Block: spiele Klang (pop v)
 
         Parameters
         ----------
@@ -1926,7 +1926,7 @@ class Figur():
     def spiele_klang_ganz(self, name):
         """Spielt einen Klang ab und wartet, bis er zu Ende ist.
 
-        Scratch-Block: spiele Klang (Pop v) ganz
+        Scratch-Block: spiele Klang (pop v) ganz
 
         Parameters
         ----------
@@ -1962,7 +1962,7 @@ class Figur():
     def setze_lautstärke_auf(self, value):
         """Setzt die Lautstärke der Klänge der Figur. 100 ist am lautesten, 0 ist still.
 
-        Scratch-Block: setze Lautstärke auf (100)%
+        Scratch-Block: setze Lautstärke auf (100) %
 
         Parameters
         ----------
@@ -2018,7 +2018,7 @@ class Figur():
     def füge_zu_liste_hinzu(self, name, item):
         """Fügt ein Element am Ende einer Liste hinzu.
 
-        Scratch-Block: füge [Ding] zu [meine Liste v] hinzu
+        Scratch-Block: füge [Ding] zu [my list v] hinzu
 
         Parameters
         ----------
@@ -2032,7 +2032,7 @@ class Figur():
     def lösche_element_aus_liste(self, name, index):
         """Löscht ein Element einer Liste.
 
-        Scratch-Block: lösche (1) aus [meine Liste v]
+        Scratch-Block: lösche (1) aus [my list v]
 
         Parameters
         ----------
@@ -2046,7 +2046,7 @@ class Figur():
     def lösche_alles_aus_liste(self, name):
         """Löscht alle Elemente einer Liste.
 
-        Scratch-Block: lösche alles aus [meine Liste v]
+        Scratch-Block: lösche alles aus [my list v]
 
         Parameters
         ----------
@@ -2058,7 +2058,7 @@ class Figur():
     def füge_in_liste_ein(self, name, item, index):
         """Fügt ein Element an einer Stelle in eine Liste ein.
 
-        Scratch-Block: füge [Ding] bei (1) in [meine Liste v] ein
+        Scratch-Block: füge [Ding] bei (1) in [my list v] ein
 
         Parameters
         ----------
@@ -2074,7 +2074,7 @@ class Figur():
     def ersetze_element_von_liste(self, name, index, item):
         """Ersetzt ein Element einer Liste durch ein anderes.
 
-        Scratch-Block: ersetze Element (1) von [meine Liste v] durch [Ding]
+        Scratch-Block: ersetze Element (1) von [my list v] durch [Ding]
 
         Parameters
         ----------
@@ -2090,7 +2090,7 @@ class Figur():
     def element_von_liste(self, name, index):
         """Gibt ein Element einer Liste zurück.
 
-        Scratch-Block: (Element (1) von [meine Liste v])
+        Scratch-Block: (Element (1) von [my list v])
 
         Parameters
         ----------
@@ -2108,7 +2108,7 @@ class Figur():
     def nummer_in_liste(self, name, item):
         """Gibt die Stelle eines Elements in einer Liste zurück.
 
-        Scratch-Block: (Nummer von [Ding] in [meine Liste v])
+        Scratch-Block: (Nummer von [Ding] in [my list v])
 
         Parameters
         ----------
@@ -2127,7 +2127,7 @@ class Figur():
     def länge_von_liste(self, name):
         """Gibt die Anzahl der Elemente einer Liste zurück.
 
-        Scratch-Block: (Länge von [meine Liste v])
+        Scratch-Block: (Länge von [my list v])
 
         Parameters
         ----------
@@ -2143,7 +2143,7 @@ class Figur():
     def liste_enthält(self, name, item):
         """Prüft, ob eine Liste ein Element enthält.
 
-        Scratch-Block: <[meine Liste v] enthält [Ding]?>
+        Scratch-Block: <[my list v] enthält [Ding]?>
 
         Parameters
         ----------
@@ -2177,7 +2177,7 @@ class Figur():
     def zeige_liste(self, name):
         """Zeigt die Liste auf der Bühne an.
 
-        Scratch-Block: zeige Liste [meine Liste v]
+        Scratch-Block: zeige Liste [my list v]
 
         Parameters
         ----------
@@ -2189,7 +2189,7 @@ class Figur():
     def verstecke_liste(self, name):
         """Versteckt die Liste auf der Bühne.
 
-        Scratch-Block: verstecke Liste [meine Liste v]
+        Scratch-Block: verstecke Liste [my list v]
 
         Parameters
         ----------
@@ -2219,7 +2219,7 @@ class Figur():
     def verbinde(self, string1, string2):
         """Verbindet zwei Texte zu einem.
 
-        Scratch-Block: (verbinde [Apfel] und [Birne])
+        Scratch-Block: (verbinde [Apfel] und [Banane])
 
         Parameters
         ----------
@@ -2237,7 +2237,7 @@ class Figur():
     def zeichen_von(self, letter, string):
         """Gibt einen Buchstaben eines Textes zurück.
 
-        Scratch-Block: (Zeichen (1) von [Welt])
+        Scratch-Block: (Zeichen (1) von [Apfel])
 
         Parameters
         ----------
@@ -2256,7 +2256,7 @@ class Figur():
     def länge_von(self, string):
         """Gibt die Anzahl der Buchstaben eines Textes zurück.
 
-        Scratch-Block: (Länge von [Welt])
+        Scratch-Block: (Länge von [Apfel])
 
         Parameters
         ----------
@@ -2272,7 +2272,7 @@ class Figur():
     def enthält(self, string1, string2):
         """Prüft, ob ein Text einen anderen Text enthält.
 
-        Scratch-Block: <[Apfel] enthält [A]?>
+        Scratch-Block: <[Apfel] enthält [a]?>
 
         Groß- und Kleinschreibung wird ignoriert.
 

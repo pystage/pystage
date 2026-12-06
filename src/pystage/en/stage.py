@@ -1484,7 +1484,7 @@ class Stage():
     def letter_of(self, letter, string):
         """Gives one letter of a text.
 
-        Scratch block: (letter (1) of [world])
+        Scratch block: (letter (1) of [apple])
 
         Parameters
         ----------
@@ -1503,7 +1503,7 @@ class Stage():
     def length_of(self, string):
         """Gives the number of letters of a text.
 
-        Scratch block: (length of [world])
+        Scratch block: (length of [apple])
 
         Parameters
         ----------

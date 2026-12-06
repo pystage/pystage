@@ -91,7 +91,7 @@ class Veikėjas():
     def padidink_kintamąjį(self, name, value):
         """Pakeičia kintamojo reikšmę nurodytu skaičiumi. Kintamajame turi būti skaičius.
 
-        Scratch blokas: (kintamasis) padidink (1)
+        Scratch blokas: (mano kintamasis) padidink (1)
 
         Parameters
         ----------
@@ -105,7 +105,7 @@ class Veikėjas():
     def slėpk_kintamąjį(self, name):
         """Paslepia kintamojo monitorių scenoje.
 
-        Scratch blokas: slėpk (kintamasis)
+        Scratch blokas: slėpk (mano kintamasis)
 
         Parameters
         ----------
@@ -117,7 +117,7 @@ class Veikėjas():
     def nustatyk_kintamąjį_į(self, name, value):
         """Nustato naują kintamojo reikšmę.
 
-        Scratch blokas: (kintamasis) = (0)
+        Scratch blokas: (mano kintamasis) = (0)
 
         Parameters
         ----------
@@ -131,7 +131,7 @@ class Veikėjas():
     def rodyk_kintamąjį(self, name):
         """Parodo kintamojo monitorių scenoje, kad matytųsi jo reikšmė.
 
-        Scratch blokas: rodyk (kintamasis)
+        Scratch blokas: rodyk (mano kintamasis)
 
         Parameters
         ----------
@@ -143,7 +143,7 @@ class Veikėjas():
     def kintamasis(self, name):
         """Grąžina kintamojo reikšmę.
 
-        Scratch blokas: (kintamasis)
+        Scratch blokas: (mano kintamasis)
 
         Parameters
         ----------
@@ -184,7 +184,7 @@ class Veikėjas():
     def kai_fonas_perjungiamas_į(self, backdrop, generator_function, name='', no_refresh=False):
         """Vykdo kodą, kai scena persijungia į nurodytą foną.
 
-        Scratch blokas: kai fonas perjungiamas į [fonas1 v]
+        Scratch blokas: kai fonas perjungiamas į [backdrop1 v]
 
         Parameters
         ----------
@@ -663,7 +663,7 @@ class Veikėjas():
     def nustatyk_foną_į(self, backdrop):
         """Persijungia į kitą foną.
 
-        Scratch blokas: fonas = (fonas1 v)
+        Scratch blokas: fonas = (backdrop1 v)
 
         Parameters
         ----------
@@ -696,7 +696,7 @@ class Veikėjas():
     def nustatyk_kaukę_į(self, costume):
         """Persijungia į kitą veikėjo kaukę.
 
-        Scratch blokas: kaukė = (kaukė2)
+        Scratch blokas: kaukė = (costume2)
 
         Parameters
         ----------
@@ -927,6 +927,8 @@ class Veikėjas():
     def žiūrėk_į_atsitiktinę_kryptį(self):
         """Pasuka veikėją į atsitiktinę kryptį.
 
+        Scratch blokas: žiūrėk į (atsitiktinę kryptį v)
+
         Returns
         -------
         None
@@ -981,7 +983,7 @@ class Veikėjas():
     def pasisuk_kairėn_laipsnių(self, deg):
         """Pasuka veikėją nurodytu laipsnių skaičiumi į kairę (prieš laikrodžio rodyklę).
 
-        Scratch blokas: pasisuk @turnLeft (15) laipsnių
+        Scratch blokas: pasisuk ↺ (15) laipsnių
 
         Parameters
         ----------
@@ -993,7 +995,7 @@ class Veikėjas():
     def pasisuk_dešinėn_laipsnių(self, deg):
         """Pasuka veikėją nurodytu laipsnių skaičiumi į dešinę (pagal laikrodžio rodyklę).
 
-        Scratch blokas: pasisuk @turnRight (15) laipsnių
+        Scratch blokas: pasisuk ↻ (15) laipsnių
 
         Parameters
         ----------
@@ -1196,7 +1198,7 @@ class Veikėjas():
     def keisti_pieštuko_spalvą_į(self, color):
         """Nustato pieštuko spalvą.
 
-        Scratch blokas: keisti pieštuko spalvą į [spalva]
+        Scratch blokas: keisti pieštuko spalvą į [#ff0000]
 
         Parameters
         ----------
@@ -1381,7 +1383,7 @@ class Veikėjas():
     def spalva_liečia(self, sprite_color, color):
         """Patikrina, ar veikėjo spalva liečia kitą spalvą scenoje.
 
-        Scratch blokas: spalva (spalva) liečia (spalva)?
+        Scratch blokas: spalva (color) liečia (color)?
 
         Parameters
         ----------
@@ -1525,7 +1527,7 @@ class Veikėjas():
     def klavišas_paspaustas(self, key):
         """Patikrina, ar šiuo metu paspaustas klavišas.
 
-        Scratch blokas: (tarpas v) paspausta?
+        Scratch blokas: (tarpą v) paspausta?
 
         Parameters
         ----------
@@ -1694,7 +1696,7 @@ class Veikėjas():
     def kintamasis_iš(self, variable, sprite='_stage_'):
         """Grąžina veikėjo arba scenos kintamojo reikšmę.
 
-        Scratch blokas: ((veikėjas v) : [kintamasis v])
+        Scratch blokas: ((veikėjas v) : [variable v])
 
         Parameters
         ----------
@@ -1797,7 +1799,7 @@ class Veikėjas():
     def lieti_spalvą(self, color):
         """Patikrina, ar veikėjas liečia spalvą scenoje.
 
-        Scratch blokas: lieti spalvą (spalva)?
+        Scratch blokas: lieti spalvą (color)?
 
         Parameters
         ----------
@@ -1910,7 +1912,7 @@ class Veikėjas():
     def grok(self, name, loop=0):
         """Pradeda groti garsą. Scenarijus nelaukia, kol garsas baigsis.
 
-        Scratch blokas: grok (Pop v)
+        Scratch blokas: grok (pop v)
 
         Parameters
         ----------
@@ -1924,7 +1926,7 @@ class Veikėjas():
     def grok_kol_pasibaigs(self, name):
         """Sugroja garsą ir laukia, kol jis baigsis.
 
-        Scratch blokas: grok (Pop v) kol pasibaigs
+        Scratch blokas: grok (pop v) kol pasibaigs
 
         Parameters
         ----------
@@ -1960,7 +1962,7 @@ class Veikėjas():
     def nustatyk_garsumą_į(self, value):
         """Nustato veikėjo garsų garsumą. 100 yra pats garsiausias, 0 yra tyla.
 
-        Scratch blokas: garsumas = (100)%
+        Scratch blokas: garsumas = (100) %
 
         Parameters
         ----------
@@ -2016,6 +2018,8 @@ class Veikėjas():
     def pridėk_į_sąrašą(self, name, item):
         """Prideda elementą sąrašo gale.
 
+        Scratch blokas: pridėk [kažkas] į [my list v]
+
         Parameters
         ----------
         name : str
@@ -2027,6 +2031,8 @@ class Veikėjas():
 
     def ištrinti_iš_sąrašo(self, name, index):
         """Ištrina vieną sąrašo elementą.
+
+        Scratch blokas: ištrinti (1) iš [my list v]
 
         Parameters
         ----------
@@ -2040,6 +2046,8 @@ class Veikėjas():
     def ištrinti_visus_iš_sąrašo(self, name):
         """Ištrina visus sąrašo elementus.
 
+        Scratch blokas: ištrinti visus iš [my list v]
+
         Parameters
         ----------
         name : str
@@ -2049,6 +2057,8 @@ class Veikėjas():
 
     def į_sąrašo_vietą_įterpti(self, name, item, index):
         """Įterpia elementą į sąrašą nurodytoje vietoje.
+
+        Scratch blokas: į sąrašo [my list v] (1) vietą įterpti [kažkas]
 
         Parameters
         ----------
@@ -2064,6 +2074,8 @@ class Veikėjas():
     def sąrašo_vietai_priskirti(self, name, index, item):
         """Pakeičia sąrašo elementą kitu.
 
+        Scratch blokas: sąrašo [my list v] (1) vietai priskirti [kažkas]
+
         Parameters
         ----------
         name : str
@@ -2077,6 +2089,8 @@ class Veikėjas():
 
     def sąrašo_elementas_nr(self, name, index):
         """Pateikia vieną sąrašo elementą.
+
+        Scratch blokas: ([my list v] nr. (1))
 
         Parameters
         ----------
@@ -2093,6 +2107,8 @@ class Veikėjas():
 
     def vieta_sąraše(self, name, item):
         """Pateikia elemento vietą sąraše.
+
+        Scratch blokas: ([kažkas] vieta sąraše [my list v])
 
         Parameters
         ----------
@@ -2111,6 +2127,8 @@ class Veikėjas():
     def sąrašo_ilgis(self, name):
         """Pateikia sąrašo elementų skaičių.
 
+        Scratch blokas: ([my list v] ilgis)
+
         Parameters
         ----------
         name : str
@@ -2124,6 +2142,8 @@ class Veikėjas():
 
     def sąrašas_turi(self, name, item):
         """Pasako, ar sąraše yra elementas.
+
+        Scratch blokas: <[my list v] turi [kažkas]?>
 
         Parameters
         ----------
@@ -2157,6 +2177,8 @@ class Veikėjas():
     def rodyti_sąrašą(self, name):
         """Parodo sąrašą scenoje.
 
+        Scratch blokas: rodyti sąrašą [my list v]
+
         Parameters
         ----------
         name : str
@@ -2166,6 +2188,8 @@ class Veikėjas():
 
     def slėpti_sąrašą(self, name):
         """Paslepia sąrašą scenoje.
+
+        Scratch blokas: slėpti sąrašą [my list v]
 
         Parameters
         ----------
@@ -2195,6 +2219,8 @@ class Veikėjas():
     def sujunk(self, string1, string2):
         """Sujungia du tekstus į vieną.
 
+        Scratch blokas: (sujunk [obuolys] ir [bananas])
+
         Parameters
         ----------
         string1
@@ -2210,6 +2236,8 @@ class Veikėjas():
 
     def raidė_nr(self, letter, string):
         """Pateikia vieną teksto raidę.
+
+        Scratch blokas: ([obuolys] raidė nr. (1))
 
         Parameters
         ----------
@@ -2228,6 +2256,8 @@ class Veikėjas():
     def ilgis(self, string):
         """Pateikia teksto raidžių skaičių.
 
+        Scratch blokas: ([obuolys] ilgis)
+
         Parameters
         ----------
         string : str
@@ -2241,6 +2271,8 @@ class Veikėjas():
 
     def ar_turi(self, string1, string2):
         """Pasako, ar tekste yra kitas tekstas.
+
+        Scratch blokas: <ar [obuolys] turi [o]?>
 
         Didžiosios ir mažosios raidės ignoruojamos.
 
@@ -2317,6 +2349,8 @@ class Veikėjas():
     def suapvalinta(self, number):
         """Suapvalina skaičių iki artimiausio sveikojo skaičiaus.
 
+        Scratch blokas: (suapvalinta (3.5))
+
         Kaip Scratch, .5 visada apvalinama aukštyn.
 
         Parameters
@@ -2331,6 +2365,8 @@ class Veikėjas():
 
     def padalinta_iš(self, a, b):
         """Padalija a iš b.
+
+        Scratch blokas: ((10) / (2))
 
         Kaip Scratch, dalyba iš 0 duoda Infinity, -Infinity arba NaN
         vietoj klaidos.
@@ -2348,6 +2384,8 @@ class Veikėjas():
 
     def liekana(self, a, b):
         """Pateikia a dalybos iš b liekaną.
+
+        Scratch blokas: ((10) / (3) liekana)
 
         Dalybos liekana su daliklio ženklu, kaip
         Scratch. Liekana iš 0 yra NaN.

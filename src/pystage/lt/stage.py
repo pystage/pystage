@@ -60,7 +60,7 @@ class Scena():
     def sustok_kitus_scenos_scenarijus(self):
         """Sustabdo visus kitus scenos scenarijus. Scenarijus, kuriame yra šis blokas, veikia toliau.
 
-        Scratch blokas: sustok [kitus scenos scenarijus v]
+        Scratch blokas: sustok [kitus veikėjo scenarijus v]
         """
         return self._core.control_stop_other()
                 
@@ -86,7 +86,7 @@ class Scena():
     def padidink_kintamąjį(self, name, value):
         """Pakeičia kintamojo reikšmę nurodytu skaičiumi. Kintamajame turi būti skaičius.
 
-        Scratch blokas: (kintamasis) padidink (1)
+        Scratch blokas: (mano kintamasis) padidink (1)
 
         Parameters
         ----------
@@ -100,7 +100,7 @@ class Scena():
     def slėpk_kintamąjį(self, name):
         """Paslepia kintamojo monitorių scenoje.
 
-        Scratch blokas: slėpk (kintamasis)
+        Scratch blokas: slėpk (mano kintamasis)
 
         Parameters
         ----------
@@ -112,7 +112,7 @@ class Scena():
     def nustatyk_kintamąjį_į(self, name, value):
         """Nustato naują kintamojo reikšmę.
 
-        Scratch blokas: (kintamasis) = (0)
+        Scratch blokas: (mano kintamasis) = (0)
 
         Parameters
         ----------
@@ -126,7 +126,7 @@ class Scena():
     def rodyk_kintamąjį(self, name):
         """Parodo kintamojo monitorių scenoje, kad matytųsi jo reikšmė.
 
-        Scratch blokas: rodyk (kintamasis)
+        Scratch blokas: rodyk (mano kintamasis)
 
         Parameters
         ----------
@@ -138,7 +138,7 @@ class Scena():
     def kintamasis(self, name):
         """Grąžina kintamojo reikšmę.
 
-        Scratch blokas: (kintamasis)
+        Scratch blokas: (mano kintamasis)
 
         Parameters
         ----------
@@ -179,7 +179,7 @@ class Scena():
     def kai_fonas_perjungiamas_į(self, backdrop, generator_function, name='', no_refresh=False):
         """Vykdo kodą, kai scena persijungia į nurodytą foną.
 
-        Scratch blokas: kai fonas perjungiamas į [fonas1 v]
+        Scratch blokas: kai fonas perjungiamas į [backdrop1 v]
 
         Parameters
         ----------
@@ -511,7 +511,7 @@ class Scena():
     def nustatyk_foną_į(self, backdrop):
         """Persijungia į kitą foną.
 
-        Scratch blokas: fonas = (fonas1 v)
+        Scratch blokas: fonas = (backdrop1 v)
 
         Parameters
         ----------
@@ -544,7 +544,7 @@ class Scena():
     def nustatyk_foną_į_ir_palauk(self, backdrop):
         """Persijungia į kitą foną ir laukia, kol baigs darbą visi scenarijai, paleisti bloku "kai fonas perjungiamas".
 
-        Scratch blokas: fonas = (fonas1) \\(palauk, kol pasikeis\\)
+        Scratch blokas: fonas = (backdrop1) \\(palauk, kol pasikeis\\)
 
         Parameters
         ----------
@@ -844,7 +844,7 @@ class Scena():
     def klavišas_paspaustas(self, key):
         """Patikrina, ar šiuo metu paspaustas klavišas.
 
-        Scratch blokas: (tarpas v) paspausta?
+        Scratch blokas: (tarpą v) paspausta?
 
         Parameters
         ----------
@@ -1013,7 +1013,7 @@ class Scena():
     def kintamasis_iš(self, variable, sprite='_stage_'):
         """Grąžina veikėjo arba scenos kintamojo reikšmę.
 
-        Scratch blokas: ((veikėjas v) : [kintamasis v])
+        Scratch blokas: ((veikėjas v) : [variable v])
 
         Parameters
         ----------
@@ -1171,7 +1171,7 @@ class Scena():
     def grok(self, name, loop=0):
         """Pradeda groti garsą. Scenarijus nelaukia, kol garsas baigsis.
 
-        Scratch blokas: grok (Pop v)
+        Scratch blokas: grok (pop v)
 
         Parameters
         ----------
@@ -1185,7 +1185,7 @@ class Scena():
     def grok_kol_pasibaigs(self, name):
         """Sugroja garsą ir laukia, kol jis baigsis.
 
-        Scratch blokas: grok (Pop v) kol pasibaigs
+        Scratch blokas: grok (pop v) kol pasibaigs
 
         Parameters
         ----------
@@ -1221,7 +1221,7 @@ class Scena():
     def nustatyk_garsumą_į(self, value):
         """Nustato veikėjo garsų garsumą. 100 yra pats garsiausias, 0 yra tyla.
 
-        Scratch blokas: garsumas = (100)%
+        Scratch blokas: garsumas = (100) %
 
         Parameters
         ----------
@@ -1267,6 +1267,8 @@ class Scena():
     def pridėk_į_sąrašą(self, name, item):
         """Prideda elementą sąrašo gale.
 
+        Scratch blokas: pridėk [kažkas] į [my list v]
+
         Parameters
         ----------
         name : str
@@ -1278,6 +1280,8 @@ class Scena():
 
     def ištrinti_iš_sąrašo(self, name, index):
         """Ištrina vieną sąrašo elementą.
+
+        Scratch blokas: ištrinti (1) iš [my list v]
 
         Parameters
         ----------
@@ -1291,6 +1295,8 @@ class Scena():
     def ištrinti_visus_iš_sąrašo(self, name):
         """Ištrina visus sąrašo elementus.
 
+        Scratch blokas: ištrinti visus iš [my list v]
+
         Parameters
         ----------
         name : str
@@ -1300,6 +1306,8 @@ class Scena():
 
     def į_sąrašo_vietą_įterpti(self, name, item, index):
         """Įterpia elementą į sąrašą nurodytoje vietoje.
+
+        Scratch blokas: į sąrašo [my list v] (1) vietą įterpti [kažkas]
 
         Parameters
         ----------
@@ -1315,6 +1323,8 @@ class Scena():
     def sąrašo_vietai_priskirti(self, name, index, item):
         """Pakeičia sąrašo elementą kitu.
 
+        Scratch blokas: sąrašo [my list v] (1) vietai priskirti [kažkas]
+
         Parameters
         ----------
         name : str
@@ -1328,6 +1338,8 @@ class Scena():
 
     def sąrašo_elementas_nr(self, name, index):
         """Pateikia vieną sąrašo elementą.
+
+        Scratch blokas: ([my list v] nr. (1))
 
         Parameters
         ----------
@@ -1344,6 +1356,8 @@ class Scena():
 
     def vieta_sąraše(self, name, item):
         """Pateikia elemento vietą sąraše.
+
+        Scratch blokas: ([kažkas] vieta sąraše [my list v])
 
         Parameters
         ----------
@@ -1362,6 +1376,8 @@ class Scena():
     def sąrašo_ilgis(self, name):
         """Pateikia sąrašo elementų skaičių.
 
+        Scratch blokas: ([my list v] ilgis)
+
         Parameters
         ----------
         name : str
@@ -1375,6 +1391,8 @@ class Scena():
 
     def sąrašas_turi(self, name, item):
         """Pasako, ar sąraše yra elementas.
+
+        Scratch blokas: <[my list v] turi [kažkas]?>
 
         Parameters
         ----------
@@ -1408,6 +1426,8 @@ class Scena():
     def rodyti_sąrašą(self, name):
         """Parodo sąrašą scenoje.
 
+        Scratch blokas: rodyti sąrašą [my list v]
+
         Parameters
         ----------
         name : str
@@ -1417,6 +1437,8 @@ class Scena():
 
     def slėpti_sąrašą(self, name):
         """Paslepia sąrašą scenoje.
+
+        Scratch blokas: slėpti sąrašą [my list v]
 
         Parameters
         ----------
@@ -1446,6 +1468,8 @@ class Scena():
     def sujunk(self, string1, string2):
         """Sujungia du tekstus į vieną.
 
+        Scratch blokas: (sujunk [obuolys] ir [bananas])
+
         Parameters
         ----------
         string1
@@ -1461,6 +1485,8 @@ class Scena():
 
     def raidė_nr(self, letter, string):
         """Pateikia vieną teksto raidę.
+
+        Scratch blokas: ([obuolys] raidė nr. (1))
 
         Parameters
         ----------
@@ -1479,6 +1505,8 @@ class Scena():
     def ilgis(self, string):
         """Pateikia teksto raidžių skaičių.
 
+        Scratch blokas: ([obuolys] ilgis)
+
         Parameters
         ----------
         string : str
@@ -1492,6 +1520,8 @@ class Scena():
 
     def ar_turi(self, string1, string2):
         """Pasako, ar tekste yra kitas tekstas.
+
+        Scratch blokas: <ar [obuolys] turi [o]?>
 
         Didžiosios ir mažosios raidės ignoruojamos.
 
@@ -1568,6 +1598,8 @@ class Scena():
     def suapvalinta(self, number):
         """Suapvalina skaičių iki artimiausio sveikojo skaičiaus.
 
+        Scratch blokas: (suapvalinta (3.5))
+
         Kaip Scratch, .5 visada apvalinama aukštyn.
 
         Parameters
@@ -1583,6 +1615,8 @@ class Scena():
     def kai_paspaudi_scenoje(self, generator_function, name="", no_refresh=False):
         """Vykdo kodą kiekvieną kartą, kai paspaudžiama scena.
 
+        Scratch blokas: kai paspaudi scenoje
+
         Parameters
         ----------
         generator_function : function
@@ -1596,6 +1630,8 @@ class Scena():
 
     def padalinta_iš(self, a, b):
         """Padalija a iš b.
+
+        Scratch blokas: ((10) / (2))
 
         Kaip Scratch, dalyba iš 0 duoda Infinity, -Infinity arba NaN
         vietoj klaidos.
@@ -1613,6 +1649,8 @@ class Scena():
 
     def liekana(self, a, b):
         """Pateikia a dalybos iš b liekaną.
+
+        Scratch blokas: ((10) / (3) liekana)
 
         Dalybos liekana su daliklio ženklu, kaip
         Scratch. Liekana iš 0 yra NaN.
