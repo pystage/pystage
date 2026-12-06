@@ -512,17 +512,18 @@ def test_apply_helptexts_falls_back_to_english(tmp_path, monkeypatch):
     assert '"""Stops all scripts of all sprites and the stage, removes all clones, and stops all sounds.\n\n' \
            '        Scratch blokas: sustok [visiškai v]' in source
     assert "secs : number\n" in source and "secs : skaičius" not in source
-    # a method without Scratch line in the facade does not get one
-    assert "Scratch blokas: sujunk" not in source and "Scratch blokas: (sujunk" not in source
+    # the Scratch line is generated from Scratch's translations, also where the facade had none
+    assert "Scratch blokas: (sujunk [obuolys] ir [bananas])" in source
 
 
-def test_apply_helptexts_joins_paragraphs_without_scratch_line(tmp_path, monkeypatch):
+def test_apply_helptexts_puts_generated_scratch_line_between_paragraphs(tmp_path, monkeypatch):
     data = _copy_data(tmp_path, monkeypatch)
     facades = _patch_facades(tmp_path, monkeypatch)
     _set_target(data / "lt" / "helptexts.xlf", "operator_round/details", "Kitas tekstas.")
     review.apply_helptexts("lt")
     source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
-    assert '"""Suapvalina skaičių iki artimiausio sveikojo skaičiaus.\n\n        Kitas tekstas.\n\n        Parameters' in source
+    assert '"""Suapvalina skaičių iki artimiausio sveikojo skaičiaus.\n\n        Scratch blokas: (suapvalinta (3.5))\n\n' \
+           '        Kitas tekstas.\n\n        Parameters' in source
 
 
 def test_apply_command_line_helptexts_flags(tmp_path, monkeypatch, capsys):

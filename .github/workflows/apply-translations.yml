@@ -1,7 +1,7 @@
 name: apply translations
 
 # After a change of the translated method names or help texts (for example a merged Weblate pull request),
-# write them into the facade code: the help texts (docstrings) of every language, and the method names of every
+# write them into the facade code: the help texts (docstrings, including the Scratch lines generated from data/scratch/) of every language, and the method names of every
 # pre-release language. Released languages (STABLE_LANGUAGES in src/pystage/l10n/review.py) are never renamed here.
 
 on:
@@ -10,6 +10,7 @@ on:
     paths:
       - "src/pystage/l10n/data/**/methods.xlf"
       - "src/pystage/l10n/data/**/helptexts.xlf"
+      - "src/pystage/l10n/data/scratch/**"
   workflow_dispatch:
 
 permissions:

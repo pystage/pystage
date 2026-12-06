@@ -5,7 +5,7 @@ indentation is that of the facade files, 8 blanks)::
 
     Runs the code when a key is pressed.            <- description (paragraphs)
 
-    Scratch block: when [space v] key pressed       <- the Scratch line (not translated, see below)
+    Scratch block: when [space v] key pressed       <- the Scratch line (generated, see below)
 
     More paragraphs (optional).                     <- details
 
@@ -25,7 +25,7 @@ tests check this). This module knows nothing about XLIFF: ``pystage.l10n.review`
 makes translation units of the parts of a :class:`Doc` and generates the facades from them.
 The names of the sections (``Parameters``, ``Returns``) stay English in every language,
 because numpydoc tools need them. The Scratch line (label and block text in the language of the facade) is not
-translated on Weblate; it is a fixed slot of the layout that is taken from the current facade.
+translated on Weblate; it is a fixed slot of the layout that ``pystage.l10n.scratch`` generates from Scratch's translations.
 """
 
 import ast

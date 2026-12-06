@@ -12,6 +12,7 @@ Weblate. The English templates with all units and no translations are
     python -m pystage.l10n.review normalize <lang> # rewrite the files in canonical form
     python -m pystage.l10n.review apply <lang>     # write the method names and help texts into the facade code
                                                    # (--names-only, --helptexts-only)
+    python -m pystage.l10n.review scratch-fetch <lang>  # refresh Scratch's translations (snapshot, needs network)
 
 ``<lang>`` is a language code like ``de`` or ``lt``; everything except ``apply``
 also accepts ``all``. English is the authoritative source: the English source
@@ -34,8 +35,9 @@ id prefix is that of the method (:func:`help_layout`). English is edited in the 
 regenerates the template; the other languages are never edited in the code: ``apply`` writes the
 units into the facade docstrings (English fallback for units without translation), for every
 language including the released ones, because a docstring cannot break a program. The Scratch line
-is not a unit (it will be generated from Scratch's translations): ``apply`` keeps it as the
-facade has it. :func:`import_helptexts` is the one-time conversion of existing docstrings.
+is not a unit: ``apply`` generates it from Scratch's own translations for every method that has one in English
+(``pystage.l10n.scratch``, snapshot in ``data/scratch/``). :func:`import_helptexts` is the one-time conversion of
+existing docstrings.
 """
 
 import argparse
@@ -48,7 +50,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 from pystage.core import i18n
-from pystage.l10n import helptexts
+from pystage.l10n import helptexts, scratch
 from pystage.l10n.api import _get_core_names
 
 DATA_DIR = i18n._DATA_DIR
@@ -67,10 +69,10 @@ _PLACEHOLDER = re.compile(r"\{([^{}]*)\}")
 
 
 def languages():
-    """The language codes that have a data directory."""
+    """The language codes that have a data directory (``scratch`` holds the snapshots of Scratch's translations)."""
     if not os.path.isdir(DATA_DIR):
         return []
-    return sorted(d for d in os.listdir(DATA_DIR) if os.path.isdir(os.path.join(DATA_DIR, d)))
+    return sorted(d for d in os.listdir(DATA_DIR) if os.path.isdir(os.path.join(DATA_DIR, d)) and d != "scratch")
 
 
 def _shown(path):
@@ -610,6 +612,7 @@ def check(lang):
     check_aliases(lang, report)
     check_methods(lang, report)
     check_helptexts(lang, report)
+    check_scratch(lang, report)
     return report
 
 
@@ -938,15 +941,17 @@ def import_helptexts(lang):
     return make_file("helptexts", lang, units)
 
 
-def help_docstrings(lang):
+def help_docstrings(lang, missing=None):
     """The docstrings of a language as the units of helptexts.xlf produce them.
 
     Returns ``({kind: {method name: text}}, errors)``. Untranslated units (no target) give the English text.
-    The Scratch line is not a unit: it is kept as the facade has it now, at the same place (or left out)."""
+    The Scratch line is not a unit: it is generated from Scratch's translations (see ``scratch.py``) for every method
+    that has one in English; the keys that the snapshot of the language lacks are added to the set ``missing``."""
     en_methods, en_docs = _english_docs()
     lang_methods = _facade_methods(lang)
     path = language_path(lang, "helptexts")
     units = {u.id: u for u in i18n.read_xliff(path).units} if os.path.isfile(path) else {}
+    spec = scratch.load_spec()
 
     def tr(uid, source):
         unit = units.get(uid)
@@ -968,8 +973,17 @@ def help_docstrings(lang):
             en, en_args = en_docs[kind][core], en_methods[kind][core].args
             description = tr(f"{prefix}/description", en.description) if en.description else None
             details = tr(f"{prefix}/details", en.details) if en.details else None
-            doc = helptexts.Doc(description, current.scratch, details)
-            if current.scratch is None:  # no Scratch line: the paragraphs follow each other
+            line = None
+            if en.scratch is not None:  # a Scratch block: its line comes from Scratch's translations (scratch.py)
+                try:
+                    line = scratch.render_line(spec, kind, core, lang, missing)
+                except scratch.ScratchError as e:
+                    errors.append(f"{lang} {kind} {m.name}: {e}.")
+                    continue
+                if line is None:  # no snapshot for this language: keep the line of the facade
+                    line = current.scratch
+            doc = helptexts.Doc(description, line, details)
+            if line is None:  # no Scratch line: the paragraphs follow each other
                 doc.description = "\n\n".join(p for p in (description, details) if p) or None
                 doc.details = None
             for p in en.params:
@@ -1028,6 +1042,54 @@ def check_helptexts(lang, report):
     if differing:
         report.warn(path, None, f"{len(differing)} help text(s) in the facade code differ from helptexts.xlf (will "
                     "be applied after the merge): " + _some(differing, 10))
+
+
+def check_scratch(lang, report):
+    """The Scratch lines: specification against the English facade, snapshots of English and the language."""
+    spec_file = scratch.spec_path()
+    en_snapshot = scratch.load_snapshot("en")
+    if en_snapshot is None:
+        report.error(scratch.snapshot_path("en"), None, "the English snapshot is missing.")
+        return
+    spec = scratch.load_spec()
+    _, docs = _english_docs()
+    lines = {(kind, core) for kind in CLASSES for core, d in docs[kind].items() if d.scratch is not None}
+    for uid in spec:
+        kind, _, core = uid.rpartition("/")
+        if not ((kind, core) in lines if kind else any((k, core) in lines for k in CLASSES)):
+            report.error(spec_file, None, f"'{uid}' is not a method with a Scratch line in the English facade.")
+    for kind, core in sorted(lines):
+        if scratch.entry_for(spec, kind, core) is None:
+            report.error(spec_file, None, f"the English {kind} method '{core}' has a Scratch line but no specification.")
+    for key in sorted(scratch.spec_keys(spec) - set(en_snapshot["texts"])):
+        report.error(scratch.snapshot_path("en"), None, f"the key '{key}' of the specification is missing.")
+    snapshot = scratch.load_snapshot(lang)
+    path = scratch.snapshot_path(lang)
+    if snapshot is None:
+        report.warn(path, None, "there is no snapshot of Scratch's translations for this language, the Scratch lines "
+                    "of the facade are not generated. Create it with: python -m pystage.l10n.review scratch-fetch "
+                    f"{lang} --label \"...\"")
+        return
+    if not snapshot.get("label"):
+        report.error(path, None, "the label (the word in front of the Scratch line) is missing.")
+        return
+    missing = set()
+    problems = []
+    for kind, core in sorted(lines):
+        entry = scratch.entry_for(spec, kind, core)
+        if entry is None:
+            continue
+        try:
+            line = scratch.render_line(spec, kind, core, lang, missing)
+            if lang == "en" and line != docs[kind][core].scratch:
+                problems.append(f"{kind} {core}")
+        except scratch.ScratchError as e:
+            report.error(path, None, f"{kind} {core}: {e}.")
+    if problems:
+        report.error(spec_file, None, "the generated English line differs from the facade: " + _some(problems, 10))
+    if missing:
+        report.warn(path, None, f"{len(missing)} text(s) of Scratch are missing for '{lang}', the English text is "
+                    "used (or the text could not be adapted): " + _some(sorted(missing), 10))
 
 
 def _open_units(lang, report):
@@ -1098,9 +1160,15 @@ def main(argv=None):
                        ("update", "regenerate the templates from the English source and bring the language "
                                   "files in line: new units are added, removed ones dropped, changed sources "
                                   "marked as needing a review (default: all languages)"),
-                       ("normalize", "rewrite the files in canonical form (Weblate style)")):
+                       ("normalize", "rewrite the files in canonical form (Weblate style)"),
+                       ("scratch-fetch", "refresh the snapshot of Scratch's translations of one or more languages "
+                                         "from the scratch-l10n repository (needs network)")):
         p = sub.add_parser(name, help=text)
-        if name == "update":
+        if name == "scratch-fetch":
+            p.add_argument("lang", nargs="+", help="language code(s), e.g. en de lt")
+            p.add_argument("--label", help="the label in front of the Scratch line (needed for a new language only)")
+            p.add_argument("--commit", help="a commit of scratch-l10n (default: the current master)")
+        elif name == "update":
             p.add_argument("lang", nargs="?", default="all", help="language code, e.g. de or lt, or 'all' (default)")
         else:
             p.add_argument("lang", help="language code, e.g. de or lt" + ("" if name == "apply" else ", or 'all'"))
@@ -1111,6 +1179,16 @@ def main(argv=None):
             only.add_argument("--names-only", action="store_true", help="only rename the methods")
             only.add_argument("--helptexts-only", action="store_true", help="only write the help texts")
     args = parser.parse_args(argv)
+    if args.command == "scratch-fetch":
+        try:
+            if args.label and len(args.lang) != 1:
+                raise scratch.ScratchError("--label is for one language")
+            for path in scratch.fetch(args.lang, {args.lang[0]: args.label} if args.label else None, args.commit):
+                print("Wrote " + _shown(path))
+        except (scratch.ScratchError, OSError) as e:
+            print(f"Error: {e}")
+            return 1
+        return 0
     langs = languages() if args.lang == "all" and args.command != "apply" else [args.lang]
     status = 0
     if args.command == "update":
