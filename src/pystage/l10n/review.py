@@ -1167,7 +1167,10 @@ def main(argv=None):
         if name == "scratch-fetch":
             p.add_argument("lang", nargs="+", help="language code(s), e.g. en de lt")
             p.add_argument("--label", help="the label in front of the Scratch line (needed for a new language only)")
-            p.add_argument("--commit", help="a commit of scratch-l10n (default: the current master)")
+            p.add_argument("--commit", help="another commit of scratch-l10n than the pinned BSD-licensed one "
+                           "(needs --allow-other-commit)")
+            p.add_argument("--allow-other-commit", action="store_true",
+                           help="allow a commit other than the pinned one (newer commits are AGPL-3.0, do not use them)")
         elif name == "update":
             p.add_argument("lang", nargs="?", default="all", help="language code, e.g. de or lt, or 'all' (default)")
         else:
@@ -1183,7 +1186,8 @@ def main(argv=None):
         try:
             if args.label and len(args.lang) != 1:
                 raise scratch.ScratchError("--label is for one language")
-            for path in scratch.fetch(args.lang, {args.lang[0]: args.label} if args.label else None, args.commit):
+            for path in scratch.fetch(args.lang, {args.lang[0]: args.label} if args.label else None, args.commit,
+                                  args.allow_other_commit):
                 print("Wrote " + _shown(path))
         except (scratch.ScratchError, OSError) as e:
             print(f"Error: {e}")

@@ -2,8 +2,8 @@
  "label": "Scratch block",
  "source": {
   "repo": "scratchfoundation/scratch-l10n",
-  "commit": "1f15b503fc3f2e055a9ea760466d1e2e0bcfb4c7",
-  "date": "2026-12-05"
+  "commit": "5f3433176a5bfcd9cdbbe4ed0433eca86f1d3cf5",
+  "date": "2024-11-24"
  },
  "texts": {
   "CONTROL_CREATECLONEOF": "create clone of %1",
@@ -180,6 +180,9 @@
   "SOUND_VOLUME": "volume",
   "gui.backpack.spriteLabel": "sprite",
   "gui.defaultProject.variable": "my variable",
+  "gui.sharedMessages.backdrop": "backdrop{index}",
+  "gui.sharedMessages.costume": "costume{index}",
+  "gui.sharedMessages.pop": "pop",
   "pen.changeColorParam": "change pen [COLOR_PARAM] by [VALUE]",
   "pen.changeSize": "change pen size by [SIZE]",
   "pen.clear": "erase all",

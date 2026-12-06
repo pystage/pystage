@@ -45,7 +45,7 @@
  "data_changevariableby": {
   "block": "DATA_CHANGEVARIABLEBY",
   "args": [
-   "({gui.defaultProject.variable})",
+   "[{gui.defaultProject.variable} v]",
    "(1)"
   ]
  },
@@ -71,7 +71,7 @@
  "data_hidevariable": {
   "block": "DATA_HIDEVARIABLE",
   "args": [
-   "({gui.defaultProject.variable})"
+   "[{gui.defaultProject.variable} v]"
   ]
  },
  "data_insertatlist": {
@@ -124,7 +124,7 @@
  "data_setvariableto": {
   "block": "DATA_SETVARIABLETO",
   "args": [
-   "({gui.defaultProject.variable})",
+   "[{gui.defaultProject.variable} v]",
    "(0)"
   ]
  },
@@ -137,7 +137,7 @@
  "data_showvariable": {
   "block": "DATA_SHOWVARIABLE",
   "args": [
-   "({gui.defaultProject.variable})"
+   "[{gui.defaultProject.variable} v]"
   ]
  },
  "data_variable": {
@@ -159,7 +159,7 @@
  "event_whenbackdropswitchesto": {
   "block": "EVENT_WHENBACKDROPSWITCHESTO",
   "args": [
-   "[backdrop1 v]"
+   "[{gui.sharedMessages.backdrop|index=1} v]"
   ]
  },
  "event_whenbroadcastreceived": {
@@ -402,7 +402,7 @@
  "looks_switchbackdropto_backdrop": {
   "block": "LOOKS_SWITCHBACKDROPTO",
   "args": [
-   "(backdrop1 v)"
+   "({gui.sharedMessages.backdrop|index=1} v)"
   ]
  },
  "looks_switchbackdropto_next": {
@@ -426,13 +426,13 @@
  "looks_switchbackdroptoandwait": {
   "block": "LOOKS_SWITCHBACKDROPTOANDWAIT",
   "args": [
-   "(backdrop1)"
+   "({gui.sharedMessages.backdrop|index=1})"
   ]
  },
  "looks_switchcostumeto": {
   "block": "LOOKS_SWITCHCOSTUMETO",
   "args": [
-   "(costume2)"
+   "({gui.sharedMessages.costume|index=2})"
   ]
  },
  "looks_think": {
@@ -781,8 +781,8 @@
  "sensing_coloristouchingcolor": {
   "block": "SENSING_COLORISTOUCHINGCOLOR",
   "args": [
-   "(color)",
-   "(color)"
+   "[#ff0000]",
+   "[#ff0000]"
   ]
  },
  "sensing_current_date": {
@@ -855,7 +855,7 @@
  "sensing_keypressed": {
   "block": "SENSING_KEYPRESSED",
   "args": [
-   "({EVENT_WHENKEYPRESSED_SPACE} v)"
+   "[{EVENT_WHENKEYPRESSED_SPACE} v]"
   ]
  },
  "sensing_loudness": {
@@ -975,7 +975,7 @@
  "sensing_touchingcolor": {
   "block": "SENSING_TOUCHINGCOLOR",
   "args": [
-   "(color)"
+   "[#ff0000]"
   ]
  },
  "sensing_touchingobject_edge": {
@@ -1026,13 +1026,13 @@
  "sound_play": {
   "block": "SOUND_PLAY",
   "args": [
-   "(pop v)"
+   "({gui.sharedMessages.pop} v)"
   ]
  },
  "sound_playuntildone": {
   "block": "SOUND_PLAYUNTILDONE",
   "args": [
-   "(pop v)"
+   "({gui.sharedMessages.pop} v)"
   ]
  },
  "sound_seteffectto_pan": {

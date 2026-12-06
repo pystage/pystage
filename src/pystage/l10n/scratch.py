@@ -16,7 +16,7 @@ kept (a block text without placeholders gets the arguments appended, as ``stop``
 ``(10)`` a number input, ``[Hello!]`` a text input, ``({KEY} v)`` a dropdown with the entry KEY selected).
 ``{KEY|index=2}`` fills the placeholder ``{index}`` of a text (Scratch's ``costume{index}``). ``{KEY|a>b}`` is Scratch's text for KEY in which its text for the key ``a`` is replaced by that for ``b`` (the stop
 block of the stage: "other scripts in sprite" with "sprite" replaced by "stage"; left unchanged if the text
-does not contain it). An argument can also be a dict ``{"en": ..., "*": ...}`` with a fragment per language. ``wrap`` puts the block in
+does not contain it, as in Lithuanian). An argument can also be a dict ``{"en": ..., "*": ...}`` with a fragment per language. ``wrap`` puts the block in
 ``()`` (reporter) or ``<>`` (boolean). Where a block exists once in Scratch but is split into several methods
 by its dropdown (``motion_goto_random``, ``motion_goto_sprite``), every method has its own entry with the same
 ``block`` and the menu entry in ``args``.
@@ -33,6 +33,10 @@ from pystage.core import i18n
 
 SCRATCH_DIR = os.path.join(i18n._DATA_DIR, "scratch")
 SOURCE_REPO = "scratchfoundation/scratch-l10n"
+# The last commit of scratch-l10n under the BSD-3-Clause licence (2024-11-24). The commit f98e5bb7fa of the next day
+# changed the licence of the repository to AGPL-3.0-only: newer commits must not be used for the snapshots.
+PINNED_COMMIT = "5f3433176a5bfcd9cdbbe4ed0433eca86f1d3cf5"
+PINNED_DATE = "2024-11-24"
 SOURCE_FILES = ("blocks", "extensions", "interface")  # editor/<name>/<lang>.json
 _TOKEN = re.compile(r"%(\d+)")
 _NAMED = re.compile(r"\[([A-Z][A-Z_]*)\]")
@@ -122,10 +126,8 @@ def render(entry, lang, snapshot, english, missing=None):
             result = result.replace("{index}", change[len("index="):])
         elif change:  # {KEY|from>to}: Scratch's text for KEY, with its text for the key "from" replaced by that of "to"
             old, _, new = change.partition(">")
-            if text(old).strip() in result:
+            if text(old).strip() in result:  # (a language whose text does not contain it keeps Scratch's text)
                 result = result.replace(text(old).strip(), text(new).strip())
-            elif missing is not None:
-                missing.add(spec)
         return escape(result)
 
     def fragment(value):
@@ -190,8 +192,12 @@ default texts of the inputs, and the `label` that stands in front of the line in
 language is added, it is not part of Scratch). `blocks.json` says which texts a method needs.
 
 Source: https://github.com/{repo}, the files `editor/blocks/<lang>.json`, `editor/extensions/<lang>.json` and
-`editor/interface/<lang>.json`. The translations are those of the Scratch Foundation and its translators; the
-repository is licensed under AGPL-3.0 (see THIRD-PARTY-NOTICES.md).
+`editor/interface/<lang>.json`, at the commit `{pinned}` ({pinned_date}).
+
+**Licence: only this commit may be used.** scratch-l10n was licensed under BSD-3-Clause (Copyright (c) 2016,
+Massachusetts Institute of Technology) up to this commit; the next commit (f98e5bb7fa, 2024-11-25) changed the licence of
+the repository to AGPL-3.0-only. Newer commits are AGPL and must not be used for the snapshots. `scratch-fetch`
+refuses every other commit unless `--allow-other-commit` is given. The BSD notice is in THIRD-PARTY-NOTICES.md.
 
 Snapshots:
 
@@ -212,18 +218,18 @@ def _get_json(url):
     return json.loads(response.text)
 
 
-def resolve_commit(branch="master"):
-    """The current commit of the scratch-l10n repository: ``(sha, date)``."""
-    data = _get_json(f"https://api.github.com/repos/{SOURCE_REPO}/commits/{branch}")
-    return data["sha"], data["commit"]["committer"]["date"][:10]
+def fetch(langs, labels=None, commit=None, allow_other_commit=False):
+    """Write the snapshots of the languages from scratch-l10n at the pinned commit. Returns the written paths.
 
-
-def fetch(langs, labels=None, commit=None):
-    """Write the snapshots of the languages from scratch-l10n. Returns the written paths."""
+    Another ``commit`` is only accepted with ``allow_other_commit``: commits after the pinned one are AGPL-3.0."""
     labels = labels or {}
-    sha, date = (commit, None) if commit else resolve_commit()
-    if date is None:
-        date = _get_json(f"https://api.github.com/repos/{SOURCE_REPO}/commits/{sha}")["commit"]["committer"]["date"][:10]
+    sha = commit or PINNED_COMMIT
+    if sha != PINNED_COMMIT and not allow_other_commit:
+        raise ScratchError(f"only the commit {PINNED_COMMIT} is allowed: it is the last one of scratch-l10n under the "
+                           "BSD-3-Clause licence, later commits are AGPL-3.0 and must not be used "
+                           "(--allow-other-commit overrides this)")
+    date = PINNED_DATE if sha == PINNED_COMMIT else _get_json(
+        f"https://api.github.com/repos/{SOURCE_REPO}/commits/{sha}")["commit"]["committer"]["date"][:10]
     needed = spec_keys(load_spec())
     written = []
     for lang in langs:
@@ -256,4 +262,4 @@ def write_readme():
         source = load_snapshot(lang)["source"]
         rows.append(f"| {lang} | {source['commit']} | {source['date']} |")
     with open(os.path.join(SCRATCH_DIR, "README.md"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(README.format(repo=SOURCE_REPO, table="\n".join(rows)))
+        f.write(README.format(repo=SOURCE_REPO, pinned=PINNED_COMMIT, pinned_date=PINNED_DATE, table="\n".join(rows)))

@@ -70,7 +70,7 @@ def test_order_of_placeholders_comes_from_scratch():
     spec = scratch.load_spec()
     # Lithuanian writes "<sprite> : <property>"
     line = scratch.render_line(spec, "sprite", "sensing_of_direction", "lt")
-    assert line.startswith("Scratch blokas: ((veikėjas v) : [")
+    assert line.startswith("Scratch blokas: ((sprite v) : [")
     # the named placeholders of the pen extension
     assert scratch.render_line(spec, "sprite", "pen_setPenColorParamTo_color", "en") == \
         "Scratch block: set pen (color v) to (50)"
@@ -125,7 +125,7 @@ def test_replace_in_reference():
     other = _snapshot({"O": "andere Skripte", "S": "Figur", "T": "Bühne", "B": "stoppe %1"})
     missing = set()
     assert scratch.render(entry, "de", other, en, missing) == "stoppe [andere Skripte v]"
-    assert missing == {"O|S>T"}
+    assert not missing  # a text without the word stays as Scratch has it
 
 
 @pytest.mark.parametrize("lang", ["de", "lt"])
@@ -195,9 +195,30 @@ def test_check_notes_missing_texts_and_reports_missing_label(tmp_path, monkeypat
     assert any("no snapshot" in w for w in review.check("lt").warnings)
 
 
+def test_scratch_fetch_only_allows_the_bsd_commit(tmp_path, monkeypatch, capsys):
+    _copy_scratch(tmp_path, monkeypatch)
+    monkeypatch.setattr(scratch, "_get_json", lambda url: {"commit": {"committer": {"date": "2025-01-01T00:00:00Z"}}})
+    assert review.main(["scratch-fetch", "de", "--commit", "b" * 40]) == 1
+    assert "BSD-3-Clause" in capsys.readouterr().out
+    assert review.main(["scratch-fetch", "de", "--commit", "b" * 40, "--allow-other-commit"]) == 0
+    assert scratch.load_snapshot("de")["source"]["commit"] == "b" * 40
+
+
+@pytest.mark.parametrize("lang", ["en", "de", "lt"])
+def test_snapshots_use_the_bsd_commit(lang):
+    assert scratch.load_snapshot(lang)["source"]["commit"] == scratch.PINNED_COMMIT
+
+
+def test_default_names_come_from_scratch():
+    spec = scratch.load_spec()
+    assert scratch.render_line(spec, "sprite", "looks_switchcostumeto", "de") == "Scratch-Block: wechsle zu Kostüm (Kostüm2)"
+    assert scratch.render_line(spec, "stage", "looks_switchbackdropto_backdrop", "de") == \
+        "Scratch-Block: wechsle zu Bühnenbild (Hintergrund1 v)"
+    assert scratch.render_line(spec, "sprite", "sound_play", "lt").endswith("(pokšt v)")
+
+
 def test_scratch_fetch_command_needs_label_for_new_language(tmp_path, monkeypatch, capsys):
     _copy_scratch(tmp_path, monkeypatch)
-    monkeypatch.setattr(scratch, "resolve_commit", lambda: ("a" * 40, "2026-01-01"))
     monkeypatch.setattr(scratch, "_get_json", lambda url: {})
     assert review.main(["scratch-fetch", "xx"]) == 1
     assert "--label" in capsys.readouterr().out

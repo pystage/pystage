@@ -2,8 +2,8 @@
  "label": "Scratch blokas",
  "source": {
   "repo": "scratchfoundation/scratch-l10n",
-  "commit": "1f15b503fc3f2e055a9ea760466d1e2e0bcfb4c7",
-  "date": "2026-12-05"
+  "commit": "5f3433176a5bfcd9cdbbe4ed0433eca86f1d3cf5",
+  "date": "2024-11-24"
  },
  "texts": {
   "CONTROL_CREATECLONEOF": "sukurk %1 kloną",
@@ -178,8 +178,11 @@
   "SOUND_SETVOLUMETO": "garsumas = %1%",
   "SOUND_STOPALLSOUNDS": "išjunk garsus",
   "SOUND_VOLUME": "garsumas",
-  "gui.backpack.spriteLabel": "veikėjas",
+  "gui.backpack.spriteLabel": "sprite",
   "gui.defaultProject.variable": "mano kintamasis",
+  "gui.sharedMessages.backdrop": "fonas{index}",
+  "gui.sharedMessages.costume": "kaukė{index}",
+  "gui.sharedMessages.pop": "pokšt",
   "pen.changeColorParam": "keisk pieštuko [COLOR_PARAM]per[VALUE]",
   "pen.changeSize": "keisk pieštuko dydį per [SIZE]",
   "pen.clear": "ištrinti viską",
