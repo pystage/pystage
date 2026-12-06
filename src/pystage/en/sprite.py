@@ -161,7 +161,7 @@ class Sprite:
     def broadcast(self, message):
         """Sends a message to all sprites and the stage. Every "when I receive" block with this message starts running. The script does not wait for them.
 
-        Scratch block: broadcast (message1)
+        Scratch block: broadcast (message1 v)
 
         Parameters
         ----------
@@ -173,7 +173,7 @@ class Sprite:
     def broadcast_and_wait(self, message):
         """Sends a message to all sprites and the stage and waits until all scripts that receive it are finished.
 
-        Scratch block: broadcast (message1) and wait
+        Scratch block: broadcast (message1 v) and wait
 
         Parameters
         ----------
@@ -209,7 +209,7 @@ class Sprite:
     ):
         """Runs the code when the given message is broadcast.
 
-        Scratch block: when I receive (message1)
+        Scratch block: when I receive [message1 v]
 
         Parameters
         ----------

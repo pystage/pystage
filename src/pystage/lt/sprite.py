@@ -160,7 +160,7 @@ class Veikėjas():
     def skelbti(self, message):
         """Išsiunčia žinutę visiems veikėjams ir scenai. Kiekvienas blokas "kai gausi žinutę ..." su šia žinute pradeda veikti. Scenarijus jų nelaukia.
 
-        Scratch blokas: skelbti (žinutė1)
+        Scratch blokas: skelbti (žinutė1 v)
 
         Parameters
         ----------
@@ -172,7 +172,7 @@ class Veikėjas():
     def skelbti_ir_palaukti(self, message):
         """Išsiunčia žinutę visiems veikėjams ir scenai ir laukia, kol baigs darbą visi ją gaunantys scenarijai.
 
-        Scratch blokas: skelbti (žinutė1) ir palaukti
+        Scratch blokas: skelbti (žinutė1 v) ir palaukti
 
         Parameters
         ----------
@@ -202,7 +202,7 @@ class Veikėjas():
     def kai_gausi_žinutę(self, message, generator_function, name='', no_refresh=False):
         """Vykdo kodą, kai išsiunčiama nurodyta žinutė.
 
-        Scratch blokas: kai gausi žinutę (žinutė1)
+        Scratch blokas: kai gausi žinutę [žinutė1 v]
 
         Parameters
         ----------

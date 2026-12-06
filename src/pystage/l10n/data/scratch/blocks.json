@@ -147,13 +147,13 @@
  "event_broadcast": {
   "block": "EVENT_BROADCAST",
   "args": [
-   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+   "({DEFAULT_BROADCAST_MESSAGE_NAME} v)"
   ]
  },
  "event_broadcastandwait": {
   "block": "EVENT_BROADCASTANDWAIT",
   "args": [
-   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+   "({DEFAULT_BROADCAST_MESSAGE_NAME} v)"
   ]
  },
  "event_whenbackdropswitchesto": {
@@ -165,7 +165,7 @@
  "event_whenbroadcastreceived": {
   "block": "EVENT_WHENBROADCASTRECEIVED",
   "args": [
-   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+   "[{DEFAULT_BROADCAST_MESSAGE_NAME} v]"
   ]
  },
  "event_whenflagclicked": {

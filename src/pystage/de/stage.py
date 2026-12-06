@@ -155,7 +155,7 @@ class Bühne():
     def sende_an_alle(self, message):
         """Sendet eine Nachricht an alle Figuren und die Bühne. Jeder Block "Wenn ich ... empfange" mit dieser Nachricht startet. Das Skript wartet nicht auf sie.
 
-        Scratch-Block: sende (Nachricht1) an alle
+        Scratch-Block: sende (Nachricht1 v) an alle
 
         Parameters
         ----------
@@ -167,7 +167,7 @@ class Bühne():
     def sende_an_alle_und_warte(self, message):
         """Sendet eine Nachricht an alle Figuren und die Bühne und wartet, bis alle Skripte fertig sind, die sie empfangen.
 
-        Scratch-Block: sende (Nachricht1) an alle und warte
+        Scratch-Block: sende (Nachricht1 v) an alle und warte
 
         Parameters
         ----------
@@ -197,7 +197,7 @@ class Bühne():
     def wenn_ich_empfange(self, message, generator_function, name='', no_refresh=False):
         """Führt den Code aus, wenn die angegebene Nachricht gesendet wird.
 
-        Scratch-Block: Wenn ich (Nachricht1) empfange
+        Scratch-Block: Wenn ich [Nachricht1 v] empfange
 
         Parameters
         ----------
