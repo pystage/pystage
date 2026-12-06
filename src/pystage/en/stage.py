@@ -84,7 +84,7 @@ class Stage():
     def change_variable_by(self, name, value):
         """Changes the value of a variable by the given number. The variable must contain a number.
 
-        Scratch block: change (my variable) by (1)
+        Scratch block: change [my variable v] by (1)
 
         Parameters
         ----------
@@ -98,7 +98,7 @@ class Stage():
     def hide_variable(self, name):
         """Hides the monitor of a variable on the stage.
 
-        Scratch block: hide variable (my variable)
+        Scratch block: hide variable [my variable v]
 
         Parameters
         ----------
@@ -110,7 +110,7 @@ class Stage():
     def set_variable(self, name, value):
         """Sets a variable to a new value.
 
-        Scratch block: set (my variable) to (0)
+        Scratch block: set [my variable v] to (0)
 
         Parameters
         ----------
@@ -124,7 +124,7 @@ class Stage():
     def show_variable(self, name):
         """Shows the monitor of a variable on the stage, so that its value can be seen.
 
-        Scratch block: show variable (my variable)
+        Scratch block: show variable [my variable v]
 
         Parameters
         ----------
@@ -842,7 +842,7 @@ class Stage():
     def key_pressed(self, key):
         """Checks whether a key is pressed at this moment.
 
-        Scratch block: key (space v) pressed?
+        Scratch block: key [space v] pressed?
 
         Parameters
         ----------

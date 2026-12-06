@@ -92,7 +92,7 @@ class Sprite:
     def change_variable_by(self, name, value):
         """Changes the value of a variable by the given number. The variable must contain a number.
 
-        Scratch block: change (my variable) by (1)
+        Scratch block: change [my variable v] by (1)
 
         Parameters
         ----------
@@ -106,7 +106,7 @@ class Sprite:
     def hide_variable(self, name):
         """Hides the monitor of a variable on the stage.
 
-        Scratch block: hide variable (my variable)
+        Scratch block: hide variable [my variable v]
 
         Parameters
         ----------
@@ -118,7 +118,7 @@ class Sprite:
     def set_variable(self, name, value):
         """Sets a variable to a new value.
 
-        Scratch block: set (my variable) to (0)
+        Scratch block: set [my variable v] to (0)
 
         Parameters
         ----------
@@ -132,7 +132,7 @@ class Sprite:
     def show_variable(self, name):
         """Shows the monitor of a variable on the stage, so that its value can be seen.
 
-        Scratch block: show variable (my variable)
+        Scratch block: show variable [my variable v]
 
         Parameters
         ----------
@@ -1408,7 +1408,7 @@ class Sprite:
     def color_is_touching(self, sprite_color, color):
         """Checks whether a color of the sprite touches another color on the stage.
 
-        Scratch block: color (color) is touching (color)?
+        Scratch block: color [#ff0000] is touching [#ff0000]?
 
         Parameters
         ----------
@@ -1552,7 +1552,7 @@ class Sprite:
     def key_pressed(self, key):
         """Checks whether a key is pressed at this moment.
 
-        Scratch block: key (space v) pressed?
+        Scratch block: key [space v] pressed?
 
         Parameters
         ----------
@@ -1824,7 +1824,7 @@ class Sprite:
     def touching_color(self, color):
         """Checks whether the sprite touches a color on the stage.
 
-        Scratch block: touching color (color)?
+        Scratch block: touching color [#ff0000]?
 
         Parameters
         ----------

@@ -86,7 +86,7 @@ class Bühne():
     def ändere_variable_um(self, name, value):
         """Ändert den Wert einer Variable um die angegebene Zahl. Die Variable muss eine Zahl enthalten.
 
-        Scratch-Block: ändere (meine Variable) um (1)
+        Scratch-Block: ändere [meine Variable v] um (1)
 
         Parameters
         ----------
@@ -100,7 +100,7 @@ class Bühne():
     def verstecke_variable(self, name):
         """Versteckt den Monitor einer Variable auf der Bühne.
 
-        Scratch-Block: verstecke Variable (meine Variable)
+        Scratch-Block: verstecke Variable [meine Variable v]
 
         Parameters
         ----------
@@ -112,7 +112,7 @@ class Bühne():
     def setze_variable(self, name, value):
         """Setzt eine Variable auf einen neuen Wert.
 
-        Scratch-Block: setze (meine Variable) auf (0)
+        Scratch-Block: setze [meine Variable v] auf (0)
 
         Parameters
         ----------
@@ -126,7 +126,7 @@ class Bühne():
     def zeige_variable(self, name):
         """Zeigt den Monitor einer Variable auf der Bühne, damit ihr Wert zu sehen ist.
 
-        Scratch-Block: zeige Variable (meine Variable)
+        Scratch-Block: zeige Variable [meine Variable v]
 
         Parameters
         ----------
@@ -179,7 +179,7 @@ class Bühne():
     def wenn_das_bühnenbild_wechselt_zu(self, backdrop, generator_function, name='', no_refresh=False):
         """Führt den Code aus, wenn die Bühne zu dem angegebenen Bühnenbild wechselt.
 
-        Scratch-Block: Wenn das Bühnenbild zu [backdrop1 v] wechselt
+        Scratch-Block: Wenn das Bühnenbild zu [Hintergrund1 v] wechselt
 
         Parameters
         ----------
@@ -511,7 +511,7 @@ class Bühne():
     def wechsle_zu_bühnenbild(self, backdrop):
         """Wechselt zu einem anderen Bühnenbild.
 
-        Scratch-Block: wechsle zu Bühnenbild (backdrop1 v)
+        Scratch-Block: wechsle zu Bühnenbild (Hintergrund1 v)
 
         Parameters
         ----------
@@ -544,7 +544,7 @@ class Bühne():
     def wechsle_zu_bühnenbild_und_warte(self, backdrop):
         """Wechselt zu einem anderen Bühnenbild und wartet, bis alle Skripte fertig sind, die mit "Wenn das Bühnenbild wechselt" gestartet wurden.
 
-        Scratch-Block: wechsle zu Bühnenbild (backdrop1) und warte
+        Scratch-Block: wechsle zu Bühnenbild (Hintergrund1) und warte
 
         Parameters
         ----------
@@ -844,7 +844,7 @@ class Bühne():
     def taste_gedrückt(self, key):
         """Prüft, ob im Moment eine Taste gedrückt ist.
 
-        Scratch-Block: Taste (Leertaste v) gedrückt?
+        Scratch-Block: Taste [Leertaste v] gedrückt?
 
         Parameters
         ----------
@@ -1171,7 +1171,7 @@ class Bühne():
     def spiele_klang(self, name, loop=0):
         """Startet das Abspielen eines Klangs. Das Skript wartet nicht, bis der Klang zu Ende ist.
 
-        Scratch-Block: spiele Klang (pop v)
+        Scratch-Block: spiele Klang (Plopp v)
 
         Parameters
         ----------
@@ -1185,7 +1185,7 @@ class Bühne():
     def spiele_klang_ganz(self, name):
         """Spielt einen Klang ab und wartet, bis er zu Ende ist.
 
-        Scratch-Block: spiele Klang (pop v) ganz
+        Scratch-Block: spiele Klang (Plopp v) ganz
 
         Parameters
         ----------
