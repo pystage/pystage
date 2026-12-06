@@ -2038,7 +2038,7 @@ class Figur():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random". Mit "all" werden alle Elemente gelöscht.
         """
         return self._core.data_deleteoflist(name, index)
@@ -2066,7 +2066,7 @@ class Figur():
             Der Name der Liste.
         item
             Das Element, eine Zahl oder ein Text.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
         """
         return self._core.data_insertatlist(name, item, index)
@@ -2080,7 +2080,7 @@ class Figur():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
         item
             Das Element, eine Zahl oder ein Text.
@@ -2096,7 +2096,7 @@ class Figur():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
 
         Returns

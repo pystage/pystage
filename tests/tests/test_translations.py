@@ -437,14 +437,15 @@ def test_docstrings_parse_and_render_exactly(lang):
 def test_helptext_template_layout():
     template = i18n.read_xliff(os.path.join(review.DATA_DIR, "helptexts.xlf"))
     ids = [u.id for u in template.units]
-    assert len(ids) == len(set(ids)) == 492
+    assert len(ids) == len(set(ids)) == 491
     assert all(u.target is None for u in template.units)
     assert not any("scratch" in i for i in ids)  # the Scratch line is not translated on Weblate
     assert {"type/number", "type/str or int", "control_create_clone_of_sprite/description",
             "control_create_clone_of_sprite/param/sprite", "operator_round/details", "data_itemoflist/returns"} <= set(ids)
     # sprite and stage text differ in English: class-specific units
-    assert "sprite/control_stop_other/description" in ids and "stage/pen_clear/description" in ids
+    assert "sprite/control_stop_other/description" in ids and "stage/control_stop_other/description" in ids
     assert "control_stop_other/description" not in ids and "control_stop_all/description" in ids
+    assert "pen_clear/description" in ids and not any("/pen_clear/" in i for i in ids)  # the same text in both classes
     unit = next(u for u in template.units if u.id == "control_create_clone_of_sprite/param/sprite")
     assert unit.notes[0][1] == "Method: create_clone_of_sprite\nParameter: sprite\nUsed in: sprite and stage."
 
@@ -468,15 +469,15 @@ def test_converted_units_are_not_approved():
     for lang in ("de", "lt"):
         units = i18n.read_xliff(review.language_path(lang, "helptexts")).units
         assert not any(u.approved for u in units)
-        assert all(u.state in ("translated", "needs-translation") for u in units)
+        assert all(u.state == "translated" for u in units)
     notes = _help_unit("de", "type/number").notes[0][1]
     assert notes.startswith("Origin: written with AI assistance together with the English text.")
     assert _help_unit("lt", "type/number").notes[0][1].startswith("Origin: machine translation (AI), please check")
     assert _help_unit("de", "type/number").target == "Zahl" and _help_unit("lt", "type/Sprite").target == "Veikėjas"
-    # a Lithuanian description that is only the text of the Scratch block asks for a real description
     unit = _help_unit("lt", "operator_join/description")
-    assert unit.target == "sujunk %1 ir %2" and unit.state == "needs-translation"
-    assert "Method: sujunk" in unit.notes[0][1]
+    assert unit.target == "Sujungia du tekstus į vieną." and unit.state == "translated"
+    assert "Method: sujunk" in unit.notes[0][1] and "Comment" not in unit.notes[0][1]
+    assert _help_unit("de", "type/int or str").target == "int oder str"
     assert _help_unit("de", "operator_join/description").state == "translated"
 
 
@@ -521,7 +522,7 @@ def test_apply_helptexts_joins_paragraphs_without_scratch_line(tmp_path, monkeyp
     _set_target(data / "lt" / "helptexts.xlf", "operator_round/details", "Kitas tekstas.")
     review.apply_helptexts("lt")
     source = (facades / "lt" / "sprite.py").read_text(encoding="utf-8")
-    assert '"""suapvalinta %1\n\n        Kitas tekstas.\n\n        Parameters' in source
+    assert '"""Suapvalina skaičių iki artimiausio sveikojo skaičiaus.\n\n        Kitas tekstas.\n\n        Parameters' in source
 
 
 def test_apply_command_line_helptexts_flags(tmp_path, monkeypatch, capsys):
@@ -608,21 +609,22 @@ def test_update_adds_and_removes_helptext_units(tmp_path, monkeypatch):
     assert "control_wait/gone" not in units
     assert units["control_wait/description"].target is None
     assert units["control_wait/description"].notes[0][1].startswith("Method: ")  # notes are generated
-    assert len(units) == 492
+    assert len(units) == 491
 
 
 def test_update_keeps_translation_when_unit_ids_split(tmp_path, monkeypatch):
     data = _copy_data(tmp_path, monkeypatch)
     path = data / "lt" / "helptexts.xlf"
     xliff = i18n.read_xliff(str(path))
-    target = next(u for u in xliff.units if u.id == "sprite/pen_clear/description").target
-    unit = next(u for u in xliff.units if u.id == "sprite/pen_clear/description")
-    unit.attrs = [(k, "pen_clear/description" if k in ("id", "resname") else v) for k, v in unit.attrs]
+    target = next(u for u in xliff.units if u.id == "sprite/control_stop_other/description").target
+    unit = next(u for u in xliff.units if u.id == "sprite/control_stop_other/description")
+    unit.attrs = [(k, "control_stop_other/description" if k in ("id", "resname") else v) for k, v in unit.attrs]
     review.write_xliff(str(path), xliff)
     review.update("lt")
     units = {u.id: u for u in i18n.read_xliff(str(path)).units}
-    assert units["sprite/pen_clear/description"].target == target
-    assert "pen_clear/description" not in units
+    assert units["sprite/control_stop_other/description"].target == target
+    assert units["sprite/control_stop_other/description"].state == "translated"
+    assert "control_stop_other/description" not in units
 
 
 def test_normalize_covers_helptexts(tmp_path, monkeypatch):
@@ -638,10 +640,10 @@ def test_todo_groups_helptexts_per_method(tmp_path, monkeypatch):
     data = _copy_data(tmp_path, monkeypatch)
     _set_target(data / "lt" / "helptexts.xlf", "control_wait/description", None)
     out = "\n".join(review.todo("lt"))
-    assert "helptexts.xlf: 492 open" in out
+    assert "helptexts.xlf: 491 open" in out
     assert "  control_wait: [untranslated] description; [to review] param/secs" in out
     assert "  types: [to review] None," in out
-    assert "  sprite/pen_clear: " in out and "[needs-translation] description" in out
+    assert "  sprite/control_stop_other: [to review] description" in out
 
 
 def test_facade_helptext_methods_match_core_names():

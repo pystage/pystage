@@ -40,7 +40,7 @@ A type in the parameter lists and the return values of the help texts. The Pytho
       </trans-unit>
       <trans-unit id="type/int or str" resname="type/int or str" xml:space="preserve">
         <source>int or str</source>
-        <target state="translated">int or str</target>
+        <target state="translated">int oder str</target>
         <note from="developer">Origin: written with AI assistance together with the English text.
 A type in the parameter lists and the return values of the help texts. The Python names (str, int, bool, list, ...) are usually kept.</note>
       </trans-unit>
@@ -2176,23 +2176,12 @@ Method: ändere_stiftdicke_um
 Parameter: value
 Used in: sprite.</note>
       </trans-unit>
-      <trans-unit id="sprite/pen_clear/description" resname="sprite/pen_clear/description" xml:space="preserve">
+      <trans-unit id="pen_clear/description" resname="pen_clear/description" xml:space="preserve">
         <source>Erases everything that the pens of all sprites have drawn on the stage.</source>
         <target state="translated">Löscht alles, was die Stifte aller Figuren auf der Bühne gezeichnet haben.</target>
         <note from="developer">Origin: written with AI assistance together with the English text.
 Method: lösche_alles
-Used in: sprite.</note>
-      </trans-unit>
-      <trans-unit id="stage/pen_clear/description" resname="stage/pen_clear/description" xml:space="preserve">
-        <source>erase all
-
-Clears everything that was drawn with the pen.</source>
-        <target state="translated">lösche alles
-
-Löscht alles, was mit dem Stift gemalt wurde.</target>
-        <note from="developer">Origin: written with AI assistance together with the English text.
-Method: lösche_alles
-Used in: stage.</note>
+Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="pen_penDown/description" resname="pen_penDown/description" xml:space="preserve">
         <source>Puts the pen down. From now on, the sprite draws a line on the stage while it moves.</source>

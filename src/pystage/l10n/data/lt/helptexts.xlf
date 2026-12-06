@@ -199,9 +199,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_addtolist/description" resname="data_addtolist/description" xml:space="preserve">
         <source>Adds an item to the end of a list.</source>
-        <target state="needs-translation">pridėk %1 į %2</target>
+        <target state="translated">Prideda elementą sąrašo gale.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: pridėk_į_sąrašą
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -246,9 +245,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_deletealloflist/description" resname="data_deletealloflist/description" xml:space="preserve">
         <source>Deletes all items of a list.</source>
-        <target state="needs-translation">ištrinti visus iš %1</target>
+        <target state="translated">Ištrina visus sąrašo elementus.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: ištrinti_visus_iš_sąrašo
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -262,9 +260,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_deleteoflist/description" resname="data_deleteoflist/description" xml:space="preserve">
         <source>Deletes one item of a list.</source>
-        <target state="needs-translation">ištrinti %1 iš %2</target>
+        <target state="translated">Ištrina vieną sąrašo elementą.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: ištrinti_iš_sąrašo
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -286,9 +283,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_hidelist/description" resname="data_hidelist/description" xml:space="preserve">
         <source>Hides the list from the stage.</source>
-        <target state="needs-translation">slėpti sąrašą %1</target>
+        <target state="translated">Paslepia sąrašą scenoje.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: slėpti_sąrašą
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -317,9 +313,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_insertatlist/description" resname="data_insertatlist/description" xml:space="preserve">
         <source>Inserts an item into a list at a position.</source>
-        <target state="needs-translation">į sąrašo %3 %2 vietą įterpti %1</target>
+        <target state="translated">Įterpia elementą į sąrašą nurodytoje vietoje.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: į_sąrašo_vietą_įterpti
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -349,9 +344,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_itemnumoflist/description" resname="data_itemnumoflist/description" xml:space="preserve">
         <source>Gives the position of an item in a list.</source>
-        <target state="needs-translation">%1 vieta sąraše %2</target>
+        <target state="translated">Pateikia elemento vietą sąraše.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: vieta_sąraše
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -380,9 +374,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_itemoflist/description" resname="data_itemoflist/description" xml:space="preserve">
         <source>Gives one item of a list.</source>
-        <target state="needs-translation">%2 nr. %1</target>
+        <target state="translated">Pateikia vieną sąrašo elementą.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: sąrašo_elementas_nr
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -411,9 +404,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_lengthoflist/description" resname="data_lengthoflist/description" xml:space="preserve">
         <source>Gives the number of items in a list.</source>
-        <target state="needs-translation">%1 ilgis</target>
+        <target state="translated">Pateikia sąrašo elementų skaičių.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: sąrašo_ilgis
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -427,9 +419,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_listcontainsitem/description" resname="data_listcontainsitem/description" xml:space="preserve">
         <source>Tells whether a list contains an item.</source>
-        <target state="needs-translation">%1 turi %2?</target>
+        <target state="translated">Pasako, ar sąraše yra elementas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: sąrašas_turi
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -470,9 +461,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_replaceitemoflist/description" resname="data_replaceitemoflist/description" xml:space="preserve">
         <source>Replaces an item of a list by another one.</source>
-        <target state="needs-translation">sąrašo %2 %1 vietai priskirti %3</target>
+        <target state="translated">Pakeičia sąrašo elementą kitu.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: sąrašo_vietai_priskirti
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -525,9 +515,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_showlist/description" resname="data_showlist/description" xml:space="preserve">
         <source>Shows the list on the stage.</source>
-        <target state="needs-translation">rodyti sąrašą %1</target>
+        <target state="translated">Parodo sąrašą scenoje.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: rodyti_sąrašą
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -842,9 +831,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="event_whenstageclicked/description" resname="event_whenstageclicked/description" xml:space="preserve">
         <source>Runs the code each time the stage is clicked.</source>
-        <target state="needs-translation">kai paspaudi scenoje</target>
+        <target state="translated">Vykdo kodą kiekvieną kartą, kai paspaudžiama scena.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: kai_paspaudi_scenoje
 Used in: stage.</note>
       </trans-unit>
@@ -1821,9 +1809,8 @@ Used in: sprite.</note>
       </trans-unit>
       <trans-unit id="operator_contains/description" resname="operator_contains/description" xml:space="preserve">
         <source>Tells whether a text contains another text.</source>
-        <target state="needs-translation">ar %1 turi %2?</target>
+        <target state="translated">Pasako, ar tekste yra kitas tekstas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: ar_turi
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1852,9 +1839,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_divide/description" resname="operator_divide/description" xml:space="preserve">
         <source>Divides a by b.</source>
-        <target state="needs-translation">%1 / %2</target>
+        <target state="translated">Padalija a iš b.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: padalinta_iš
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1929,9 +1915,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_join/description" resname="operator_join/description" xml:space="preserve">
         <source>Joins two texts into one.</source>
-        <target state="needs-translation">sujunk %1 ir %2</target>
+        <target state="translated">Sujungia du tekstus į vieną.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: sujunk
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1953,9 +1938,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_length/description" resname="operator_length/description" xml:space="preserve">
         <source>Gives the number of letters of a text.</source>
-        <target state="needs-translation">%1 ilgis</target>
+        <target state="translated">Pateikia teksto raidžių skaičių.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: ilgis
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1969,9 +1953,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_letter_of/description" resname="operator_letter_of/description" xml:space="preserve">
         <source>Gives one letter of a text.</source>
-        <target state="needs-translation">%2 raidė nr. %1</target>
+        <target state="translated">Pateikia vieną teksto raidę.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: raidė_nr
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -2060,9 +2043,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_mod/description" resname="operator_mod/description" xml:space="preserve">
         <source>Gives the remainder of dividing a by b.</source>
-        <target state="needs-translation">%1 / %2 liekana</target>
+        <target state="translated">Pateikia a dalybos iš b liekaną.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: liekana
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -2107,9 +2089,8 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_round/description" resname="operator_round/description" xml:space="preserve">
         <source>Rounds a number to the nearest whole number.</source>
-        <target state="needs-translation">suapvalinta %1</target>
+        <target state="translated">Suapvalina skaičių iki artimiausio sveikojo skaičiaus.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Comment: this is only the text of the Scratch block, not a translation of the English description. Please write a real description.
 Method: suapvalinta
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -2195,23 +2176,12 @@ Method: keisk_pieštuko_dydį_per
 Parameter: value
 Used in: sprite.</note>
       </trans-unit>
-      <trans-unit id="sprite/pen_clear/description" resname="sprite/pen_clear/description" xml:space="preserve">
+      <trans-unit id="pen_clear/description" resname="pen_clear/description" xml:space="preserve">
         <source>Erases everything that the pens of all sprites have drawn on the stage.</source>
         <target state="translated">Ištrina viską, ką visų veikėjų pieštukai nupiešė scenoje.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
 Method: ištrinti_viską
-Used in: sprite.</note>
-      </trans-unit>
-      <trans-unit id="stage/pen_clear/description" resname="stage/pen_clear/description" xml:space="preserve">
-        <source>erase all
-
-Clears everything that was drawn with the pen.</source>
-        <target state="translated">ištrinti viską
-
-Ištrina viską, kas buvo nupiešta pieštuku.</target>
-        <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: ištrinti_viską
-Used in: stage.</note>
+Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="pen_penDown/description" resname="pen_penDown/description" xml:space="preserve">
         <source>Puts the pen down. From now on, the sprite draws a line on the stage while it moves.</source>

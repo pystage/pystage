@@ -2014,7 +2014,7 @@ class Veikėjas():
         return self._core.pystage_makelistvariable(name, values, all_sprites)
 
     def pridėk_į_sąrašą(self, name, item):
-        """pridėk %1 į %2
+        """Prideda elementą sąrašo gale.
 
         Parameters
         ----------
@@ -2026,7 +2026,7 @@ class Veikėjas():
         return self._core.data_addtolist(name, item)
 
     def ištrinti_iš_sąrašo(self, name, index):
-        """ištrinti %1 iš %2
+        """Ištrina vieną sąrašo elementą.
 
         Parameters
         ----------
@@ -2038,7 +2038,7 @@ class Veikėjas():
         return self._core.data_deleteoflist(name, index)
 
     def ištrinti_visus_iš_sąrašo(self, name):
-        """ištrinti visus iš %1
+        """Ištrina visus sąrašo elementus.
 
         Parameters
         ----------
@@ -2048,7 +2048,7 @@ class Veikėjas():
         return self._core.data_deletealloflist(name)
 
     def į_sąrašo_vietą_įterpti(self, name, item, index):
-        """į sąrašo %3 %2 vietą įterpti %1
+        """Įterpia elementą į sąrašą nurodytoje vietoje.
 
         Parameters
         ----------
@@ -2062,7 +2062,7 @@ class Veikėjas():
         return self._core.data_insertatlist(name, item, index)
 
     def sąrašo_vietai_priskirti(self, name, index, item):
-        """sąrašo %2 %1 vietai priskirti %3
+        """Pakeičia sąrašo elementą kitu.
 
         Parameters
         ----------
@@ -2076,7 +2076,7 @@ class Veikėjas():
         return self._core.data_replaceitemoflist(name, index, item)
 
     def sąrašo_elementas_nr(self, name, index):
-        """%2 nr. %1
+        """Pateikia vieną sąrašo elementą.
 
         Parameters
         ----------
@@ -2092,7 +2092,7 @@ class Veikėjas():
         return self._core.data_itemoflist(name, index)
 
     def vieta_sąraše(self, name, item):
-        """%1 vieta sąraše %2
+        """Pateikia elemento vietą sąraše.
 
         Parameters
         ----------
@@ -2109,7 +2109,7 @@ class Veikėjas():
         return self._core.data_itemnumoflist(name, item)
 
     def sąrašo_ilgis(self, name):
-        """%1 ilgis
+        """Pateikia sąrašo elementų skaičių.
 
         Parameters
         ----------
@@ -2123,7 +2123,7 @@ class Veikėjas():
         return self._core.data_lengthoflist(name)
 
     def sąrašas_turi(self, name, item):
-        """%1 turi %2?
+        """Pasako, ar sąraše yra elementas.
 
         Parameters
         ----------
@@ -2155,7 +2155,7 @@ class Veikėjas():
         return self._core.data_listvariable(name)
 
     def rodyti_sąrašą(self, name):
-        """rodyti sąrašą %1
+        """Parodo sąrašą scenoje.
 
         Parameters
         ----------
@@ -2165,7 +2165,7 @@ class Veikėjas():
         return self._core.data_showlist(name)
 
     def slėpti_sąrašą(self, name):
-        """slėpti sąrašą %1
+        """Paslepia sąrašą scenoje.
 
         Parameters
         ----------
@@ -2193,7 +2193,7 @@ class Veikėjas():
         return self._core.pystage_setlistmonitorposition(name, x, y, width, height)
 
     def sujunk(self, string1, string2):
-        """sujunk %1 ir %2
+        """Sujungia du tekstus į vieną.
 
         Parameters
         ----------
@@ -2209,7 +2209,7 @@ class Veikėjas():
         return self._core.operator_join(string1, string2)
 
     def raidė_nr(self, letter, string):
-        """%2 raidė nr. %1
+        """Pateikia vieną teksto raidę.
 
         Parameters
         ----------
@@ -2226,7 +2226,7 @@ class Veikėjas():
         return self._core.operator_letter_of(letter, string)
 
     def ilgis(self, string):
-        """%1 ilgis
+        """Pateikia teksto raidžių skaičių.
 
         Parameters
         ----------
@@ -2240,7 +2240,7 @@ class Veikėjas():
         return self._core.operator_length(string)
 
     def ar_turi(self, string1, string2):
-        """ar %1 turi %2?
+        """Pasako, ar tekste yra kitas tekstas.
 
         Didžiosios ir mažosios raidės ignoruojamos.
 
@@ -2315,7 +2315,7 @@ class Veikėjas():
         return self._core.operator_equals(operand1, operand2)
 
     def suapvalinta(self, number):
-        """suapvalinta %1
+        """Suapvalina skaičių iki artimiausio sveikojo skaičiaus.
 
         Kaip Scratch, .5 visada apvalinama aukštyn.
 
@@ -2330,7 +2330,7 @@ class Veikėjas():
         return self._core.operator_round(number)
 
     def padalinta_iš(self, a, b):
-        """%1 / %2
+        """Padalija a iš b.
 
         Kaip Scratch, dalyba iš 0 duoda Infinity, -Infinity arba NaN
         vietoj klaidos.
@@ -2347,7 +2347,7 @@ class Veikėjas():
         return self._core.operator_divide(a, b)
 
     def liekana(self, a, b):
-        """%1 / %2 liekana
+        """Pateikia a dalybos iš b liekaną.
 
         Dalybos liekana su daliklio ženklu, kaip
         Scratch. Liekana iš 0 yra NaN.
