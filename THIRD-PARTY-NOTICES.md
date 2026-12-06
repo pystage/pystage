@@ -29,3 +29,12 @@ scratchblocks 3.7.1, Copyright 2013-2026 Tim Radvan, MIT licence (https://scratc
 documentation to render Scratch blocks in the browser. `scratchblocks.min.js` is the unmodified build from the npm
 package; `translations-de.js` wraps the package's German locale (`locales/de.json`) in a `loadLanguages` call. The
 licence text is in `docs/source/_static/scratchblocks/LICENSE`. Not part of the pystage package.
+
+## Scratch's translations (`src/pystage/l10n/data/scratch/`)
+
+The block texts, menu entries and default input texts of the Scratch editor in several languages, taken from
+https://github.com/scratchfoundation/scratch-l10n (`editor/blocks`, `editor/extensions`, `editor/interface`); the commit is
+recorded in the files and in `src/pystage/l10n/data/scratch/README.md`. Used to generate the `Scratch block:` lines of the
+help texts. Copyright the Scratch Foundation and the translators of the Scratch community; the scratch-l10n repository is
+licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only, https://www.gnu.org/licenses/agpl-3.0.html), which
+applies to these texts, not to pyStage's code (MIT).

@@ -1,0 +1,1091 @@
+{
+ "control_create_clone_of_myself": {
+  "block": "CONTROL_CREATECLONEOF",
+  "args": [
+   "({CONTROL_CREATECLONEOF_MYSELF} v)"
+  ]
+ },
+ "control_create_clone_of_sprite": {
+  "block": "CONTROL_CREATECLONEOF",
+  "args": [
+   "({gui.backpack.spriteLabel} v)"
+  ]
+ },
+ "control_delete_this_clone": {
+  "block": "CONTROL_DELETETHISCLONE"
+ },
+ "control_start_as_clone": {
+  "block": "CONTROL_STARTASCLONE"
+ },
+ "control_stop_all": {
+  "block": "CONTROL_STOP",
+  "args": [
+   "[{CONTROL_STOP_ALL} v]"
+  ]
+ },
+ "control_stop_this": {
+  "block": "CONTROL_STOP",
+  "args": [
+   "[{CONTROL_STOP_THIS} v]"
+  ]
+ },
+ "control_wait": {
+  "block": "CONTROL_WAIT",
+  "args": [
+   "(1)"
+  ]
+ },
+ "data_addtolist": {
+  "block": "DATA_ADDTOLIST",
+  "args": [
+   "[{DEFAULT_LIST_ITEM}]",
+   "[my list v]"
+  ]
+ },
+ "data_changevariableby": {
+  "block": "DATA_CHANGEVARIABLEBY",
+  "args": [
+   "({gui.defaultProject.variable})",
+   "(1)"
+  ]
+ },
+ "data_deletealloflist": {
+  "block": "DATA_DELETEALLOFLIST",
+  "args": [
+   "[my list v]"
+  ]
+ },
+ "data_deleteoflist": {
+  "block": "DATA_DELETEOFLIST",
+  "args": [
+   "(1)",
+   "[my list v]"
+  ]
+ },
+ "data_hidelist": {
+  "block": "DATA_HIDELIST",
+  "args": [
+   "[my list v]"
+  ]
+ },
+ "data_hidevariable": {
+  "block": "DATA_HIDEVARIABLE",
+  "args": [
+   "({gui.defaultProject.variable})"
+  ]
+ },
+ "data_insertatlist": {
+  "block": "DATA_INSERTATLIST",
+  "args": [
+   "[{DEFAULT_LIST_ITEM}]",
+   "(1)",
+   "[my list v]"
+  ]
+ },
+ "data_itemnumoflist": {
+  "block": "DATA_ITEMNUMOFLIST",
+  "args": [
+   "[{DEFAULT_LIST_ITEM}]",
+   "[my list v]"
+  ],
+  "wrap": "()"
+ },
+ "data_itemoflist": {
+  "block": "DATA_ITEMOFLIST",
+  "args": [
+   "(1)",
+   "[my list v]"
+  ],
+  "wrap": "()"
+ },
+ "data_lengthoflist": {
+  "block": "DATA_LENGTHOFLIST",
+  "args": [
+   "[my list v]"
+  ],
+  "wrap": "()"
+ },
+ "data_listcontainsitem": {
+  "block": "DATA_LISTCONTAINSITEM",
+  "args": [
+   "[my list v]",
+   "[{DEFAULT_LIST_ITEM}]"
+  ],
+  "wrap": "<>"
+ },
+ "data_replaceitemoflist": {
+  "block": "DATA_REPLACEITEMOFLIST",
+  "args": [
+   "(1)",
+   "[my list v]",
+   "[{DEFAULT_LIST_ITEM}]"
+  ]
+ },
+ "data_setvariableto": {
+  "block": "DATA_SETVARIABLETO",
+  "args": [
+   "({gui.defaultProject.variable})",
+   "(0)"
+  ]
+ },
+ "data_showlist": {
+  "block": "DATA_SHOWLIST",
+  "args": [
+   "[my list v]"
+  ]
+ },
+ "data_showvariable": {
+  "block": "DATA_SHOWVARIABLE",
+  "args": [
+   "({gui.defaultProject.variable})"
+  ]
+ },
+ "data_variable": {
+  "block": "gui.defaultProject.variable",
+  "wrap": "()"
+ },
+ "event_broadcast": {
+  "block": "EVENT_BROADCAST",
+  "args": [
+   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+  ]
+ },
+ "event_broadcastandwait": {
+  "block": "EVENT_BROADCASTANDWAIT",
+  "args": [
+   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+  ]
+ },
+ "event_whenbackdropswitchesto": {
+  "block": "EVENT_WHENBACKDROPSWITCHESTO",
+  "args": [
+   "[backdrop1 v]"
+  ]
+ },
+ "event_whenbroadcastreceived": {
+  "block": "EVENT_WHENBROADCASTRECEIVED",
+  "args": [
+   "({DEFAULT_BROADCAST_MESSAGE_NAME})"
+  ]
+ },
+ "event_whenflagclicked": {
+  "block": "EVENT_WHENFLAGCLICKED",
+  "args": [
+   {
+    "en": "flag",
+    "*": "@greenFlag"
+   }
+  ]
+ },
+ "event_whengreaterthan_loudness": {
+  "block": "EVENT_WHENGREATERTHAN",
+  "args": [
+   "[{EVENT_WHENGREATERTHAN_LOUDNESS} v]",
+   "(10)"
+  ]
+ },
+ "event_whengreaterthan_timer": {
+  "block": "EVENT_WHENGREATERTHAN",
+  "args": [
+   "[{EVENT_WHENGREATERTHAN_TIMER} v]",
+   "(10)"
+  ]
+ },
+ "event_whenkeypressed": {
+  "block": "EVENT_WHENKEYPRESSED",
+  "args": [
+   "[{EVENT_WHENKEYPRESSED_SPACE} v]"
+  ]
+ },
+ "event_whenstageclicked": {
+  "block": "EVENT_WHENSTAGECLICKED"
+ },
+ "event_whenthisspriteclicked": {
+  "block": "EVENT_WHENTHISSPRITECLICKED"
+ },
+ "looks_backdropnumbername_name": {
+  "block": "LOOKS_BACKDROPNUMBERNAME",
+  "args": [
+   "[{LOOKS_NUMBERNAME_NAME} v]"
+  ],
+  "wrap": "()"
+ },
+ "looks_backdropnumbername_number": {
+  "block": "LOOKS_BACKDROPNUMBERNAME",
+  "args": [
+   "[{LOOKS_NUMBERNAME_NUMBER} v]"
+  ],
+  "wrap": "()"
+ },
+ "looks_changeeffectby_brightness": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_BRIGHTNESS} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_color": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_COLOR} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_fisheye": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_FISHEYE} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_ghost": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_GHOST} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_mosaic": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_MOSAIC} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_pixelate": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_PIXELATE} v]",
+   "(25)"
+  ]
+ },
+ "looks_changeeffectby_whirl": {
+  "block": "LOOKS_CHANGEEFFECTBY",
+  "args": [
+   "[{LOOKS_EFFECT_WHIRL} v]",
+   "(25)"
+  ]
+ },
+ "looks_changesizeby": {
+  "block": "LOOKS_CHANGESIZEBY",
+  "args": [
+   "(10)"
+  ]
+ },
+ "looks_cleargraphiceffects": {
+  "block": "LOOKS_CLEARGRAPHICEFFECTS"
+ },
+ "looks_costumenumbername_name": {
+  "block": "LOOKS_COSTUMENUMBERNAME",
+  "args": [
+   "[{LOOKS_NUMBERNAME_NAME} v]"
+  ],
+  "wrap": "()"
+ },
+ "looks_costumenumbername_number": {
+  "block": "LOOKS_COSTUMENUMBERNAME",
+  "args": [
+   "[{LOOKS_NUMBERNAME_NUMBER} v]"
+  ],
+  "wrap": "()"
+ },
+ "looks_goforwardbackwardlayers_backward": {
+  "block": "LOOKS_GOFORWARDBACKWARDLAYERS",
+  "args": [
+   "[{LOOKS_GOFORWARDBACKWARDLAYERS_BACKWARD} v]",
+   "(1)"
+  ]
+ },
+ "looks_goforwardbackwardlayers_forward": {
+  "block": "LOOKS_GOFORWARDBACKWARDLAYERS",
+  "args": [
+   "[{LOOKS_GOFORWARDBACKWARDLAYERS_FORWARD} v]",
+   "(1)"
+  ]
+ },
+ "looks_gotofrontback_back": {
+  "block": "LOOKS_GOTOFRONTBACK",
+  "args": [
+   "[{LOOKS_GOTOFRONTBACK_BACK} v]"
+  ]
+ },
+ "looks_gotofrontback_front": {
+  "block": "LOOKS_GOTOFRONTBACK",
+  "args": [
+   "[{LOOKS_GOTOFRONTBACK_FRONT} v]"
+  ]
+ },
+ "looks_hide": {
+  "block": "LOOKS_HIDE"
+ },
+ "looks_nextbackdrop": {
+  "block": "LOOKS_NEXTBACKDROP_BLOCK"
+ },
+ "looks_nextcostume": {
+  "block": "LOOKS_NEXTCOSTUME"
+ },
+ "looks_say": {
+  "block": "LOOKS_SAY",
+  "args": [
+   "({LOOKS_HELLO})"
+  ]
+ },
+ "looks_sayforsecs": {
+  "block": "LOOKS_SAYFORSECS",
+  "args": [
+   "({LOOKS_HELLO})",
+   "(2)"
+  ]
+ },
+ "looks_seteffectto_brightness": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_BRIGHTNESS} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_color": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_COLOR} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_fisheye": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_FISHEYE} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_ghost": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_GHOST} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_mosaic": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_MOSAIC} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_pixelate": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_PIXELATE} v]",
+   "(0)"
+  ]
+ },
+ "looks_seteffectto_whirl": {
+  "block": "LOOKS_SETEFFECTTO",
+  "args": [
+   "[{LOOKS_EFFECT_WHIRL} v]",
+   "(0)"
+  ]
+ },
+ "looks_setsizeto": {
+  "block": "LOOKS_SETSIZETO",
+  "args": [
+   "(100)"
+  ]
+ },
+ "looks_show": {
+  "block": "LOOKS_SHOW"
+ },
+ "looks_size": {
+  "block": "LOOKS_SIZE",
+  "wrap": "()"
+ },
+ "looks_switchbackdropto_backdrop": {
+  "block": "LOOKS_SWITCHBACKDROPTO",
+  "args": [
+   "(backdrop1 v)"
+  ]
+ },
+ "looks_switchbackdropto_next": {
+  "block": "LOOKS_SWITCHBACKDROPTO",
+  "args": [
+   "({LOOKS_NEXTBACKDROP} v)"
+  ]
+ },
+ "looks_switchbackdropto_previous": {
+  "block": "LOOKS_SWITCHBACKDROPTO",
+  "args": [
+   "({LOOKS_PREVIOUSBACKDROP} v)"
+  ]
+ },
+ "looks_switchbackdropto_random": {
+  "block": "LOOKS_SWITCHBACKDROPTO",
+  "args": [
+   "({LOOKS_RANDOMBACKDROP} v)"
+  ]
+ },
+ "looks_switchbackdroptoandwait": {
+  "block": "LOOKS_SWITCHBACKDROPTOANDWAIT",
+  "args": [
+   "(backdrop1)"
+  ]
+ },
+ "looks_switchcostumeto": {
+  "block": "LOOKS_SWITCHCOSTUMETO",
+  "args": [
+   "(costume2)"
+  ]
+ },
+ "looks_think": {
+  "block": "LOOKS_THINK",
+  "args": [
+   "({LOOKS_HMM})"
+  ]
+ },
+ "looks_thinkforsecs": {
+  "block": "LOOKS_THINKFORSECS",
+  "args": [
+   "({LOOKS_HMM})",
+   "(2)"
+  ]
+ },
+ "motion_changexby": {
+  "block": "MOTION_CHANGEXBY",
+  "args": [
+   "(10)"
+  ]
+ },
+ "motion_changeyby": {
+  "block": "MOTION_CHANGEYBY",
+  "args": [
+   "(10)"
+  ]
+ },
+ "motion_direction": {
+  "block": "MOTION_DIRECTION",
+  "wrap": "()"
+ },
+ "motion_glidesecstoxy": {
+  "block": "MOTION_GLIDESECSTOXY",
+  "args": [
+   "(1)",
+   "(0)",
+   "(0)"
+  ]
+ },
+ "motion_glideto_pointer": {
+  "block": "MOTION_GLIDETO",
+  "args": [
+   "(1)",
+   "({MOTION_GLIDETO_POINTER} v)"
+  ]
+ },
+ "motion_glideto_random": {
+  "block": "MOTION_GLIDETO",
+  "args": [
+   "(1)",
+   "({MOTION_GLIDETO_RANDOM} v)"
+  ]
+ },
+ "motion_glideto_sprite": {
+  "block": "MOTION_GLIDETO",
+  "args": [
+   "(1)",
+   "({gui.backpack.spriteLabel} v)"
+  ]
+ },
+ "motion_goto_pointer": {
+  "block": "MOTION_GOTO",
+  "args": [
+   "({MOTION_GOTO_POINTER} v)"
+  ]
+ },
+ "motion_goto_random": {
+  "block": "MOTION_GOTO",
+  "args": [
+   "({MOTION_GOTO_RANDOM} v)"
+  ]
+ },
+ "motion_goto_sprite": {
+  "block": "MOTION_GOTO",
+  "args": [
+   "({gui.backpack.spriteLabel} v)"
+  ]
+ },
+ "motion_gotoxy": {
+  "block": "MOTION_GOTOXY",
+  "args": [
+   "(0)",
+   "(0)"
+  ]
+ },
+ "motion_ifonedgebounce": {
+  "block": "MOTION_IFONEDGEBOUNCE"
+ },
+ "motion_movesteps": {
+  "block": "MOTION_MOVESTEPS",
+  "args": [
+   "(10)"
+  ]
+ },
+ "motion_pointindirection": {
+  "block": "MOTION_POINTINDIRECTION",
+  "args": [
+   "(90)"
+  ]
+ },
+ "motion_pointtowards_pointer": {
+  "block": "MOTION_POINTTOWARDS",
+  "args": [
+   "({MOTION_POINTTOWARDS_POINTER} v)"
+  ]
+ },
+ "motion_pointtowards_random": {
+  "block": "MOTION_POINTTOWARDS",
+  "args": [
+   "({MOTION_POINTTOWARDS_RANDOM} v)"
+  ]
+ },
+ "motion_pointtowards_sprite": {
+  "block": "MOTION_POINTTOWARDS",
+  "args": [
+   "({gui.backpack.spriteLabel} v)"
+  ]
+ },
+ "motion_setrotationstyle_allaround": {
+  "block": "MOTION_SETROTATIONSTYLE",
+  "args": [
+   "[{MOTION_SETROTATIONSTYLE_ALLAROUND} v]"
+  ]
+ },
+ "motion_setrotationstyle_dontrotate": {
+  "block": "MOTION_SETROTATIONSTYLE",
+  "args": [
+   "[{MOTION_SETROTATIONSTYLE_DONTROTATE} v]"
+  ]
+ },
+ "motion_setrotationstyle_leftright": {
+  "block": "MOTION_SETROTATIONSTYLE",
+  "args": [
+   "[{MOTION_SETROTATIONSTYLE_LEFTRIGHT} v]"
+  ]
+ },
+ "motion_setx": {
+  "block": "MOTION_SETX",
+  "args": [
+   "(0)"
+  ]
+ },
+ "motion_sety": {
+  "block": "MOTION_SETY",
+  "args": [
+   "(0)"
+  ]
+ },
+ "motion_xposition": {
+  "block": "MOTION_XPOSITION",
+  "wrap": "()"
+ },
+ "motion_yposition": {
+  "block": "MOTION_YPOSITION",
+  "wrap": "()"
+ },
+ "operator_contains": {
+  "block": "OPERATORS_CONTAINS",
+  "args": [
+   "[{OPERATORS_JOIN_APPLE}]",
+   "[{OPERATORS_LETTEROF_APPLE}]"
+  ],
+  "wrap": "<>"
+ },
+ "operator_divide": {
+  "block": "OPERATORS_DIVIDE",
+  "args": [
+   "(10)",
+   "(2)"
+  ],
+  "wrap": "()"
+ },
+ "operator_equals": {
+  "block": "OPERATORS_EQUALS",
+  "args": [
+   "(a)",
+   "(b)"
+  ],
+  "wrap": "<>"
+ },
+ "operator_gt": {
+  "block": "OPERATORS_GT",
+  "args": [
+   "(a)",
+   "(b)"
+  ],
+  "wrap": "<>"
+ },
+ "operator_join": {
+  "block": "OPERATORS_JOIN",
+  "args": [
+   "[{OPERATORS_JOIN_APPLE}]",
+   "[{OPERATORS_JOIN_BANANA}]"
+  ],
+  "wrap": "()"
+ },
+ "operator_length": {
+  "block": "OPERATORS_LENGTH",
+  "args": [
+   "[{OPERATORS_JOIN_APPLE}]"
+  ],
+  "wrap": "()"
+ },
+ "operator_letter_of": {
+  "block": "OPERATORS_LETTEROF",
+  "args": [
+   "(1)",
+   "[{OPERATORS_JOIN_APPLE}]"
+  ],
+  "wrap": "()"
+ },
+ "operator_lt": {
+  "block": "OPERATORS_LT",
+  "args": [
+   "(a)",
+   "(b)"
+  ],
+  "wrap": "<>"
+ },
+ "operator_mathop": {
+  "block": "OPERATORS_MATHOP",
+  "args": [
+   "[{OPERATORS_MATHOP_ABS} v]",
+   "(-1)"
+  ],
+  "wrap": "()"
+ },
+ "operator_mod": {
+  "block": "OPERATORS_MOD",
+  "args": [
+   "(10)",
+   "(3)"
+  ],
+  "wrap": "()"
+ },
+ "operator_random": {
+  "block": "OPERATORS_RANDOM",
+  "args": [
+   "(1)",
+   "(10)"
+  ]
+ },
+ "operator_round": {
+  "block": "OPERATORS_ROUND",
+  "args": [
+   "(3.5)"
+  ],
+  "wrap": "()"
+ },
+ "pen_changePenColorParamBy_brightness": {
+  "block": "pen.changeColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.brightness} v)",
+   "VALUE": "(10)"
+  }
+ },
+ "pen_changePenColorParamBy_color": {
+  "block": "pen.changeColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.color} v)",
+   "VALUE": "(10)"
+  }
+ },
+ "pen_changePenColorParamBy_saturation": {
+  "block": "pen.changeColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.saturation} v)",
+   "VALUE": "(10)"
+  }
+ },
+ "pen_changePenColorParamBy_transparency": {
+  "block": "pen.changeColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.transparency} v)",
+   "VALUE": "(10)"
+  }
+ },
+ "pen_changePenSizeBy": {
+  "block": "pen.changeSize",
+  "args": {
+   "SIZE": "(1)"
+  }
+ },
+ "pen_clear": {
+  "block": "pen.clear"
+ },
+ "pen_penDown": {
+  "block": "pen.penDown"
+ },
+ "pen_penUp": {
+  "block": "pen.penUp"
+ },
+ "pen_setPenColorParamTo_brightness": {
+  "block": "pen.setColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.brightness} v)",
+   "VALUE": "(50)"
+  }
+ },
+ "pen_setPenColorParamTo_color": {
+  "block": "pen.setColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.color} v)",
+   "VALUE": "(50)"
+  }
+ },
+ "pen_setPenColorParamTo_saturation": {
+  "block": "pen.setColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.saturation} v)",
+   "VALUE": "(50)"
+  }
+ },
+ "pen_setPenColorParamTo_transparency": {
+  "block": "pen.setColorParam",
+  "args": {
+   "COLOR_PARAM": "({pen.colorMenu.transparency} v)",
+   "VALUE": "(50)"
+  }
+ },
+ "pen_setPenColorToColor": {
+  "block": "pen.setColor",
+  "args": {
+   "COLOR": "[#ff0000]"
+  }
+ },
+ "pen_setPenSizeTo": {
+  "block": "pen.setSize",
+  "args": {
+   "SIZE": "(1)"
+  }
+ },
+ "pen_stamp": {
+  "block": "pen.stamp"
+ },
+ "sensing_answer": {
+  "block": "SENSING_ANSWER",
+  "wrap": "()"
+ },
+ "sensing_askandwait": {
+  "block": "SENSING_ASKANDWAIT",
+  "args": [
+   "({SENSING_ASK_TEXT})"
+  ]
+ },
+ "sensing_coloristouchingcolor": {
+  "block": "SENSING_COLORISTOUCHINGCOLOR",
+  "args": [
+   "(color)",
+   "(color)"
+  ]
+ },
+ "sensing_current_date": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_DATE} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_dayofweek": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_DAYOFWEEK} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_hour": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_HOUR} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_minute": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_MINUTE} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_month": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_MONTH} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_second": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_SECOND} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_current_year": {
+  "block": "SENSING_CURRENT",
+  "args": [
+   "[{SENSING_CURRENT_YEAR} v]"
+  ],
+  "wrap": "()"
+ },
+ "sensing_dayssince2000": {
+  "block": "SENSING_DAYSSINCE2000",
+  "wrap": "()"
+ },
+ "sensing_distanceto_pointer": {
+  "block": "SENSING_DISTANCETO",
+  "args": [
+   "({SENSING_DISTANCETO_POINTER} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_distanceto_sprite": {
+  "block": "SENSING_DISTANCETO",
+  "args": [
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_keypressed": {
+  "block": "SENSING_KEYPRESSED",
+  "args": [
+   "({EVENT_WHENKEYPRESSED_SPACE} v)"
+  ]
+ },
+ "sensing_loudness": {
+  "block": "SENSING_LOUDNESS",
+  "wrap": "()"
+ },
+ "sensing_mousedown": {
+  "block": "SENSING_MOUSEDOWN"
+ },
+ "sensing_mousex": {
+  "block": "SENSING_MOUSEX",
+  "wrap": "()"
+ },
+ "sensing_mousey": {
+  "block": "SENSING_MOUSEY",
+  "wrap": "()"
+ },
+ "sensing_of_backdropname": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_BACKDROPNAME} v]",
+   "({SENSING_OF_STAGE} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_backdropnumber": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_BACKDROPNUMBER} v]",
+   "({SENSING_OF_STAGE} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_costumename": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_COSTUMENAME} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_costumenumber": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_COSTUMENUMBER} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_direction": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_DIRECTION} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_size": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_SIZE} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_variable": {
+  "block": "SENSING_OF",
+  "args": [
+   "[variable v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_volume": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_VOLUME} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_xposition": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_XPOSITION} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_of_yposition": {
+  "block": "SENSING_OF",
+  "args": [
+   "[{SENSING_OF_YPOSITION} v]",
+   "({gui.backpack.spriteLabel} v)"
+  ],
+  "wrap": "()"
+ },
+ "sensing_resettimer": {
+  "block": "SENSING_RESETTIMER"
+ },
+ "sensing_setdragmode_draggable": {
+  "block": "SENSING_SETDRAGMODE",
+  "args": [
+   "[{SENSING_SETDRAGMODE_DRAGGABLE} v]"
+  ]
+ },
+ "sensing_setdragmode_notdraggable": {
+  "block": "SENSING_SETDRAGMODE",
+  "args": [
+   "[{SENSING_SETDRAGMODE_NOTDRAGGABLE} v]"
+  ]
+ },
+ "sensing_timer": {
+  "block": "SENSING_TIMER",
+  "wrap": "()"
+ },
+ "sensing_touchingcolor": {
+  "block": "SENSING_TOUCHINGCOLOR",
+  "args": [
+   "(color)"
+  ]
+ },
+ "sensing_touchingobject_edge": {
+  "block": "SENSING_TOUCHINGOBJECT",
+  "args": [
+   "({SENSING_TOUCHINGOBJECT_EDGE} v)"
+  ]
+ },
+ "sensing_touchingobject_pointer": {
+  "block": "SENSING_TOUCHINGOBJECT",
+  "args": [
+   "({SENSING_TOUCHINGOBJECT_POINTER} v)"
+  ]
+ },
+ "sensing_touchingobject_sprite": {
+  "block": "SENSING_TOUCHINGOBJECT",
+  "args": [
+   "({gui.backpack.spriteLabel} v)"
+  ]
+ },
+ "sensing_username": {
+  "block": "SENSING_USERNAME",
+  "wrap": "()"
+ },
+ "sound_changeeffectby_pan": {
+  "block": "SOUND_CHANGEEFFECTBY",
+  "args": [
+   "[{SOUND_EFFECTS_PAN} v]",
+   "(10)"
+  ]
+ },
+ "sound_changeeffectby_pitch": {
+  "block": "SOUND_CHANGEEFFECTBY",
+  "args": [
+   "[{SOUND_EFFECTS_PITCH} v]",
+   "(10)"
+  ]
+ },
+ "sound_changevolumeby": {
+  "block": "SOUND_CHANGEVOLUMEBY",
+  "args": [
+   "(-10)"
+  ]
+ },
+ "sound_cleareffects": {
+  "block": "SOUND_CLEAREFFECTS"
+ },
+ "sound_play": {
+  "block": "SOUND_PLAY",
+  "args": [
+   "(pop v)"
+  ]
+ },
+ "sound_playuntildone": {
+  "block": "SOUND_PLAYUNTILDONE",
+  "args": [
+   "(pop v)"
+  ]
+ },
+ "sound_seteffectto_pan": {
+  "block": "SOUND_SETEFFECTO",
+  "args": [
+   "[{SOUND_EFFECTS_PAN} v]",
+   "(0)"
+  ]
+ },
+ "sound_seteffectto_pitch": {
+  "block": "SOUND_SETEFFECTO",
+  "args": [
+   "[{SOUND_EFFECTS_PITCH} v]",
+   "(0)"
+  ]
+ },
+ "sound_setvolumeto": {
+  "block": "SOUND_SETVOLUMETO",
+  "args": [
+   "(100)"
+  ]
+ },
+ "sound_stopallsounds": {
+  "block": "SOUND_STOPALLSOUNDS"
+ },
+ "sound_volume": {
+  "block": "SOUND_VOLUME",
+  "wrap": "()"
+ },
+ "sprite/control_stop_other": {
+  "block": "CONTROL_STOP",
+  "args": [
+   "[{CONTROL_STOP_OTHER} v]"
+  ]
+ },
+ "stage/control_stop_other": {
+  "block": "CONTROL_STOP",
+  "args": [
+   "[{CONTROL_STOP_OTHER|videoSensing.sprite>videoSensing.stage} v]"
+  ]
+ },
+ "motion_turnleft": {
+  "block": "MOTION_TURNLEFT",
+  "args": [
+   "↺",
+   "(15)"
+  ]
+ },
+ "motion_turnright": {
+  "block": "MOTION_TURNRIGHT",
+  "args": [
+   "↻",
+   "(15)"
+  ]
+ }
+}
