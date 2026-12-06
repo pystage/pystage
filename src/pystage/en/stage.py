@@ -1665,13 +1665,9 @@ class Stage():
         return self._core.operator_mod(a, b)
 
     def erase_all(self):
-        """erase all
+        """Erases everything that the pens of all sprites have drawn on the stage.
 
-        Clears everything that was drawn with the pen.
-
-        Returns
-        -------
-        None
+        Scratch block: erase all
         """
         return self._core.pen_clear()
 

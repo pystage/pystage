@@ -1287,7 +1287,7 @@ class Bühne():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random". Mit "all" werden alle Elemente gelöscht.
         """
         return self._core.data_deleteoflist(name, index)
@@ -1315,7 +1315,7 @@ class Bühne():
             Der Name der Liste.
         item
             Das Element, eine Zahl oder ein Text.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
         """
         return self._core.data_insertatlist(name, item, index)
@@ -1329,7 +1329,7 @@ class Bühne():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
         item
             Das Element, eine Zahl oder ein Text.
@@ -1345,7 +1345,7 @@ class Bühne():
         ----------
         name : str
             Der Name der Liste.
-        index : int or str
+        index : int oder str
             Die Position, beginnend mit 1. Auch möglich: "last" und "random".
 
         Returns
@@ -1667,13 +1667,9 @@ class Bühne():
         return self._core.operator_mod(a, b)
 
     def lösche_alles(self):
-        """lösche alles
+        """Löscht alles, was die Stifte aller Figuren auf der Bühne gezeichnet haben.
 
-        Löscht alles, was mit dem Stift gemalt wurde.
-
-        Returns
-        -------
-        None
+        Scratch-Block: lösche alles
         """
         return self._core.pen_clear()
 
