@@ -1696,7 +1696,7 @@ class Veikėjas():
     def kintamasis_iš(self, variable, sprite='_stage_'):
         """Grąžina veikėjo arba scenos kintamojo reikšmę.
 
-        Scratch blokas: ((veikėjas v) : [variable v])
+        Scratch blokas: ((veikėjas v) : [mano kintamasis v])
 
         Parameters
         ----------

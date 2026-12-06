@@ -1696,7 +1696,7 @@ class Figur():
     def gib_variable_von(self, variable, sprite='_stage_'):
         """Gibt den Wert einer Variable einer Figur oder der Bühne zurück.
 
-        Scratch-Block: ([variable v] von (Figur v))
+        Scratch-Block: ([meine Variable v] von (Figur v))
 
         Parameters
         ----------

@@ -14,7 +14,7 @@ fragment per placeholder (``%1``, ``%2``, ... in the order of the list; for the 
 Scratch's extensions a dict); in a fragment ``{KEY}`` is replaced by Scratch's text for KEY, everything else is
 kept (a block text without placeholders gets the arguments appended, as ``stop`` and ``[all v]``;
 ``(10)`` a number input, ``[Hello!]`` a text input, ``({KEY} v)`` a dropdown with the entry KEY selected).
-``{KEY|a>b}`` is Scratch's text for KEY in which its text for the key ``a`` is replaced by that for ``b`` (the stop
+``{KEY|index=2}`` fills the placeholder ``{index}`` of a text (Scratch's ``costume{index}``). ``{KEY|a>b}`` is Scratch's text for KEY in which its text for the key ``a`` is replaced by that for ``b`` (the stop
 block of the stage: "other scripts in sprite" with "sprite" replaced by "stage"; left unchanged if the text
 does not contain it). An argument can also be a dict ``{"en": ..., "*": ...}`` with a fragment per language. ``wrap`` puts the block in
 ``()`` (reporter) or ``<>`` (boolean). Where a block exists once in Scratch but is split into several methods
@@ -88,7 +88,7 @@ def entry_keys(entry):
     for fragment in _fragments(entry):
         for reference in _REFERENCE.findall(fragment):
             key, _, change = reference.partition("|")
-            keys.update([key] + change.split(">") if change else [key])
+            keys.update([key] + change.split(">") if ">" in change else [key])
     return keys
 
 
@@ -118,7 +118,9 @@ def render(entry, lang, snapshot, english, missing=None):
     def reference(spec):
         key, _, change = spec.partition("|")
         result = text(key).strip()
-        if change:  # {KEY|from>to}: Scratch's text for KEY, with its text for the key "from" replaced by that of "to"
+        if change.startswith("index="):  # {KEY|index=2}: the text has a placeholder {index} ("costume{index}")
+            result = result.replace("{index}", change[len("index="):])
+        elif change:  # {KEY|from>to}: Scratch's text for KEY, with its text for the key "from" replaced by that of "to"
             old, _, new = change.partition(">")
             if text(old).strip() in result:
                 result = result.replace(text(old).strip(), text(new).strip())

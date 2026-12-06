@@ -201,3 +201,12 @@ def test_scratch_fetch_command_needs_label_for_new_language(tmp_path, monkeypatc
     monkeypatch.setattr(scratch, "_get_json", lambda url: {})
     assert review.main(["scratch-fetch", "xx"]) == 1
     assert "--label" in capsys.readouterr().out
+
+
+def test_index_placeholder_in_reference():
+    en = _snapshot({"B": "switch costume to %1", "C": "costume{index}"})
+    entry = {"block": "B", "args": ["({C|index=2})"]}
+    assert scratch.render(entry, "en", en, en) == "switch costume to (costume2)"
+    assert scratch.entry_keys(entry) == {"B", "C"}
+    de = _snapshot({"B": "wechsle zu Kostüm %1", "C": "Kostüm{index}"})
+    assert scratch.render(entry, "de", de, en) == "wechsle zu Kostüm (Kostüm2)"

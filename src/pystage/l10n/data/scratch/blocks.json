@@ -924,7 +924,7 @@
  "sensing_of_variable": {
   "block": "SENSING_OF",
   "args": [
-   "[variable v]",
+   "[{gui.defaultProject.variable} v]",
    "({gui.backpack.spriteLabel} v)"
   ],
   "wrap": "()"

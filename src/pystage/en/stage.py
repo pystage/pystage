@@ -1011,7 +1011,7 @@ class Stage():
     def get_variable_of(self, variable, sprite='_stage_'):
         """Returns the value of a variable of a sprite or of the stage.
 
-        Scratch block: ([variable v] of (sprite v))
+        Scratch block: ([my variable v] of (sprite v))
 
         Parameters
         ----------
