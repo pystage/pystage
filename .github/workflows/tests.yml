@@ -18,7 +18,7 @@ jobs:
       - name: Install pystage and pytest
         run: |
           python -m pip install --upgrade pip
-          pip install -e . pytest
+          pip install -e . pytest numpy  # numpy: pygame.surfarray in test_svg_text
       - name: Check the translations
         run: python -m pystage.l10n.review check all
       - name: Run the tests
