@@ -108,10 +108,12 @@ arctg: taken from Scratch's translation, reviewed.</note>
       </trans-unit>
       <trans-unit id="math/e ^" resname="math/e ^" xml:space="preserve">
         <source>e ^</source>
+        <target state="translated">e ^</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
       <trans-unit id="math/10 ^" resname="math/10 ^" xml:space="preserve">
         <source>10 ^</source>
+        <target state="translated">10 ^</target>
         <note from="developer">One alias per line. All of them are accepted in programs.</note>
       </trans-unit>
       <trans-unit id="list_positions/all" resname="list_positions/all" approved="yes" xml:space="preserve">

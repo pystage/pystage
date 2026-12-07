@@ -90,7 +90,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_deletealloflist" resname="data_deletealloflist" xml:space="preserve">
         <source>delete_all_of_list</source>
-        <target state="translated">ištrinti_visus_iš_sąrašo</target>
+        <target state="translated">ištrinti_viską_iš_sąrašo</target>
         <note from="developer">Scratch block: ištrinti visus iš %1
 Origin: adapted from Scratch's translation.
 Comment: 'sąrašo' added for clarity (naming rule 5)
@@ -256,7 +256,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="event_whenkeypressed" resname="event_whenkeypressed" xml:space="preserve">
         <source>when_key_pressed</source>
-        <target state="translated">kai_paspaudi_klavišą</target>
+        <target state="translated">kai_paspaustas_klavišas</target>
         <note from="developer">Scratch block: kai paspaudi %1
 Origin: adapted from Scratch's translation.
 Comment: added "klavišą" for the key slot (naming rule 6)
@@ -449,7 +449,7 @@ Used in: sprite.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_brightness" resname="looks_seteffectto_brightness" xml:space="preserve">
         <source>set_brightness_effect_to</source>
-        <target state="translated">nustatyk_efektą_šviesumas_į</target>
+        <target state="translated">nustatyk_šviesumo_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + šviesumas
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -457,7 +457,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_color" resname="looks_seteffectto_color" xml:space="preserve">
         <source>set_color_effect_to</source>
-        <target state="translated">nustatyk_efektą_spalva_į</target>
+        <target state="translated">nustatyk_spalvos_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + spalva
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -465,7 +465,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_fisheye" resname="looks_seteffectto_fisheye" xml:space="preserve">
         <source>set_fisheye_effect_to</source>
-        <target state="translated">nustatyk_efektą_lęšis_į</target>
+        <target state="translated">nustatyk_lęšio_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + lęšis
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -473,7 +473,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_ghost" resname="looks_seteffectto_ghost" xml:space="preserve">
         <source>set_ghost_effect_to</source>
-        <target state="translated">nustatyk_efektą_permatomumas_į</target>
+        <target state="translated">nustatyk_permatomumo_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + permatomumas
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -481,7 +481,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_mosaic" resname="looks_seteffectto_mosaic" xml:space="preserve">
         <source>set_mosaic_effect_to</source>
-        <target state="translated">nustatyk_efektą_mozaika_į</target>
+        <target state="translated">nustatyk_mozaikos_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + mozaika
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -489,7 +489,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_pixelate" resname="looks_seteffectto_pixelate" xml:space="preserve">
         <source>set_pixelate_effect_to</source>
-        <target state="translated">nustatyk_efektą_stambinti_taškus_į</target>
+        <target state="translated">nustatyk_taškelių_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + stambinti taškus
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -497,7 +497,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_whirl" resname="looks_seteffectto_whirl" xml:space="preserve">
         <source>set_whirl_effect_to</source>
-        <target state="translated">nustatyk_efektą_susukimas_į</target>
+        <target state="translated">nustatyk_susukimo_efektą_į</target>
         <note from="developer">Scratch block: efektas %1 = %2 + susukimas
 Origin: adapted from Scratch's translation.
 Comment: equation block -&gt; nustatyk ... į (naming rule 4)
@@ -794,7 +794,7 @@ Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_divide" resname="operator_divide" xml:space="preserve">
         <source>divide</source>
-        <target state="translated">padalinta_iš</target>
+        <target state="translated">padalink</target>
         <note from="developer">Scratch block: %1 / %2
 Origin: adapted from Scratch's translation.
 Comment: operator symbol has no words (naming rule 6)
