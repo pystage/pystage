@@ -3,6 +3,8 @@ name: apply translations
 # After a change of the translated method names or help texts (for example a merged Weblate pull request),
 # write them into the facade code: the help texts (docstrings, including the Scratch lines generated from data/scratch/) of every language, and the method names of every
 # pre-release language. Released languages (STABLE_LANGUAGES in src/pystage/l10n/review.py) are never renamed here.
+# Before that, "review update" lets the notes of the help text units (which name the method) follow the renamed methods.
+# The result is pushed with GITHUB_TOKEN, which does not start another run of this workflow.
 
 on:
   push:
@@ -34,6 +36,8 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e . pytest numpy  # numpy: pygame.surfarray in test_svg_text
+      - name: Bring the notes of the translation files in line with the method names
+        run: python -m pystage.l10n.review update
       - name: Write the help texts and the method names into the facades
         run: |
           python - <<'PY'
