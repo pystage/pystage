@@ -247,14 +247,14 @@ Used in: sprite and stage.</note>
         <source>Deletes all items of a list.</source>
         <target state="translated">Ištrina visus sąrašo elementus.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: ištrinti_visus_iš_sąrašo
+Method: ištrinti_viską_iš_sąrašo
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="data_deletealloflist/param/name" resname="data_deletealloflist/param/name" xml:space="preserve">
         <source>The name of the list.</source>
         <target state="translated">Sąrašo vardas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: ištrinti_visus_iš_sąrašo
+Method: ištrinti_viską_iš_sąrašo
 Parameter: name
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -794,14 +794,14 @@ Used in: sprite and stage.</note>
         <source>Runs the code when a key is pressed.</source>
         <target state="translated">Vykdo kodą, kai paspaudžiamas klavišas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: kai_paspaudi_klavišą
+Method: kai_paspaustas_klavišas
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="event_whenkeypressed/param/key" resname="event_whenkeypressed/param/key" xml:space="preserve">
         <source>The key, e.g. "a", "1", "space", "left arrow", "right arrow", "up arrow", "down arrow" or "any" (any key). Upper and lower case do not matter.</source>
         <target state="translated">Klavišas, pvz., "a", "1", "tarpas", "rodyklė kairėn", "rodyklė dešinėn", "rodyklė aukštyn", "rodyklė žemyn" arba "bet kuris" (bet kuris klavišas). Didžiosios ir mažosios raidės nesvarbios.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: kai_paspaudi_klavišą
+Method: kai_paspaustas_klavišas
 Parameter: key
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -809,7 +809,7 @@ Used in: sprite and stage.</note>
         <source>The function with the code to be executed.</source>
         <target state="translated">Funkcija su kodu, kuris turi būti vykdomas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: kai_paspaudi_klavišą
+Method: kai_paspaustas_klavišas
 Parameter: generator_function
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -817,7 +817,7 @@ Used in: sprite and stage.</note>
         <source>A name to distinguish code blocks using the same function.</source>
         <target state="translated">Vardas, kuriuo skiriami scenarijai, naudojantys tą pačią funkciją.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: kai_paspaudi_klavišą
+Method: kai_paspaustas_klavišas
 Parameter: name
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -825,7 +825,7 @@ Used in: sprite and stage.</note>
         <source>If True, the code is executed in one go without screen refresh.</source>
         <target state="translated">Jei True, kodas vykdomas vienu prasukimu be ekrano atnaujinimo.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: kai_paspaudi_klavišą
+Method: kai_paspaustas_klavišas
 Parameter: no_refresh
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1185,14 +1185,14 @@ Used in: sprite.</note>
         <source>Sets the brightness effect of the sprite. Negative values make the costume darker.</source>
         <target state="translated">Nustato veikėjo šviesumo efektą. Neigiamos reikšmės kaukę padaro tamsesnę.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_šviesumas_į
+Method: nustatyk_šviesumo_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_brightness/param/value" resname="looks_seteffectto_brightness/param/value" xml:space="preserve">
         <source>The new value of the effect, from -100 (black) to 100 (white). 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė, nuo -100 (juoda) iki 100 (balta). 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_šviesumas_į
+Method: nustatyk_šviesumo_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1200,14 +1200,14 @@ Used in: sprite and stage.</note>
         <source>Sets the color effect of the sprite. The color effect changes the colors of the costume.</source>
         <target state="translated">Nustato veikėjo spalvos efektą. Spalvos efektas keičia kaukės spalvas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_spalva_į
+Method: nustatyk_spalvos_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_color/param/value" resname="looks_seteffectto_color/param/value" xml:space="preserve">
         <source>The new value of the effect, from 0 to 200. 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė, nuo 0 iki 200. 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_spalva_į
+Method: nustatyk_spalvos_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1215,14 +1215,14 @@ Used in: sprite and stage.</note>
         <source>Sets the fisheye effect of the sprite. The fisheye effect bends the costume like a fish-eye lens.</source>
         <target state="translated">Nustato veikėjo lęšio efektą. Kaukė iškreipiama tarsi per žuvies akies lęšį.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_lęšis_į
+Method: nustatyk_lęšio_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_fisheye/param/value" resname="looks_seteffectto_fisheye/param/value" xml:space="preserve">
         <source>The new value of the effect. 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė. 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_lęšis_į
+Method: nustatyk_lęšio_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1230,14 +1230,14 @@ Used in: sprite and stage.</note>
         <source>Sets the ghost effect of the sprite. The higher the effect, the more transparent the sprite becomes.</source>
         <target state="translated">Nustato veikėjo permatomumo efektą. Kuo didesnis efektas, tuo permatomesnis veikėjas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_permatomumas_į
+Method: nustatyk_permatomumo_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_ghost/param/value" resname="looks_seteffectto_ghost/param/value" xml:space="preserve">
         <source>The new value of the effect. 0 means visible, 100 means invisible.</source>
         <target state="translated">Nauja efekto reikšmė. 0 reiškia matomas, 100 reiškia nematomas.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_permatomumas_į
+Method: nustatyk_permatomumo_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1245,14 +1245,14 @@ Used in: sprite and stage.</note>
         <source>Sets the mosaic effect of the sprite. The mosaic effect repeats the costume as small tiles.</source>
         <target state="translated">Nustato veikėjo mozaikos efektą. Kaukė pakartojama kaip mažos plytelės.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_mozaika_į
+Method: nustatyk_mozaikos_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_mosaic/param/value" resname="looks_seteffectto_mosaic/param/value" xml:space="preserve">
         <source>The new value of the effect. 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė. 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_mozaika_į
+Method: nustatyk_mozaikos_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1260,14 +1260,14 @@ Used in: sprite and stage.</note>
         <source>Sets the pixelate effect of the sprite. The pixelate effect makes the costume look blocky.</source>
         <target state="translated">Nustato veikėjo stambinimo taškais efektą. Kaukė atrodo kampuota.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_stambinti_taškus_į
+Method: nustatyk_taškelių_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_pixelate/param/value" resname="looks_seteffectto_pixelate/param/value" xml:space="preserve">
         <source>The new value of the effect. 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė. 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_stambinti_taškus_į
+Method: nustatyk_taškelių_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1275,14 +1275,14 @@ Used in: sprite and stage.</note>
         <source>Sets the whirl effect of the sprite. The whirl effect twists the costume.</source>
         <target state="translated">Nustato veikėjo susukimo efektą. Kaukė susukama.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_susukimas_į
+Method: nustatyk_susukimo_efektą_į
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="looks_seteffectto_whirl/param/value" resname="looks_seteffectto_whirl/param/value" xml:space="preserve">
         <source>The new value of the effect. 0 means no effect.</source>
         <target state="translated">Nauja efekto reikšmė. 0 reiškia, kad efekto nėra.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: nustatyk_efektą_susukimas_į
+Method: nustatyk_susukimo_efektą_į
 Parameter: value
 Used in: sprite and stage.</note>
       </trans-unit>
@@ -1841,7 +1841,7 @@ Used in: sprite and stage.</note>
         <source>Divides a by b.</source>
         <target state="translated">Padalija a iš b.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: padalinta_iš
+Method: padalink
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_divide/details" resname="operator_divide/details" xml:space="preserve">
@@ -1850,7 +1850,7 @@ instead of an error.</source>
         <target state="translated">Kaip Scratch, dalyba iš 0 duoda Infinity, -Infinity arba NaN
 vietoj klaidos.</target>
         <note from="developer">Origin: machine translation (AI), please check carefully.
-Method: padalinta_iš
+Method: padalink
 Used in: sprite and stage.</note>
       </trans-unit>
       <trans-unit id="operator_equals/description" resname="operator_equals/description" xml:space="preserve">

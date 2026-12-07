@@ -268,7 +268,7 @@ class Scena():
         """
         return self._core.event_whengreaterthan_timer(value, generator_function, name, no_refresh)
                 
-    def kai_paspaudi_klavišą(self, key, generator_function, name='', no_refresh=False):
+    def kai_paspaustas_klavišas(self, key, generator_function, name='', no_refresh=False):
         """Vykdo kodą, kai paspaudžiamas klavišas.
 
         Scratch blokas: kai paspaudi [tarpą v]
@@ -424,7 +424,7 @@ class Scena():
         """
         return self._core.looks_nextbackdrop()
                 
-    def nustatyk_efektą_šviesumas_į(self, value):
+    def nustatyk_šviesumo_efektą_į(self, value):
         """Nustato veikėjo šviesumo efektą. Neigiamos reikšmės kaukę padaro tamsesnę.
 
         Scratch blokas: efektas [šviesumas v] = (0)
@@ -436,7 +436,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_brightness(value)
                 
-    def nustatyk_efektą_spalva_į(self, value):
+    def nustatyk_spalvos_efektą_į(self, value):
         """Nustato veikėjo spalvos efektą. Spalvos efektas keičia kaukės spalvas.
 
         Scratch blokas: efektas [spalva v] = (0)
@@ -448,7 +448,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_color(value)
                 
-    def nustatyk_efektą_lęšis_į(self, value):
+    def nustatyk_lęšio_efektą_į(self, value):
         """Nustato veikėjo lęšio efektą. Kaukė iškreipiama tarsi per žuvies akies lęšį.
 
         Scratch blokas: efektas [lęšis v] = (0)
@@ -460,7 +460,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_fisheye(value)
                 
-    def nustatyk_efektą_permatomumas_į(self, value):
+    def nustatyk_permatomumo_efektą_į(self, value):
         """Nustato veikėjo permatomumo efektą. Kuo didesnis efektas, tuo permatomesnis veikėjas.
 
         Scratch blokas: efektas [permatomumas v] = (0)
@@ -472,7 +472,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_ghost(value)
                 
-    def nustatyk_efektą_mozaika_į(self, value):
+    def nustatyk_mozaikos_efektą_į(self, value):
         """Nustato veikėjo mozaikos efektą. Kaukė pakartojama kaip mažos plytelės.
 
         Scratch blokas: efektas [mozaika v] = (0)
@@ -484,7 +484,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_mosaic(value)
                 
-    def nustatyk_efektą_stambinti_taškus_į(self, value):
+    def nustatyk_taškelių_efektą_į(self, value):
         """Nustato veikėjo stambinimo taškais efektą. Kaukė atrodo kampuota.
 
         Scratch blokas: efektas [stambinti taškus v] = (0)
@@ -496,7 +496,7 @@ class Scena():
         """
         return self._core.looks_seteffectto_pixelate(value)
                 
-    def nustatyk_efektą_susukimas_į(self, value):
+    def nustatyk_susukimo_efektą_į(self, value):
         """Nustato veikėjo susukimo efektą. Kaukė susukama.
 
         Scratch blokas: efektas [susukimas v] = (0)
@@ -1292,7 +1292,7 @@ class Scena():
         """
         return self._core.data_deleteoflist(name, index)
 
-    def ištrinti_visus_iš_sąrašo(self, name):
+    def ištrinti_viską_iš_sąrašo(self, name):
         """Ištrina visus sąrašo elementus.
 
         Scratch blokas: ištrinti visus iš [my list v]
@@ -1628,7 +1628,7 @@ class Scena():
         """
         return self._core.event_whenstageclicked(generator_function, name, no_refresh)
 
-    def padalinta_iš(self, a, b):
+    def padalink(self, a, b):
         """Padalija a iš b.
 
         Scratch blokas: ((10) / (2))

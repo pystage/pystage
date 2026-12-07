@@ -1141,7 +1141,7 @@ class Figur():
         return self._core.pen_penDown()
                 
     def schalte_stift_aus(self):
-        """Hebt den Stift ab. Die Figur zeichnet beim Bewegen nicht mehr.
+        """Hebt den Stift an. Die Figur zeichnet beim Bewegen nicht mehr.
 
         Scratch-Block: schalte Stift aus
         """
